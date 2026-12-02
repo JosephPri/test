@@ -1,0 +1,25 @@
+---
+title: "Limitations"
+---
+
+**Temporal Limitations**
+- Our dataset summarizes analyst price targets using the variables `targetLowPrice`, `targetHighPrice`, `targetMeanPrice` and `targetMedianPrice`. However, the dataset  contain individual analyst forecast or explicit forecast dates for each target. Therefore we cannot verify whether all recorded price targets have a comparable forecast horizon. 
+
+- We can not conclude causal effects from this research. While our historical trading dataset records the stock prices and trading volume through the variables `Date`, `Open`, `High`, `Low`,`Close` and `Volume`,these attributes allows us characterize historical price movements across stocks and sectors, but are not able to establish the underlying causes in the movements, therefore it is not a definitive answer in how to make invest without risk. 
+
+**Sector Differences in Financial Health**
+- Our analysis of financial health using `forwardPE` levels does not account for the differences between sectors, which is identified with the `sector` attribute. The financial metrics `profitMargins` and `grossMargins` may vary systemtically across sectors due to differences in business models and industry standards. Therefore, some companies that may be classified as financially weaker relative to the overall dataset could stil be financially health compared to other companies within their respective sectors. Tehrefore, readers should be cautius when interpreting the proportion of financially stronger/weaker companies across the forward P/E levels, as these differences may partly reflect the sector composition of each group.
+
+**Generalization**
+- Our dataset contatins 1,100 stocks that are traded exclusivesly on the US markets. Although the dataset includes companies from 40 countries, the companies are not equally represented. AS a result, smaller companies or companies traded exclusively on foreign markets may be underrepresented or excluded. As a result, associations identified in our analysis might not generalize to the broader global stock market
+
+
+**Ethical Limitations**
+- Our intended audience consist of beginner investors who may have limited experience interpreting the financial metrics. As such, there is a risk that the readers may interpret the relationships we presented in our visualizations as reccomendations or guarentees of future performance. Each of the attributes analysed only captures a particular characteristic of a stock, and does not provide a comprehensive measure of investment risk. 
+
+- Futhermore, our analysis reflects the perspective and information recorded by Yahoo Finance, including the expectations of analystsc covering the sampled companies. Stocks that are underrepresented without sufficient analyst coverage may also be underrepresented within our data
+
+- Therefore, our visualizations are intended to help readers develop a more informed understanding of stock characteristics and  investment uncertainty, rather than acting as a guideline for which stocks to invest/avoid.
+
+
+[References and sources](reference.qmd)

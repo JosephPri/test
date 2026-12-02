@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: ../docs
+  render:
+    - index.qmd
+    - finding-01-martini.qmd
+    - finding-02-scrolly.qmd
+    - finding-03-scrolly.qmd
+    - finding-04-scrolly.qmd
+    - finding-05-scrolly.qmd
+    - limitations.qmd
+    - reference.qmd
+  resources:
+    - charts/
+
+website:
+  title: "Stock Investment Risk Assessment"
+  sidebar:
+    style: "docked"
+    search: false
+    contents:
+      - text: "Introduction"
+        href: index.qmd
+      - section: "Findings"
+        contents:
+          - text: "Chapter 1: Company/Geography"
+            href: finding-01-martini.qmd
+          - text: "Chapter 2: Financial Health"
+            href: finding-02-scrolly.qmd
+          - text: "Chapter 3: Analyst Expectations"
+            href: finding-03-scrolly.qmd
+          - text: "Chapter 4: Financial Performance"
+            href: finding-04-scrolly.qmd
+          - text: "Chapter 5: Historical Data"
+            href: finding-05-scrolly.qmd
+      - text: "Project Limitations"
+        href: limitations.qmd
+      - text: "References & Sources"
+        href: reference.qmd
+
+format:
+  html:
+    theme: [cosmo]
+    toc: false

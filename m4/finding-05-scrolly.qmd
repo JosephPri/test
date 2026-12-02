@@ -1,0 +1,369 @@
+---
+title: "The difference in opening and closing price within a year can help us assess the short term investing risk for different sectors and industries"
+cr-section:
+  layout: overlay-center
+format:
+  closeread-html:
+    theme: [cosmo]
+    css: scrolly-layout.css
+    toc: false
+    cr-style:
+      section-background-color: "#FFFFFF"
+      narrative-background-color-sidebar: "#FFFFFF"
+      narrative-text-color-sidebar: "#000000"
+      narrative-background-color-overlay: "#FFFFFF"
+      narrative-text-color-overlay: "#000000"
+      narrative-font-size: 26px
+---
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 1. DATA FILE ATTACHMENTS
+// Point each specN at the Altair-exported JSON for that chart.
+// Add/remove lines here to match however many interactive charts you have.
+// ============================================================================
+spec1 = FileAttachment("charts/scrollytelling/chapter5_chart.json").json()
+specDash = FileAttachment("charts/scrollytelling/chapter5_dashboard.json").json()
+
+vegaEmbed = require("vega-embed@6.24.0")
+
+// ============================================================================
+// 2. CHART RENDERERS
+// These blocks wait for Closeread to generate the target DOM nodes before
+// binding a Vega view to them. Copy/paste this block per chart, renaming
+// #chartN, specN, and the returned variable to match.
+// ============================================================================
+chart1 = {
+  let el;
+  while (!(el = document.querySelector("#chart1"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const avail = el.parentElement.clientWidth;          // width of the content area
+  const sized = {
+  ...spec1,
+  width: 1000,
+  height: 400,
+  padding: { left: 5, top: 5, bottom: 5, right: 150 },
+  autosize: { type: "fit", contains: "padding" }
+};
+  const result = await vegaEmbed(el, sized, { renderer: "canvas", actions: false });
+  return result.view;
+}
+
+dash = {
+  let el;
+  while (!(el = document.querySelector("#dash"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, specDash, { renderer: "canvas", actions: false });
+  return result.view;
+}
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 3. SCROLLYTELLING INTERACTION LOGIC (REACTIVE SIGNALS)
+// Maps narrative step indices (crTriggerIndex) to your Vega parameters.
+// crTriggerIndex is 0-based across the document, so log it with
+// console.log(crTriggerIndex) while scrolling to confirm the numbers below
+// actually correspond to the steps you think they do.
+//
+// Pattern for a MULTI-SELECT array param (e.g. highlighting categories):
+//   await chartN.signal("paramName", ["Alpha", "Beta"]).runAsync();
+//   -> Altair condition must use indexof(paramName, datum.Field) !== -1
+//
+// Pattern for a SCALAR param (e.g. a numeric threshold):
+//   await chartN.signal("paramName", 6.0).runAsync();
+//   -> Altair condition can use datum.Field >= paramName directly
+// ============================================================================
+updateChartSignals = {
+  const step = crTriggerIndex;
+
+  if (step === 1 && !window._tipShown) {
+    window._tipShown = true;                      
+    const tip = document.querySelector("#chart-tip");
+    if (tip) {
+      tip.classList.add("show");
+      setTimeout(() => tip.classList.add("hide"), 8000);   
+    }
+  }
+  
+  if (!chart1 || typeof chart1.data !== "function") return;
+
+  window._stepToken = (window._stepToken ?? 0) + 1;
+  const token = window._stepToken;
+
+  const el = document.querySelector("#chart1");
+
+  const sectors = [null,
+                  "Basic Materials",
+                  "Communication Services",
+                  "Consumer Cyclical",
+                  "Consumer Defensive",
+                  "Energy",
+                  "Financial Services",
+                  "Healthcare",
+                  "Industrials",
+                  "Real Estate",
+                  "Technology",
+                  "Utilities"];
+  const target = sectors[step] ?? null;
+
+  el.style.transition = "opacity 0.2s ease";
+  el.style.opacity = "0.3";
+  await new Promise(r => setTimeout(r, 200));
+  if (token !== window._stepToken) return;
+
+  if (target === null) {
+    chart1.data("sector_select_store", []);
+  } else {
+    chart1.data("sector_select_store", [{
+      unit: "layer_0",
+      fields: [{type: "E", field: "sector"}],
+      values: [target]
+    }]);
+  }
+  await chart1.runAsync();
+  if (token !== window._stepToken) return;
+
+  el.style.opacity = "1";
+}
+
+updateCaption = {
+  const step = crTriggerIndex ?? 0;
+  const cap = document.querySelector("#caption1");
+  const cards = document.querySelectorAll(".cr-section .narrative");
+  if (!cap || !cards[step]) return;
+
+  window._capToken = (window._capToken ?? 0) + 1;
+  const token = window._capToken;
+
+  cap.style.opacity = "0";
+  await new Promise(r => setTimeout(r, 200));
+  if (token !== window._capToken) return;
+
+  cap.innerHTML = cards[step].innerHTML;
+  cap.style.opacity = "1";
+}
+
+tipDismiss = {
+  let t;
+  while (!(t = document.querySelector("#chart-tip"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  const chartEl = document.querySelector("#chart1");
+  const hide = () => t.classList.add("hide");
+  chartEl.addEventListener("pointerdown", hide, { once: true });
+}
+
+```
+
+```{=html}
+<style>
+#chart1 {
+  width: 100%;
+  max-width: none;        
+  margin: 0 auto;
+  margin-left: 7%;
+}
+
+#chart1 .vega-embed {
+  display: flex !important;
+  justify-content: center;
+  width: 100%;
+}
+
+#chart1 canvas { display: block; margin: 2vh auto 0; }
+
+.transition { font-size: 1.35rem; line-height: 1.5; color: #222; background: #f1f1f1; border-left: 6px solid #8a8a8a; border-radius: 0 8px 8px 0; padding: 18px 24px;}
+.transition p { margin: 0; }
+.transition strong { color: #222; }
+
+.cr-section .sticky-col-stack {
+  width: 100% !important;       
+  max-width: none !important;
+  margin-left: 0 !important;    
+  display: flex;
+  justify-content: center;
+  height: auto !important;
+  align-items: flex-start;
+  background: #fff;
+  top: 20vh !important;   
+  pointer-events: auto;
+  z-index: 2;
+}
+
+#caption1 {
+  transition: opacity 0.2s ease;
+  max-width: 80%;
+  margin: 0 auto;
+  padding: 12px 0;
+  font-size: 26px;
+  line-height: 1.5;
+  text-align: center;
+  min-height: 7em;         
+}
+
+.cr-section .narrative {
+  opacity: 0 !important;
+  pointer-events: none;
+  height: 25vh;             
+  min-height: 0;
+  background: transparent !important;
+}
+
+.cr-section .sticky-col-stack::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;                     
+  height: 40px;
+  background: linear-gradient(#fff, rgba(255,255,255,0));
+  pointer-events: none;
+}
+
+.cr-section .narrative-col {
+  width: 90% !important;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 70px;
+  pointer-events: none; 
+}
+
+.cr-section .narrative-col .narrative {
+  text-align: left;
+}
+
+#chart-wrap {
+  position: relative;
+  width: 100%;
+  z-index: 3;
+  pointer-events: auto;
+}
+
+#chart-tip {
+  position: absolute;
+  top: 40%;          
+  left: 80%;          
+  transform: translateX(-50%);
+  background: rgba(34, 34, 34, 0.6);   
+  color: #fff;
+  font-size: 16px;
+  padding: 0.5%;
+  text-align: center;
+  border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.25);
+  pointer-events: none;            
+  z-index: 5;
+  animation: tip-bounce 1.6s ease-in-out infinite;
+  transition: opacity .6s ease;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .6s ease, visibility .6s;
+}
+
+#chart-tip.show {
+  transition-delay: 1s; 
+  opacity: 1;
+  visibility: visible;
+}
+
+#chart-tip.hide { opacity: 0; visibility: hidden;}
+
+@keyframes tip-bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50%      { transform: translateX(-50%) translateY(-6px); }
+}
+</style>
+```
+::: {.transition}
+The end of Chapter 4 briefly explored average price change for stocks in the context of Beta, and Chapter 5 expands this by comparing average price change between different sectors and industries with respect to time.
+:::
+#### **The central question we'll be exploring this chapter:** how has investment risk based on the difference between the opening & closing price for an interval among different sectors changed over time?
+
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 1
+  Narrative arc: naive impression -> real pattern revealed -> zoom into detail
+  Each paragraph below = one scroll step. Keep them short (2-4 sentences).
+  The [@cr-plot1] tag ties a paragraph to the sticky chart; add {scale-by=...
+  pan-to="X%,Y%"} if you want that step to also pan/zoom the chart.
+  ============================================================================
+-->
+
+:::{.cr-section}
+
+**Price swings appear as pairs of symmetric spikes** <br>
+The difference between the opening and closing price in a year shows us the intensity of risk/gain for individual years. [@cr-plot1]
+
+**Basic Materials** <br> Most industries dealing with basic materials appear to have steady returns, with the exception of the Gold industry experiencing a major drop in 2011, and the Specialty Chemicals industries having some positive spikes in recent years.[@cr-plot1]
+
+**Communication Services** <br> There appear to be major swings within the Commmunication Serives sector, with Advertising Agencies taking an significant dive in 2026. [@cr-plot1]
+
+**Consumer Cyclical** <br> Most industries in this sector appear extremely stable, with the exception of Residential Construction, which displays serveral pairs of poisitve/negative spikes.[@cr-plot1]
+
+**Consumer Defensive** <br> All industries in this sector appear to be stable with the exception of Beverages - Brewers, which shows a exhibits single major pair of symmetric spikes between 2020 and 2022. [@cr-plot1]
+
+**Energy** <br> The Oil & Gas Equipment & Service Industry seems to be quite unstable, though the rest of the sector provides relatively steady gains. [@cr-plot1]
+
+**Financial Services** <br> The Insurance - Diversified industry was the only was to take a major dive during the 2008 financial crisis, and the Banks - Regional industry seems to have provided major positive gains within the past decade with little signs of negative peaks.[@cr-plot1]
+
+**Healthcare** <br> All industries within this sector started off relatively stable, but started experiencing major variablity after 2008. [@cr-plot1]
+
+**Industrials** <br> All industries started off stable, but started experiencing increased variability after 2018, with Engineering & Construction seeing a major positive spike in 2025, and Aerospace & Defense seeing a major negative spike in 2026. [@cr-plot1]
+
+**Real Estate** <br> The REIT - Specialty industry experienced a major dip in 2000, but saw numerous extreme positive spikes after 2010, while Real Estate Services started off stable, but started experiencing increased variability after 2010.[@cr-plot1]
+
+**Technology** <br> Most of the sector saw a peak and a dip during the Dot-com bubble crash in 2000 and saw a sharp increase in both price and variability after 2020.[@cr-plot1]
+
+**Utilitities** <br> The renewable industry saw a major positive spike in 1999, and the Utilities - Independant Power industry saw intense variability after 2022. [@cr-plot1]
+
+**All Sectors** <br> Click on the sectors in the legend to explore the industries within them. [@cr-plot1]
+
+:::{#cr-plot1}
+<div id="chart-wrap">
+  <div id="chart1"></div>
+  <div id="chart-tip">↑ Click on a legend to filter by industry</div>
+</div>
+<div id="caption1"></div>
+:::
+:::
+
+## Dashboard
+#### **Do the average yearly returns have any correlation with the state a company is based in?**
+This dashboard takes geographic data from chapter 1, focuses specifically on US-based companies, and views it through a historical lens.
+
+:::{#cr-dash}
+<div id="dash"></div>
+:::
+::: {.fig-cap}
+*Use the slider to scrub through different years, and click on a state to view the Top 5 Companies within that State.*
+:::
+Many states seem to house companies of the same/similar sectors as the other companies within them, which can affect the the average yearly returns based on the trends for those specific sectors.
+
+## Takeaway
+
+A sector label hides where the risk really is, as a few industries drive most of the large price moves, and a spike only matters relative to the stock's price.
+
+Most sectors stayed relatively for decades, and the large price difference spikes clustered in recent years. The sector with the biggest price difference spikes changed over time, from Energy to Consumer Cyclical around 2015. Within each sector, a few industries drove most of the movement, such as Gold, Residential Construction, and Oil & Gas Equipment & Services, while their neighbors stayed steady.
+
+Part of that rise may due to the fact that changes were measured in dollars, a stock with a higher share price produces taller spikes for the same percentage move, so taller spikes do not necessarily mean riskier stocks. What matters is the size of a price change relative to the stock's price, which is to say that the ratio between a two adjacent spikes matters more than their magnitude. Direction matters too, since a large gain followed by a similar-sized loss leaves an investor worse off than the bars alone suggest. Prices move in both directions, so some investors with a long horizon accept the volatility in hopes of higher returns, while risk-averse investors may prefer steadier industries. Larger price changes do not guarantee better returns.
+
+The state view checks this using percent returns, which put cheap and expensive stocks on the same scale. Companies in California, Texas, and Florida delivered steadier average returns than those in small states like Kansas and Montana. Many states are concentrated in a few related sectors, so a state's average often echoes the trends of the sectors based there. That makes geography analagous to sector exposure rather than a separate source of risk. Small states are also noisier: with few companies, one or two can dominate the average, so a single state's return says little on its own.
+
+For a beginner, the findings mean that it's important to check what industry an investment belongs to and how much its price moves relative to its level, not just the sector, recent dollar spikes, or where the company is based. It is also important to note that past price changes and past returns do not guarantee future results.
+
+::: {.transition}
+After exploring the trends among stocks across time, going back to the first chapter allows us to explore trends across geographies. Chapter 1 approaches the data with a lens that investigates relationships associated with a company's characteristics and geography.
+:::
+
+[Project limitations](limitations.qmd) ·  [Project references](reference.qmd)

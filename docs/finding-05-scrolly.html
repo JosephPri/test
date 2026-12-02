@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>The difference in opening and closing price within a year can help us assess the short term investing risk for different sectors and industries – Stock Investment Risk Assessment</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-0dbbca01a3eb91c5544239273a0f147d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/intersection-observer-polyfill-1.0.0/intersection-observer.js"></script>
+<script src="site_libs/quarto-contrib/scrollama-3.2.0/scrollama.min.js"></script>
+<script src="site_libs/quarto-contrib/closeread-0.1.0/closeread.js"></script>
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+<meta cr-debug-mode="false">
+<meta cr-remove-header-space="false">
+
+
+<link rel="stylesheet" href="site_libs/quarto-contrib/quarto-project/qmd-lab/closeread/closeread.css">
+<link rel="stylesheet" href="scrolly-layout.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./finding-01-martini.html">Findings</a></li><li class="breadcrumb-item"><a href="./finding-05-scrolly.html">Chapter 5: Historical Data</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Stock Investment Risk Assessment</a> 
+    </div>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Findings</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-01-martini.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 1: Company/Geography</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-02-scrolly.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 2: Financial Health</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-03-scrolly.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 3: Analyst Expectations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-04-scrolly.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 4: Financial Performance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-05-scrolly.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Chapter 5: Historical Data</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./limitations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Project Limitations</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./reference.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References &amp; Sources</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page-right" id="quarto-document-content" tabindex="-1">
+      <!-- user-provided yaml closeread style options -->
+      <style>
+        :root {
+          --cr-narrative-text-color-overlay: #000000;
+--cr-narrative-text-color-sidebar: #000000;
+--cr-narrative-font-size: 26px;
+--cr-narrative-background-color-sidebar: #FFFFFF;
+--cr-narrative-background-color-overlay: #FFFFFF;
+--cr-section-background-color: #FFFFFF;
+        }
+      </style>
+    
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./finding-01-martini.html">Findings</a></li><li class="breadcrumb-item"><a href="./finding-05-scrolly.html">Chapter 5: Historical Data</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">The difference in opening and closing price within a year can help us assess the short term investing risk for different sectors and industries</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-right">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="28" data-source-offset="-335"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 27;"><span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>spec1 <span class="op">=</span> <span class="fu">FileAttachment</span>(<span class="st">"charts/scrollytelling/chapter5_chart.json"</span>)<span class="op">.</span><span class="fu">json</span>()</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>specDash <span class="op">=</span> <span class="fu">FileAttachment</span>(<span class="st">"charts/scrollytelling/chapter5_dashboard.json"</span>)<span class="op">.</span><span class="fu">json</span>()</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>vegaEmbed <span class="op">=</span> <span class="pp">require</span>(<span class="st">"vega-embed@6.24.0"</span>)</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a><span class="co">// ============================================================================</span></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="co">// 2. CHART RENDERERS</span></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="co">// These blocks wait for Closeread to generate the target DOM nodes before</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a><span class="co">// binding a Vega view to them. Copy/paste this block per chart, renaming</span></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a><span class="co">// #chartN, specN, and the returned variable to match.</span></span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a><span class="co">// ============================================================================</span></span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>chart1 <span class="op">=</span> {</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> el<span class="op">;</span></span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>  <span class="cf">while</span> (<span class="op">!</span>(el <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#chart1"</span>))) {</span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>    <span class="cf">await</span> <span class="kw">new</span> <span class="bu">Promise</span>(r <span class="kw">=&gt;</span> <span class="pp">setTimeout</span>(r<span class="op">,</span> <span class="dv">100</span>))<span class="op">;</span></span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>  el<span class="op">.</span><span class="at">innerHTML</span> <span class="op">=</span> <span class="st">""</span><span class="op">;</span></span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> avail <span class="op">=</span> el<span class="op">.</span><span class="at">parentElement</span><span class="op">.</span><span class="at">clientWidth</span><span class="op">;</span>          <span class="co">// width of the content area</span></span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> sized <span class="op">=</span> {</span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>  <span class="op">...</span>spec1<span class="op">,</span></span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a>  <span class="dt">width</span><span class="op">:</span> <span class="dv">1000</span><span class="op">,</span></span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>  <span class="dt">height</span><span class="op">:</span> <span class="dv">400</span><span class="op">,</span></span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>  <span class="dt">padding</span><span class="op">:</span> { <span class="dt">left</span><span class="op">:</span> <span class="dv">5</span><span class="op">,</span> <span class="dt">top</span><span class="op">:</span> <span class="dv">5</span><span class="op">,</span> <span class="dt">bottom</span><span class="op">:</span> <span class="dv">5</span><span class="op">,</span> <span class="dt">right</span><span class="op">:</span> <span class="dv">150</span> }<span class="op">,</span></span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>  <span class="dt">autosize</span><span class="op">:</span> { <span class="dt">type</span><span class="op">:</span> <span class="st">"fit"</span><span class="op">,</span> <span class="dt">contains</span><span class="op">:</span> <span class="st">"padding"</span> }</span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>}<span class="op">;</span></span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> result <span class="op">=</span> <span class="cf">await</span> <span class="fu">vegaEmbed</span>(el<span class="op">,</span> sized<span class="op">,</span> { <span class="dt">renderer</span><span class="op">:</span> <span class="st">"canvas"</span><span class="op">,</span> <span class="dt">actions</span><span class="op">:</span> <span class="kw">false</span> })<span class="op">;</span></span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> result<span class="op">.</span><span class="at">view</span><span class="op">;</span></span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a>dash <span class="op">=</span> {</span>
+<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> el<span class="op">;</span></span>
+<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a>  <span class="cf">while</span> (<span class="op">!</span>(el <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#dash"</span>))) {</span>
+<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a>    <span class="cf">await</span> <span class="kw">new</span> <span class="bu">Promise</span>(r <span class="kw">=&gt;</span> <span class="pp">setTimeout</span>(r<span class="op">,</span> <span class="dv">100</span>))<span class="op">;</span></span>
+<span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a>  el<span class="op">.</span><span class="at">innerHTML</span> <span class="op">=</span> <span class="st">""</span><span class="op">;</span></span>
+<span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> result <span class="op">=</span> <span class="cf">await</span> <span class="fu">vegaEmbed</span>(el<span class="op">,</span> specDash<span class="op">,</span> { <span class="dt">renderer</span><span class="op">:</span> <span class="st">"canvas"</span><span class="op">,</span> <span class="dt">actions</span><span class="op">:</span> <span class="kw">false</span> })<span class="op">;</span></span>
+<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> result<span class="op">.</span><span class="at">view</span><span class="op">;</span></span>
+<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-1-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-1-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-1-5" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="87" data-source-offset="-906"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 86;"><span id="cb2-87"><a href="#cb2-87" aria-hidden="true" tabindex="-1"></a>updateChartSignals <span class="op">=</span> {</span>
+<span id="cb2-88"><a href="#cb2-88" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> step <span class="op">=</span> crTriggerIndex<span class="op">;</span></span>
+<span id="cb2-89"><a href="#cb2-89" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-90"><a href="#cb2-90" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (step <span class="op">===</span> <span class="dv">1</span> <span class="op">&amp;&amp;</span> <span class="op">!</span><span class="bu">window</span><span class="op">.</span><span class="at">_tipShown</span>) {</span>
+<span id="cb2-91"><a href="#cb2-91" aria-hidden="true" tabindex="-1"></a>    <span class="bu">window</span><span class="op">.</span><span class="at">_tipShown</span> <span class="op">=</span> <span class="kw">true</span><span class="op">;</span>                      </span>
+<span id="cb2-92"><a href="#cb2-92" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> tip <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#chart-tip"</span>)<span class="op">;</span></span>
+<span id="cb2-93"><a href="#cb2-93" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (tip) {</span>
+<span id="cb2-94"><a href="#cb2-94" aria-hidden="true" tabindex="-1"></a>      tip<span class="op">.</span><span class="at">classList</span><span class="op">.</span><span class="fu">add</span>(<span class="st">"show"</span>)<span class="op">;</span></span>
+<span id="cb2-95"><a href="#cb2-95" aria-hidden="true" tabindex="-1"></a>      <span class="pp">setTimeout</span>(() <span class="kw">=&gt;</span> tip<span class="op">.</span><span class="at">classList</span><span class="op">.</span><span class="fu">add</span>(<span class="st">"hide"</span>)<span class="op">,</span> <span class="dv">8000</span>)<span class="op">;</span>   </span>
+<span id="cb2-96"><a href="#cb2-96" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb2-97"><a href="#cb2-97" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb2-98"><a href="#cb2-98" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb2-99"><a href="#cb2-99" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="op">!</span>chart1 <span class="op">||</span> <span class="kw">typeof</span> chart1<span class="op">.</span><span class="at">data</span> <span class="op">!==</span> <span class="st">"function"</span>) <span class="cf">return</span><span class="op">;</span></span>
+<span id="cb2-100"><a href="#cb2-100" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-101"><a href="#cb2-101" aria-hidden="true" tabindex="-1"></a>  <span class="bu">window</span><span class="op">.</span><span class="at">_stepToken</span> <span class="op">=</span> (<span class="bu">window</span><span class="op">.</span><span class="at">_stepToken</span> <span class="op">??</span> <span class="dv">0</span>) <span class="op">+</span> <span class="dv">1</span><span class="op">;</span></span>
+<span id="cb2-102"><a href="#cb2-102" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> token <span class="op">=</span> <span class="bu">window</span><span class="op">.</span><span class="at">_stepToken</span><span class="op">;</span></span>
+<span id="cb2-103"><a href="#cb2-103" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-104"><a href="#cb2-104" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> el <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#chart1"</span>)<span class="op">;</span></span>
+<span id="cb2-105"><a href="#cb2-105" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-106"><a href="#cb2-106" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> sectors <span class="op">=</span> [<span class="kw">null</span><span class="op">,</span></span>
+<span id="cb2-107"><a href="#cb2-107" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Basic Materials"</span><span class="op">,</span></span>
+<span id="cb2-108"><a href="#cb2-108" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Communication Services"</span><span class="op">,</span></span>
+<span id="cb2-109"><a href="#cb2-109" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Consumer Cyclical"</span><span class="op">,</span></span>
+<span id="cb2-110"><a href="#cb2-110" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Consumer Defensive"</span><span class="op">,</span></span>
+<span id="cb2-111"><a href="#cb2-111" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Energy"</span><span class="op">,</span></span>
+<span id="cb2-112"><a href="#cb2-112" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Financial Services"</span><span class="op">,</span></span>
+<span id="cb2-113"><a href="#cb2-113" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Healthcare"</span><span class="op">,</span></span>
+<span id="cb2-114"><a href="#cb2-114" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Industrials"</span><span class="op">,</span></span>
+<span id="cb2-115"><a href="#cb2-115" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Real Estate"</span><span class="op">,</span></span>
+<span id="cb2-116"><a href="#cb2-116" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Technology"</span><span class="op">,</span></span>
+<span id="cb2-117"><a href="#cb2-117" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Utilities"</span>]<span class="op">;</span></span>
+<span id="cb2-118"><a href="#cb2-118" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> target <span class="op">=</span> sectors[step] <span class="op">??</span> <span class="kw">null</span><span class="op">;</span></span>
+<span id="cb2-119"><a href="#cb2-119" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-120"><a href="#cb2-120" aria-hidden="true" tabindex="-1"></a>  el<span class="op">.</span><span class="at">style</span><span class="op">.</span><span class="at">transition</span> <span class="op">=</span> <span class="st">"opacity 0.2s ease"</span><span class="op">;</span></span>
+<span id="cb2-121"><a href="#cb2-121" aria-hidden="true" tabindex="-1"></a>  el<span class="op">.</span><span class="at">style</span><span class="op">.</span><span class="at">opacity</span> <span class="op">=</span> <span class="st">"0.3"</span><span class="op">;</span></span>
+<span id="cb2-122"><a href="#cb2-122" aria-hidden="true" tabindex="-1"></a>  <span class="cf">await</span> <span class="kw">new</span> <span class="bu">Promise</span>(r <span class="kw">=&gt;</span> <span class="pp">setTimeout</span>(r<span class="op">,</span> <span class="dv">200</span>))<span class="op">;</span></span>
+<span id="cb2-123"><a href="#cb2-123" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (token <span class="op">!==</span> <span class="bu">window</span><span class="op">.</span><span class="at">_stepToken</span>) <span class="cf">return</span><span class="op">;</span></span>
+<span id="cb2-124"><a href="#cb2-124" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-125"><a href="#cb2-125" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (target <span class="op">===</span> <span class="kw">null</span>) {</span>
+<span id="cb2-126"><a href="#cb2-126" aria-hidden="true" tabindex="-1"></a>    chart1<span class="op">.</span><span class="fu">data</span>(<span class="st">"sector_select_store"</span><span class="op">,</span> [])<span class="op">;</span></span>
+<span id="cb2-127"><a href="#cb2-127" aria-hidden="true" tabindex="-1"></a>  } <span class="cf">else</span> {</span>
+<span id="cb2-128"><a href="#cb2-128" aria-hidden="true" tabindex="-1"></a>    chart1<span class="op">.</span><span class="fu">data</span>(<span class="st">"sector_select_store"</span><span class="op">,</span> [{</span>
+<span id="cb2-129"><a href="#cb2-129" aria-hidden="true" tabindex="-1"></a>      <span class="dt">unit</span><span class="op">:</span> <span class="st">"layer_0"</span><span class="op">,</span></span>
+<span id="cb2-130"><a href="#cb2-130" aria-hidden="true" tabindex="-1"></a>      <span class="dt">fields</span><span class="op">:</span> [{<span class="dt">type</span><span class="op">:</span> <span class="st">"E"</span><span class="op">,</span> <span class="dt">field</span><span class="op">:</span> <span class="st">"sector"</span>}]<span class="op">,</span></span>
+<span id="cb2-131"><a href="#cb2-131" aria-hidden="true" tabindex="-1"></a>      <span class="dt">values</span><span class="op">:</span> [target]</span>
+<span id="cb2-132"><a href="#cb2-132" aria-hidden="true" tabindex="-1"></a>    }])<span class="op">;</span></span>
+<span id="cb2-133"><a href="#cb2-133" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb2-134"><a href="#cb2-134" aria-hidden="true" tabindex="-1"></a>  <span class="cf">await</span> chart1<span class="op">.</span><span class="fu">runAsync</span>()<span class="op">;</span></span>
+<span id="cb2-135"><a href="#cb2-135" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (token <span class="op">!==</span> <span class="bu">window</span><span class="op">.</span><span class="at">_stepToken</span>) <span class="cf">return</span><span class="op">;</span></span>
+<span id="cb2-136"><a href="#cb2-136" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-137"><a href="#cb2-137" aria-hidden="true" tabindex="-1"></a>  el<span class="op">.</span><span class="at">style</span><span class="op">.</span><span class="at">opacity</span> <span class="op">=</span> <span class="st">"1"</span><span class="op">;</span></span>
+<span id="cb2-138"><a href="#cb2-138" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb2-139"><a href="#cb2-139" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-140"><a href="#cb2-140" aria-hidden="true" tabindex="-1"></a>updateCaption <span class="op">=</span> {</span>
+<span id="cb2-141"><a href="#cb2-141" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> step <span class="op">=</span> crTriggerIndex <span class="op">??</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb2-142"><a href="#cb2-142" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> cap <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#caption1"</span>)<span class="op">;</span></span>
+<span id="cb2-143"><a href="#cb2-143" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> cards <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">querySelectorAll</span>(<span class="st">".cr-section .narrative"</span>)<span class="op">;</span></span>
+<span id="cb2-144"><a href="#cb2-144" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="op">!</span>cap <span class="op">||</span> <span class="op">!</span>cards[step]) <span class="cf">return</span><span class="op">;</span></span>
+<span id="cb2-145"><a href="#cb2-145" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-146"><a href="#cb2-146" aria-hidden="true" tabindex="-1"></a>  <span class="bu">window</span><span class="op">.</span><span class="at">_capToken</span> <span class="op">=</span> (<span class="bu">window</span><span class="op">.</span><span class="at">_capToken</span> <span class="op">??</span> <span class="dv">0</span>) <span class="op">+</span> <span class="dv">1</span><span class="op">;</span></span>
+<span id="cb2-147"><a href="#cb2-147" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> token <span class="op">=</span> <span class="bu">window</span><span class="op">.</span><span class="at">_capToken</span><span class="op">;</span></span>
+<span id="cb2-148"><a href="#cb2-148" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-149"><a href="#cb2-149" aria-hidden="true" tabindex="-1"></a>  cap<span class="op">.</span><span class="at">style</span><span class="op">.</span><span class="at">opacity</span> <span class="op">=</span> <span class="st">"0"</span><span class="op">;</span></span>
+<span id="cb2-150"><a href="#cb2-150" aria-hidden="true" tabindex="-1"></a>  <span class="cf">await</span> <span class="kw">new</span> <span class="bu">Promise</span>(r <span class="kw">=&gt;</span> <span class="pp">setTimeout</span>(r<span class="op">,</span> <span class="dv">200</span>))<span class="op">;</span></span>
+<span id="cb2-151"><a href="#cb2-151" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (token <span class="op">!==</span> <span class="bu">window</span><span class="op">.</span><span class="at">_capToken</span>) <span class="cf">return</span><span class="op">;</span></span>
+<span id="cb2-152"><a href="#cb2-152" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-153"><a href="#cb2-153" aria-hidden="true" tabindex="-1"></a>  cap<span class="op">.</span><span class="at">innerHTML</span> <span class="op">=</span> cards[step]<span class="op">.</span><span class="at">innerHTML</span><span class="op">;</span></span>
+<span id="cb2-154"><a href="#cb2-154" aria-hidden="true" tabindex="-1"></a>  cap<span class="op">.</span><span class="at">style</span><span class="op">.</span><span class="at">opacity</span> <span class="op">=</span> <span class="st">"1"</span><span class="op">;</span></span>
+<span id="cb2-155"><a href="#cb2-155" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb2-156"><a href="#cb2-156" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-157"><a href="#cb2-157" aria-hidden="true" tabindex="-1"></a>tipDismiss <span class="op">=</span> {</span>
+<span id="cb2-158"><a href="#cb2-158" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> t<span class="op">;</span></span>
+<span id="cb2-159"><a href="#cb2-159" aria-hidden="true" tabindex="-1"></a>  <span class="cf">while</span> (<span class="op">!</span>(t <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#chart-tip"</span>))) {</span>
+<span id="cb2-160"><a href="#cb2-160" aria-hidden="true" tabindex="-1"></a>    <span class="cf">await</span> <span class="kw">new</span> <span class="bu">Promise</span>(r <span class="kw">=&gt;</span> <span class="pp">setTimeout</span>(r<span class="op">,</span> <span class="dv">100</span>))<span class="op">;</span></span>
+<span id="cb2-161"><a href="#cb2-161" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb2-162"><a href="#cb2-162" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> chartEl <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">querySelector</span>(<span class="st">"#chart1"</span>)<span class="op">;</span></span>
+<span id="cb2-163"><a href="#cb2-163" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> hide <span class="op">=</span> () <span class="kw">=&gt;</span> t<span class="op">.</span><span class="at">classList</span><span class="op">.</span><span class="fu">add</span>(<span class="st">"hide"</span>)<span class="op">;</span></span>
+<span id="cb2-164"><a href="#cb2-164" aria-hidden="true" tabindex="-1"></a>  chartEl<span class="op">.</span><span class="fu">addEventListener</span>(<span class="st">"pointerdown"</span><span class="op">,</span> hide<span class="op">,</span> { <span class="dt">once</span><span class="op">:</span> <span class="kw">true</span> })<span class="op">;</span></span>
+<span id="cb2-165"><a href="#cb2-165" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display hidden">
+<div>
+<div id="ojs-cell-2-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<style>
+#chart1 {
+  width: 100%;
+  max-width: none;        
+  margin: 0 auto;
+  margin-left: 7%;
+}
+
+#chart1 .vega-embed {
+  display: flex !important;
+  justify-content: center;
+  width: 100%;
+}
+
+#chart1 canvas { display: block; margin: 2vh auto 0; }
+
+.transition { font-size: 1.35rem; line-height: 1.5; color: #222; background: #f1f1f1; border-left: 6px solid #8a8a8a; border-radius: 0 8px 8px 0; padding: 18px 24px;}
+.transition p { margin: 0; }
+.transition strong { color: #222; }
+
+.cr-section .sticky-col-stack {
+  width: 100% !important;       
+  max-width: none !important;
+  margin-left: 0 !important;    
+  display: flex;
+  justify-content: center;
+  height: auto !important;
+  align-items: flex-start;
+  background: #fff;
+  top: 20vh !important;   
+  pointer-events: auto;
+  z-index: 2;
+}
+
+#caption1 {
+  transition: opacity 0.2s ease;
+  max-width: 80%;
+  margin: 0 auto;
+  padding: 12px 0;
+  font-size: 26px;
+  line-height: 1.5;
+  text-align: center;
+  min-height: 7em;         
+}
+
+.cr-section .narrative {
+  opacity: 0 !important;
+  pointer-events: none;
+  height: 25vh;             
+  min-height: 0;
+  background: transparent !important;
+}
+
+.cr-section .sticky-col-stack::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;                     
+  height: 40px;
+  background: linear-gradient(#fff, rgba(255,255,255,0));
+  pointer-events: none;
+}
+
+.cr-section .narrative-col {
+  width: 90% !important;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 70px;
+  pointer-events: none; 
+}
+
+.cr-section .narrative-col .narrative {
+  text-align: left;
+}
+
+#chart-wrap {
+  position: relative;
+  width: 100%;
+  z-index: 3;
+  pointer-events: auto;
+}
+
+#chart-tip {
+  position: absolute;
+  top: 40%;          
+  left: 80%;          
+  transform: translateX(-50%);
+  background: rgba(34, 34, 34, 0.6);   
+  color: #fff;
+  font-size: 16px;
+  padding: 0.5%;
+  text-align: center;
+  border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.25);
+  pointer-events: none;            
+  z-index: 5;
+  animation: tip-bounce 1.6s ease-in-out infinite;
+  transition: opacity .6s ease;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .6s ease, visibility .6s;
+}
+
+#chart-tip.show {
+  transition-delay: 1s; 
+  opacity: 1;
+  visibility: visible;
+}
+
+#chart-tip.hide { opacity: 0; visibility: hidden;}
+
+@keyframes tip-bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50%      { transform: translateX(-50%) translateY(-6px); }
+}
+</style>
+<div class="transition">
+<p>The end of Chapter 4 briefly explored average price change for stocks in the context of Beta, and Chapter 5 expands this by comparing average price change between different sectors and industries with respect to time.</p>
+</div>
+<section id="the-central-question-well-be-exploring-this-chapter-how-has-investment-risk-based-on-the-difference-between-the-opening-closing-price-for-an-interval-among-different-sectors-changed-over-time" class="level4">
+<h4 class="anchored" data-anchor-id="the-central-question-well-be-exploring-this-chapter-how-has-investment-risk-based-on-the-difference-between-the-opening-closing-price-for-an-interval-among-different-sectors-changed-over-time"><strong>The central question we’ll be exploring this chapter:</strong> how has investment risk based on the difference between the opening &amp; closing price for an interval among different sectors changed over time?</h4>
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 1
+  Narrative arc: naive impression -> real pattern revealed -> zoom into detail
+  Each paragraph below = one scroll step. Keep them short (2-4 sentences).
+  The [@cr-plot1] tag ties a paragraph to the sticky chart; add {scale-by=...
+  pan-to="X%,Y%"} if you want that step to also pan/zoom the chart.
+  ============================================================================
+-->
+<div class="cr-section cr-column-screen overlay-center">
+<div class="narrative-col">
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Price swings appear as pairs of symmetric spikes</strong> <br> The difference between the opening and closing price in a year shows us the intensity of risk/gain for individual years.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Basic Materials</strong> <br> Most industries dealing with basic materials appear to have steady returns, with the exception of the Gold industry experiencing a major drop in 2011, and the Specialty Chemicals industries having some positive spikes in recent years.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Communication Services</strong> <br> There appear to be major swings within the Commmunication Serives sector, with Advertising Agencies taking an significant dive in 2026.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Consumer Cyclical</strong> <br> Most industries in this sector appear extremely stable, with the exception of Residential Construction, which displays serveral pairs of poisitve/negative spikes.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Consumer Defensive</strong> <br> All industries in this sector appear to be stable with the exception of Beverages - Brewers, which shows a exhibits single major pair of symmetric spikes between 2020 and 2022.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Energy</strong> <br> The Oil &amp; Gas Equipment &amp; Service Industry seems to be quite unstable, though the rest of the sector provides relatively steady gains.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Financial Services</strong> <br> The Insurance - Diversified industry was the only was to take a major dive during the 2008 financial crisis, and the Banks - Regional industry seems to have provided major positive gains within the past decade with little signs of negative peaks.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Healthcare</strong> <br> All industries within this sector started off relatively stable, but started experiencing major variablity after 2008.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Industrials</strong> <br> All industries started off stable, but started experiencing increased variability after 2018, with Engineering &amp; Construction seeing a major positive spike in 2025, and Aerospace &amp; Defense seeing a major negative spike in 2026.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Real Estate</strong> <br> The REIT - Specialty industry experienced a major dip in 2000, but saw numerous extreme positive spikes after 2010, while Real Estate Services started off stable, but started experiencing increased variability after 2010.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Technology</strong> <br> Most of the sector saw a peak and a dip during the Dot-com bubble crash in 2000 and saw a sharp increase in both price and variability after 2020.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>Utilitities</strong> <br> The renewable industry saw a major positive spike in 1999, and the Utilities - Independant Power industry saw intense variability after 2022.</p>
+</div>
+</div>
+<div class="trigger new-trigger" data-focus-on="cr-plot1">
+<div class="narrative">
+<p><strong>All Sectors</strong> <br> Click on the sectors in the legend to explore the industries within them.</p>
+</div>
+</div>
+</div>
+<div class="sticky-col">
+<div class="sticky-col-stack">
+<div id="cr-plot1" class="sticky">
+<div id="chart-wrap">
+<div id="chart1">
+
+</div>
+<div id="chart-tip">
+↑ Click on a legend to filter by industry
+</div>
+</div>
+<div id="caption1">
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="dashboard" class="level2">
+<h2 class="anchored" data-anchor-id="dashboard">Dashboard</h2>
+<section id="do-the-average-yearly-returns-have-any-correlation-with-the-state-a-company-is-based-in" class="level4">
+<h4 class="anchored" data-anchor-id="do-the-average-yearly-returns-have-any-correlation-with-the-state-a-company-is-based-in"><strong>Do the average yearly returns have any correlation with the state a company is based in?</strong></h4>
+<p>This dashboard takes geographic data from chapter 1, focuses specifically on US-based companies, and views it through a historical lens.</p>
+<div id="cr-dash">
+<div id="dash">
+
+</div>
+</div>
+<div class="fig-cap">
+<p><em>Use the slider to scrub through different years, and click on a state to view the Top 5 Companies within that State.</em></p>
+</div>
+<p>Many states seem to house companies of the same/similar sectors as the other companies within them, which can affect the the average yearly returns based on the trends for those specific sectors.</p>
+</section>
+</section>
+<section id="takeaway" class="level2">
+<h2 class="anchored" data-anchor-id="takeaway">Takeaway</h2>
+<p>A sector label hides where the risk really is, as a few industries drive most of the large price moves, and a spike only matters relative to the stock’s price.</p>
+<p>Most sectors stayed relatively for decades, and the large price difference spikes clustered in recent years. The sector with the biggest price difference spikes changed over time, from Energy to Consumer Cyclical around 2015. Within each sector, a few industries drove most of the movement, such as Gold, Residential Construction, and Oil &amp; Gas Equipment &amp; Services, while their neighbors stayed steady.</p>
+<p>Part of that rise may due to the fact that changes were measured in dollars, a stock with a higher share price produces taller spikes for the same percentage move, so taller spikes do not necessarily mean riskier stocks. What matters is the size of a price change relative to the stock’s price, which is to say that the ratio between a two adjacent spikes matters more than their magnitude. Direction matters too, since a large gain followed by a similar-sized loss leaves an investor worse off than the bars alone suggest. Prices move in both directions, so some investors with a long horizon accept the volatility in hopes of higher returns, while risk-averse investors may prefer steadier industries. Larger price changes do not guarantee better returns.</p>
+<p>The state view checks this using percent returns, which put cheap and expensive stocks on the same scale. Companies in California, Texas, and Florida delivered steadier average returns than those in small states like Kansas and Montana. Many states are concentrated in a few related sectors, so a state’s average often echoes the trends of the sectors based there. That makes geography analagous to sector exposure rather than a separate source of risk. Small states are also noisier: with few companies, one or two can dominate the average, so a single state’s return says little on its own.</p>
+<p>For a beginner, the findings mean that it’s important to check what industry an investment belongs to and how much its price moves relative to its level, not just the sector, recent dollar spikes, or where the company is based. It is also important to note that past price changes and past returns do not guarantee future results.</p>
+<div class="transition">
+<p>After exploring the trends among stocks across time, going back to the first chapter allows us to explore trends across geographies. Chapter 1 approaches the data with a lens that investigates relationships associated with a company’s characteristics and geography.</p>
+</div>
+<p><a href="./limitations.html">Project limitations</a> · <a href="./reference.html">Project references</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IlxyXG4vLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09XHJcbi8vIDEuIERBVEEgRklMRSBBVFRBQ0hNRU5UU1xyXG4vLyBQb2ludCBlYWNoIHNwZWNOIGF0IHRoZSBBbHRhaXItZXhwb3J0ZWQgSlNPTiBmb3IgdGhhdCBjaGFydC5cclxuLy8gQWRkL3JlbW92ZSBsaW5lcyBoZXJlIHRvIG1hdGNoIGhvd2V2ZXIgbWFueSBpbnRlcmFjdGl2ZSBjaGFydHMgeW91IGhhdmUuXHJcbi8vID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT1cclxuc3BlYzEgPSBGaWxlQXR0YWNobWVudChcImNoYXJ0cy9zY3JvbGx5dGVsbGluZy9jaGFwdGVyNV9jaGFydC5qc29uXCIpLmpzb24oKVxyXG5zcGVjRGFzaCA9IEZpbGVBdHRhY2htZW50KFwiY2hhcnRzL3Njcm9sbHl0ZWxsaW5nL2NoYXB0ZXI1X2Rhc2hib2FyZC5qc29uXCIpLmpzb24oKVxyXG5cclxudmVnYUVtYmVkID0gcmVxdWlyZShcInZlZ2EtZW1iZWRANi4yNC4wXCIpXHJcblxyXG4vLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09XHJcbi8vIDIuIENIQVJUIFJFTkRFUkVSU1xyXG4vLyBUaGVzZSBibG9ja3Mgd2FpdCBmb3IgQ2xvc2VyZWFkIHRvIGdlbmVyYXRlIHRoZSB0YXJnZXQgRE9NIG5vZGVzIGJlZm9yZVxyXG4vLyBiaW5kaW5nIGEgVmVnYSB2aWV3IHRvIHRoZW0uIENvcHkvcGFzdGUgdGhpcyBibG9jayBwZXIgY2hhcnQsIHJlbmFtaW5nXHJcbi8vICNjaGFydE4sIHNwZWNOLCBhbmQgdGhlIHJldHVybmVkIHZhcmlhYmxlIHRvIG1hdGNoLlxyXG4vLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09XHJcbmNoYXJ0MSA9IHtcclxuICBsZXQgZWw7XHJcbiAgd2hpbGUgKCEoZWwgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKFwiI2NoYXJ0MVwiKSkpIHtcclxuICAgIGF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAxMDApKTtcclxuICB9XHJcbiAgZWwuaW5uZXJIVE1MID0gXCJcIjtcclxuICBjb25zdCBhdmFpbCA9IGVsLnBhcmVudEVsZW1lbnQuY2xpZW50V2lkdGg7ICAgICAgICAgIC8vIHdpZHRoIG9mIHRoZSBjb250ZW50IGFyZWFcclxuICBjb25zdCBzaXplZCA9IHtcclxuICAuLi5zcGVjMSxcclxuICB3aWR0aDogMTAwMCxcclxuICBoZWlnaHQ6IDQwMCxcclxuICBwYWRkaW5nOiB7IGxlZnQ6IDUsIHRvcDogNSwgYm90dG9tOiA1LCByaWdodDogMTUwIH0sXHJcbiAgYXV0b3NpemU6IHsgdHlwZTogXCJmaXRcIiwgY29udGFpbnM6IFwicGFkZGluZ1wiIH1cclxufTtcclxuICBjb25zdCByZXN1bHQgPSBhd2FpdCB2ZWdhRW1iZWQoZWwsIHNpemVkLCB7IHJlbmRlcmVyOiBcImNhbnZhc1wiLCBhY3Rpb25zOiBmYWxzZSB9KTtcclxuICByZXR1cm4gcmVzdWx0LnZpZXc7XHJcbn1cclxuXHJcbmRhc2ggPSB7XHJcbiAgbGV0IGVsO1xyXG4gIHdoaWxlICghKGVsID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcihcIiNkYXNoXCIpKSkge1xyXG4gICAgYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDEwMCkpO1xyXG4gIH1cclxuICBlbC5pbm5lckhUTUwgPSBcIlwiO1xyXG4gIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHZlZ2FFbWJlZChlbCwgc3BlY0Rhc2gsIHsgcmVuZGVyZXI6IFwiY2FudmFzXCIsIGFjdGlvbnM6IGZhbHNlIH0pO1xyXG4gIHJldHVybiByZXN1bHQudmlldztcclxufVxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTIiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJcclxuLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PVxyXG4vLyAzLiBTQ1JPTExZVEVMTElORyBJTlRFUkFDVElPTiBMT0dJQyAoUkVBQ1RJVkUgU0lHTkFMUylcclxuLy8gTWFwcyBuYXJyYXRpdmUgc3RlcCBpbmRpY2VzIChjclRyaWdnZXJJbmRleCkgdG8geW91ciBWZWdhIHBhcmFtZXRlcnMuXHJcbi8vIGNyVHJpZ2dlckluZGV4IGlzIDAtYmFzZWQgYWNyb3NzIHRoZSBkb2N1bWVudCwgc28gbG9nIGl0IHdpdGhcclxuLy8gY29uc29sZS5sb2coY3JUcmlnZ2VySW5kZXgpIHdoaWxlIHNjcm9sbGluZyB0byBjb25maXJtIHRoZSBudW1iZXJzIGJlbG93XHJcbi8vIGFjdHVhbGx5IGNvcnJlc3BvbmQgdG8gdGhlIHN0ZXBzIHlvdSB0aGluayB0aGV5IGRvLlxyXG4vL1xyXG4vLyBQYXR0ZXJuIGZvciBhIE1VTFRJLVNFTEVDVCBhcnJheSBwYXJhbSAoZS5nLiBoaWdobGlnaHRpbmcgY2F0ZWdvcmllcyk6XHJcbi8vICAgYXdhaXQgY2hhcnROLnNpZ25hbChcInBhcmFtTmFtZVwiLCBbXCJBbHBoYVwiLCBcIkJldGFcIl0pLnJ1bkFzeW5jKCk7XHJcbi8vICAgLT4gQWx0YWlyIGNvbmRpdGlvbiBtdXN0IHVzZSBpbmRleG9mKHBhcmFtTmFtZSwgZGF0dW0uRmllbGQpICE9PSAtMVxyXG4vL1xyXG4vLyBQYXR0ZXJuIGZvciBhIFNDQUxBUiBwYXJhbSAoZS5nLiBhIG51bWVyaWMgdGhyZXNob2xkKTpcclxuLy8gICBhd2FpdCBjaGFydE4uc2lnbmFsKFwicGFyYW1OYW1lXCIsIDYuMCkucnVuQXN5bmMoKTtcclxuLy8gICAtPiBBbHRhaXIgY29uZGl0aW9uIGNhbiB1c2UgZGF0dW0uRmllbGQgPj0gcGFyYW1OYW1lIGRpcmVjdGx5XHJcbi8vID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT1cclxudXBkYXRlQ2hhcnRTaWduYWxzID0ge1xyXG4gIGNvbnN0IHN0ZXAgPSBjclRyaWdnZXJJbmRleDtcclxuXHJcbiAgaWYgKHN0ZXAgPT09IDEgJiYgIXdpbmRvdy5fdGlwU2hvd24pIHtcclxuICAgIHdpbmRvdy5fdGlwU2hvd24gPSB0cnVlOyAgICAgICAgICAgICAgICAgICAgICBcclxuICAgIGNvbnN0IHRpcCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoXCIjY2hhcnQtdGlwXCIpO1xyXG4gICAgaWYgKHRpcCkge1xyXG4gICAgICB0aXAuY2xhc3NMaXN0LmFkZChcInNob3dcIik7XHJcbiAgICAgIHNldFRpbWVvdXQoKCkgPT4gdGlwLmNsYXNzTGlzdC5hZGQoXCJoaWRlXCIpLCA4MDAwKTsgICBcclxuICAgIH1cclxuICB9XHJcbiAgXHJcbiAgaWYgKCFjaGFydDEgfHwgdHlwZW9mIGNoYXJ0MS5kYXRhICE9PSBcImZ1bmN0aW9uXCIpIHJldHVybjtcclxuXHJcbiAgd2luZG93Ll9zdGVwVG9rZW4gPSAod2luZG93Ll9zdGVwVG9rZW4gPz8gMCkgKyAxO1xyXG4gIGNvbnN0IHRva2VuID0gd2luZG93Ll9zdGVwVG9rZW47XHJcblxyXG4gIGNvbnN0IGVsID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcihcIiNjaGFydDFcIik7XHJcblxyXG4gIGNvbnN0IHNlY3RvcnMgPSBbbnVsbCxcclxuICAgICAgICAgICAgICAgICAgXCJCYXNpYyBNYXRlcmlhbHNcIixcclxuICAgICAgICAgICAgICAgICAgXCJDb21tdW5pY2F0aW9uIFNlcnZpY2VzXCIsXHJcbiAgICAgICAgICAgICAgICAgIFwiQ29uc3VtZXIgQ3ljbGljYWxcIixcclxuICAgICAgICAgICAgICAgICAgXCJDb25zdW1lciBEZWZlbnNpdmVcIixcclxuICAgICAgICAgICAgICAgICAgXCJFbmVyZ3lcIixcclxuICAgICAgICAgICAgICAgICAgXCJGaW5hbmNpYWwgU2VydmljZXNcIixcclxuICAgICAgICAgICAgICAgICAgXCJIZWFsdGhjYXJlXCIsXHJcbiAgICAgICAgICAgICAgICAgIFwiSW5kdXN0cmlhbHNcIixcclxuICAgICAgICAgICAgICAgICAgXCJSZWFsIEVzdGF0ZVwiLFxyXG4gICAgICAgICAgICAgICAgICBcIlRlY2hub2xvZ3lcIixcclxuICAgICAgICAgICAgICAgICAgXCJVdGlsaXRpZXNcIl07XHJcbiAgY29uc3QgdGFyZ2V0ID0gc2VjdG9yc1tzdGVwXSA/PyBudWxsO1xyXG5cclxuICBlbC5zdHlsZS50cmFuc2l0aW9uID0gXCJvcGFjaXR5IDAuMnMgZWFzZVwiO1xyXG4gIGVsLnN0eWxlLm9wYWNpdHkgPSBcIjAuM1wiO1xyXG4gIGF3YWl0IG5ldyBQcm9taXNlKHIgPT4gc2V0VGltZW91dChyLCAyMDApKTtcclxuICBpZiAodG9rZW4gIT09IHdpbmRvdy5fc3RlcFRva2VuKSByZXR1cm47XHJcblxyXG4gIGlmICh0YXJnZXQgPT09IG51bGwpIHtcclxuICAgIGNoYXJ0MS5kYXRhKFwic2VjdG9yX3NlbGVjdF9zdG9yZVwiLCBbXSk7XHJcbiAgfSBlbHNlIHtcclxuICAgIGNoYXJ0MS5kYXRhKFwic2VjdG9yX3NlbGVjdF9zdG9yZVwiLCBbe1xyXG4gICAgICB1bml0OiBcImxheWVyXzBcIixcclxuICAgICAgZmllbGRzOiBbe3R5cGU6IFwiRVwiLCBmaWVsZDogXCJzZWN0b3JcIn1dLFxyXG4gICAgICB2YWx1ZXM6IFt0YXJnZXRdXHJcbiAgICB9XSk7XHJcbiAgfVxyXG4gIGF3YWl0IGNoYXJ0MS5ydW5Bc3luYygpO1xyXG4gIGlmICh0b2tlbiAhPT0gd2luZG93Ll9zdGVwVG9rZW4pIHJldHVybjtcclxuXHJcbiAgZWwuc3R5bGUub3BhY2l0eSA9IFwiMVwiO1xyXG59XHJcblxyXG51cGRhdGVDYXB0aW9uID0ge1xyXG4gIGNvbnN0IHN0ZXAgPSBjclRyaWdnZXJJbmRleCA/PyAwO1xyXG4gIGNvbnN0IGNhcCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoXCIjY2FwdGlvbjFcIik7XHJcbiAgY29uc3QgY2FyZHMgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKFwiLmNyLXNlY3Rpb24gLm5hcnJhdGl2ZVwiKTtcclxuICBpZiAoIWNhcCB8fCAhY2FyZHNbc3RlcF0pIHJldHVybjtcclxuXHJcbiAgd2luZG93Ll9jYXBUb2tlbiA9ICh3aW5kb3cuX2NhcFRva2VuID8/IDApICsgMTtcclxuICBjb25zdCB0b2tlbiA9IHdpbmRvdy5fY2FwVG9rZW47XHJcblxyXG4gIGNhcC5zdHlsZS5vcGFjaXR5ID0gXCIwXCI7XHJcbiAgYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDIwMCkpO1xyXG4gIGlmICh0b2tlbiAhPT0gd2luZG93Ll9jYXBUb2tlbikgcmV0dXJuO1xyXG5cclxuICBjYXAuaW5uZXJIVE1MID0gY2FyZHNbc3RlcF0uaW5uZXJIVE1MO1xyXG4gIGNhcC5zdHlsZS5vcGFjaXR5ID0gXCIxXCI7XHJcbn1cclxuXHJcbnRpcERpc21pc3MgPSB7XHJcbiAgbGV0IHQ7XHJcbiAgd2hpbGUgKCEodCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoXCIjY2hhcnQtdGlwXCIpKSkge1xyXG4gICAgYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDEwMCkpO1xyXG4gIH1cclxuICBjb25zdCBjaGFydEVsID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcihcIiNjaGFydDFcIik7XHJcbiAgY29uc3QgaGlkZSA9ICgpID0+IHQuY2xhc3NMaXN0LmFkZChcImhpZGVcIik7XHJcbiAgY2hhcnRFbC5hZGRFdmVudExpc3RlbmVyKFwicG9pbnRlcmRvd25cIiwgaGlkZSwgeyBvbmNlOiB0cnVlIH0pO1xyXG59XHJcblxyXG4ifV19
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

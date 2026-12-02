@@ -1,0 +1,1101 @@
+symbol,sector
+BRK-B,Financial Services
+JPM,Financial Services
+V,Financial Services
+MA,Financial Services
+BAC,Financial Services
+HSBC,Financial Services
+MS,Financial Services
+GS,Financial Services
+RY,Financial Services
+WFC,Financial Services
+MUFG,Financial Services
+C,Financial Services
+AXP,Financial Services
+SAN,Financial Services
+TD,Financial Services
+BLK,Financial Services
+SCHW,Financial Services
+SMFG,Financial Services
+UBS,Financial Services
+BBVA,Financial Services
+BX,Financial Services
+CB,Financial Services
+PGR,Financial Services
+MFG,Financial Services
+COF,Financial Services
+SPGI,Financial Services
+ITUB,Financial Services
+BMO,Financial Services
+HDB,Financial Services
+BNS,Financial Services
+CME,Financial Services
+IBN,Financial Services
+CM,Financial Services
+HOOD,Financial Services
+BNY,Financial Services
+ING,Financial Services
+USB,Financial Services
+ICE,Financial Services
+PNC,Financial Services
+MRSH,Financial Services
+BN,Financial Services
+KKR,Financial Services
+MCO,Financial Services
+NU,Financial Services
+LYG,Financial Services
+TRV,Financial Services
+BCS,Financial Services
+BAM,Financial Services
+MFC,Financial Services
+APO,Financial Services
+NWG,Financial Services
+MET,Financial Services
+DB,Financial Services
+AJG,Financial Services
+ALL,Financial Services
+AON,Financial Services
+AFL,Financial Services
+TFC,Financial Services
+NDAQ,Financial Services
+VYLR,Financial Services
+STT,Financial Services
+PYPL,Financial Services
+COIN,Financial Services
+FITB,Financial Services
+AMP,Financial Services
+BBD,Financial Services
+SLF,Financial Services
+KB,Financial Services
+MSCI,Financial Services
+AIG,Financial Services
+IX,Financial Services
+IBKR,Financial Services
+PRU,Financial Services
+ARES,Financial Services
+HIG,Financial Services
+SHG,Financial Services
+RKT,Financial Services
+ACGL,Financial Services
+CBOE,Financial Services
+MTB,Financial Services
+HBAN,Financial Services
+NTRS,Financial Services
+RJF,Financial Services
+BAP,Financial Services
+PUK,Financial Services
+WRB,Financial Services
+WTW,Financial Services
+NMR,Financial Services
+AFRM,Financial Services
+CFG,Financial Services
+LPLA,Financial Services
+TW,Financial Services
+CINF,Financial Services
+CIB,Financial Services
+SYF,Financial Services
+FCNCA,Financial Services
+RF,Financial Services
+PFG,Financial Services
+TROW,Financial Services
+PS,Financial Services
+LLY,Healthcare
+JNJ,Healthcare
+ABBV,Healthcare
+MRK,Healthcare
+UNH,Healthcare
+NVS,Healthcare
+AZN,Healthcare
+TMO,Healthcare
+AMGN,Healthcare
+GILD,Healthcare
+ABT,Healthcare
+NVO,Healthcare
+PFE,Healthcare
+DHR,Healthcare
+ISRG,Healthcare
+VRTX,Healthcare
+BMY,Healthcare
+MDT,Healthcare
+CVS,Healthcare
+MCK,Healthcare
+SYK,Healthcare
+HCA,Healthcare
+SNY,Healthcare
+GSK,Healthcare
+MRNA,Healthcare
+ELV,Healthcare
+CI,Healthcare
+REGN,Healthcare
+BSX,Healthcare
+COR,Healthcare
+TAK,Healthcare
+NTRA,Healthcare
+CAH,Healthcare
+HUM,Healthcare
+ARGX,Healthcare
+BDX,Healthcare
+EW,Healthcare
+A,Healthcare
+VEEV,Healthcare
+TEVA,Healthcare
+MDLN,Healthcare
+IQV,Healthcare
+WAT,Healthcare
+ILMN,Healthcare
+IDXX,Healthcare
+HLN,Healthcare
+RVMD,Healthcare
+ONC,Healthcare
+BIIB,Healthcare
+RPRX,Healthcare
+RMD,Healthcare
+CNC,Healthcare
+DXCM,Healthcare
+ALNY,Healthcare
+MTD,Healthcare
+ALC,Healthcare
+ZTS,Healthcare
+GEHC,Healthcare
+WST,Healthcare
+ROIV,Healthcare
+DGX,Healthcare
+LH,Healthcare
+BNTX,Healthcare
+PHG,Healthcare
+UTHR,Healthcare
+INCY,Healthcare
+GH,Healthcare
+INSM,Healthcare
+GMAB,Healthcare
+THC,Healthcare
+STE,Healthcare
+VTRS,Healthcare
+RVTY,Healthcare
+MEDP,Healthcare
+ZBH,Healthcare
+ASND,Healthcare
+SOLV,Healthcare
+EXEL,Healthcare
+NBIX,Healthcare
+CRL,Healthcare
+JAZZ,Healthcare
+SMMT,Healthcare
+BTSG,Healthcare
+CORT,Healthcare
+TEM,Healthcare
+BBIO,Healthcare
+ICLR,Healthcare
+BAX,Healthcare
+PEN,Healthcare
+HALO,Healthcare
+EHC,Healthcare
+ELAN,Healthcare
+DVA,Healthcare
+TECH,Healthcare
+SNN,Healthcare
+IBRX,Healthcare
+FMS,Healthcare
+MDGL,Healthcare
+PCVX,Healthcare
+BMRN,Healthcare
+NVDA,Technology
+AAPL,Technology
+MSFT,Technology
+TSM,Technology
+AVGO,Technology
+MU,Technology
+AMD,Technology
+SKHY,Technology
+ASML,Technology
+INTC,Technology
+PLTR,Technology
+CSCO,Technology
+ORCL,Technology
+AMAT,Technology
+LRCX,Technology
+DELL,Technology
+PANW,Technology
+ARM,Technology
+CRWD,Technology
+ANET,Technology
+TXN,Technology
+KLAC,Technology
+SAP,Technology
+MRVL,Technology
+SNDK,Technology
+SHOP,Technology
+APH,Technology
+IBM,Technology
+ADI,Technology
+CRM,Technology
+QCOM,Technology
+STX,Technology
+WDC,Technology
+UBER,Technology
+NOW,Technology
+FTNT,Technology
+SONY,Technology
+GLW,Technology
+SNOW,Technology
+NET,Technology
+ACN,Technology
+ADP,Technology
+DDOG,Technology
+ASX,Technology
+LITE,Technology
+SNPS,Technology
+HPE,Technology
+CDNS,Technology
+ADBE,Technology
+INTU,Technology
+MSI,Technology
+MPWR,Technology
+KEYS,Technology
+CIEN,Technology
+TEL,Technology
+TER,Technology
+COHR,Technology
+ALAB,Technology
+MSTR,Technology
+NOK,Technology
+UMC,Technology
+NXPI,Technology
+TEAM,Technology
+GRMN,Technology
+P,Technology
+ADSK,Technology
+XYZ,Technology
+NTAP,Technology
+STM,Technology
+CRWV,Technology
+WDAY,Technology
+TWLO,Technology
+FLEX,Technology
+INFY,Technology
+CLS,Technology
+MCHP,Technology
+CRDO,Technology
+OKTA,Technology
+UI,Technology
+CBRS,Technology
+ZS,Technology
+PAYX,Technology
+ROP,Technology
+JBL,Technology
+ERIC,Technology
+MDB,Technology
+ON,Technology
+ZM,Technology
+TDY,Technology
+SMCI,Technology
+VRSN,Technology
+HPQ,Technology
+FFIV,Technology
+CTSH,Technology
+Q,Technology
+GFS,Technology
+CPAY,Technology
+RBRK,Technology
+TSEM,Technology
+ENTG,Technology
+SPCX,Industrials
+CAT,Industrials
+GE,Industrials
+GEV,Industrials
+RTX,Industrials
+DE,Industrials
+ETN,Industrials
+UNP,Industrials
+BA,Industrials
+PH,Industrials
+LMT,Industrials
+PWR,Industrials
+TT,Industrials
+JCI,Industrials
+VRT,Industrials
+EMR,Industrials
+HWM,Industrials
+GD,Industrials
+CSX,Industrials
+WM,Industrials
+BE,Industrials
+MMM,Industrials
+UPS,Industrials
+CTAS,Industrials
+ITW,Industrials
+CP,Industrials
+CMI,Industrials
+NSC,Industrials
+CNI,Industrials
+FDX,Industrials
+NOC,Industrials
+RSG,Industrials
+HON,Industrials
+URI,Industrials
+RELX,Industrials
+TDG,Industrials
+GWW,Industrials
+FIX,Industrials
+FAST,Industrials
+AME,Industrials
+PCAR,Industrials
+DAL,Industrials
+HONA,Industrials
+WAB,Industrials
+ROK,Industrials
+CARR,Industrials
+TRI,Industrials
+LHX,Industrials
+FERG,Industrials
+HEI,Industrials
+RKLB,Industrials
+WCN,Industrials
+ODFL,Industrials
+FER,Industrials
+HEI-A,Industrials
+UAL,Industrials
+EME,Industrials
+AXON,Industrials
+ESLT,Industrials
+SUNB,Industrials
+IR,Industrials
+NVT,Industrials
+RYAAY,Industrials
+ATI,Industrials
+SYM,Industrials
+DOV,Industrials
+CPRT,Industrials
+EXPD,Industrials
+OTIS,Industrials
+HUBB,Industrials
+XYL,Industrials
+VLTO,Industrials
+VRSK,Industrials
+AER,Industrials
+GPN,Industrials
+JBHT,Industrials
+XPO,Industrials
+ARXS,Industrials
+LUV,Industrials
+WWD,Industrials
+CRS,Industrials
+CW,Industrials
+SNA,Industrials
+NDSN,Industrials
+ITT,Industrials
+WCC,Industrials
+FTAI,Industrials
+APG,Industrials
+IEX,Industrials
+FDXF,Industrials
+EFX,Industrials
+MTZ,Industrials
+CLH,Industrials
+CHRW,Industrials
+J,Industrials
+RBC,Industrials
+RBA,Industrials
+STRL,Industrials
+GFL,Industrials
+ZTO,Industrials
+AMZN,Consumer Cyclical
+TSLA,Consumer Cyclical
+HD,Consumer Cyclical
+BABA,Consumer Cyclical
+TM,Consumer Cyclical
+MCD,Consumer Cyclical
+TJX,Consumer Cyclical
+BKNG,Consumer Cyclical
+PDD,Consumer Cyclical
+LOW,Consumer Cyclical
+SBUX,Consumer Cyclical
+ABNB,Consumer Cyclical
+MELI,Consumer Cyclical
+MAR,Consumer Cyclical
+DASH,Consumer Cyclical
+RCL,Consumer Cyclical
+RACE,Consumer Cyclical
+HLT,Consumer Cyclical
+GM,Consumer Cyclical
+ROST,Consumer Cyclical
+CVNA,Consumer Cyclical
+ORLY,Consumer Cyclical
+SE,Consumer Cyclical
+NKE,Consumer Cyclical
+EBAY,Consumer Cyclical
+F,Consumer Cyclical
+AZO,Consumer Cyclical
+HMC,Consumer Cyclical
+CMG,Consumer Cyclical
+YUM,Consumer Cyclical
+DHI,Consumer Cyclical
+VIK,Consumer Cyclical
+JD,Consumer Cyclical
+CCL,Consumer Cyclical
+EXPE,Consumer Cyclical
+QSR,Consumer Cyclical
+WSM,Consumer Cyclical
+CPNG,Consumer Cyclical
+SN,Consumer Cyclical
+TCOM,Consumer Cyclical
+ULTA,Consumer Cyclical
+CASY,Consumer Cyclical
+IHG,Consumer Cyclical
+LVS,Consumer Cyclical
+TPR,Consumer Cyclical
+DRI,Consumer Cyclical
+RL,Consumer Cyclical
+SW,Consumer Cyclical
+PHM,Consumer Cyclical
+PKG,Consumer Cyclical
+RIVN,Consumer Cyclical
+AMCR,Consumer Cyclical
+BBY,Consumer Cyclical
+LEN,Consumer Cyclical
+TSCO,Consumer Cyclical
+GPC,Consumer Cyclical
+BURL,Consumer Cyclical
+IP,Consumer Cyclical
+MGA,Consumer Cyclical
+AS,Consumer Cyclical
+NVR,Consumer Cyclical
+BALL,Consumer Cyclical
+ROL,Consumer Cyclical
+H,Consumer Cyclical
+YUMC,Consumer Cyclical
+W,Consumer Cyclical
+HTHT,Consumer Cyclical
+FLUT,Consumer Cyclical
+GME,Consumer Cyclical
+HAS,Consumer Cyclical
+SGI,Consumer Cyclical
+STLA,Consumer Cyclical
+PAG,Consumer Cyclical
+AVY,Consumer Cyclical
+BWA,Consumer Cyclical
+TOL,Consumer Cyclical
+DKS,Consumer Cyclical
+FIVE,Consumer Cyclical
+ONON,Consumer Cyclical
+AUR,Consumer Cyclical
+CCK,Consumer Cyclical
+LI,Consumer Cyclical
+DECK,Consumer Cyclical
+CART,Consumer Cyclical
+TXRH,Consumer Cyclical
+SCI,Consumer Cyclical
+LULU,Consumer Cyclical
+DPZ,Consumer Cyclical
+DDS,Consumer Cyclical
+MUSA,Consumer Cyclical
+DKNG,Consumer Cyclical
+MOD,Consumer Cyclical
+XPEV,Consumer Cyclical
+APTV,Consumer Cyclical
+LTH,Consumer Cyclical
+ALSN,Consumer Cyclical
+NIO,Consumer Cyclical
+GAP,Consumer Cyclical
+EAT,Consumer Cyclical
+ALV,Consumer Cyclical
+LIN,Basic Materials
+BHP,Basic Materials
+SCCO,Basic Materials
+RIO,Basic Materials
+NEM,Basic Materials
+FCX,Basic Materials
+AEM,Basic Materials
+ECL,Basic Materials
+SHW,Basic Materials
+B,Basic Materials
+WPM,Basic Materials
+APD,Basic Materials
+VALE,Basic Materials
+NUE,Basic Materials
+CRH,Basic Materials
+MT,Basic Materials
+AU,Basic Materials
+FNV,Basic Materials
+STLD,Basic Materials
+MLM,Basic Materials
+TECK,Basic Materials
+GFI,Basic Materials
+NTR,Basic Materials
+VMC,Basic Materials
+KGC,Basic Materials
+PPG,Basic Materials
+IFF,Basic Materials
+RS,Basic Materials
+DOW,Basic Materials
+RGLD,Basic Materials
+AMRZ,Basic Materials
+LYB,Basic Materials
+PAAS,Basic Materials
+SQM,Basic Materials
+CDE,Basic Materials
+DD,Basic Materials
+PKX,Basic Materials
+CF,Basic Materials
+JHX,Basic Materials
+CX,Basic Materials
+AGI,Basic Materials
+EQX,Basic Materials
+RPM,Basic Materials
+ALB,Basic Materials
+HBM,Basic Materials
+HL,Basic Materials
+TX,Basic Materials
+AA,Basic Materials
+IAG,Basic Materials
+SUZ,Basic Materials
+HMY,Basic Materials
+EGO,Basic Materials
+SOLS,Basic Materials
+SSL,Basic Materials
+GGB,Basic Materials
+ESI,Basic Materials
+CTVA,Basic Materials
+AG,Basic Materials
+BVN,Basic Materials
+MP,Basic Materials
+NEU,Basic Materials
+WLK,Basic Materials
+AUGO,Basic Materials
+CLF,Basic Materials
+SSRM,Basic Materials
+EMN,Basic Materials
+SBSW,Basic Materials
+SSD,Basic Materials
+AXTA,Basic Materials
+BTG,Basic Materials
+OR,Basic Materials
+ICL,Basic Materials
+TFPM,Basic Materials
+OGC,Basic Materials
+MOS,Basic Materials
+MTRN,Basic Materials
+SXT,Basic Materials
+BCPC,Basic Materials
+EXP,Basic Materials
+WFG,Basic Materials
+CLMT,Basic Materials
+CE,Basic Materials
+HCC,Basic Materials
+MEOH,Basic Materials
+PRM,Basic Materials
+CGAU,Basic Materials
+SIM,Basic Materials
+SKE,Basic Materials
+UFPI,Basic Materials
+AYA,Basic Materials
+ERO,Basic Materials
+CBT,Basic Materials
+CENX,Basic Materials
+ARIS,Basic Materials
+CSTM,Basic Materials
+AVNT,Basic Materials
+ALM,Basic Materials
+TGB,Basic Materials
+ASH,Basic Materials
+FSM,Basic Materials
+XOM,Energy
+CVX,Energy
+SHEL,Energy
+TTE,Energy
+COP,Energy
+PBR,Energy
+PBR-A,Energy
+MPC,Energy
+VLO,Energy
+BP,Energy
+PSX,Energy
+ENB,Energy
+EQNR,Energy
+CNQ,Energy
+WMB,Energy
+SU,Energy
+E,Energy
+EPD,Energy
+EOG,Energy
+SLB,Energy
+KMI,Energy
+ET,Energy
+TRP,Energy
+TRGP,Energy
+OXY,Energy
+IMO,Energy
+CVE,Energy
+LNG,Energy
+MPLX,Energy
+OKE,Energy
+BKR,Energy
+DVN,Energy
+FANG,Energy
+WDS,Energy
+CCJ,Energy
+EC,Energy
+EQT,Energy
+VG,Energy
+CQP,Energy
+TS,Energy
+PBA,Energy
+FTI,Energy
+HAL,Energy
+TPL,Energy
+DINO,Energy
+YPF,Energy
+EXE,Energy
+PR,Energy
+WES,Energy
+OVV,Energy
+PAA,Energy
+APA,Energy
+VNOM,Energy
+DTM,Energy
+FRO,Energy
+AR,Energy
+SUN,Energy
+PBF,Energy
+AM,Energy
+RRC,Energy
+SM,Energy
+KNTK,Energy
+UGP,Energy
+CHRD,Energy
+NFG,Energy
+VIST,Energy
+SOBO,Energy
+NE,Energy
+NOV,Energy
+MTDR,Energy
+HESM,Energy
+LB,Energy
+PAGP,Energy
+RIG,Energy
+CMBT,Energy
+INSW,Energy
+NXE,Energy
+SEI,Energy
+CVI,Energy
+VAL,Energy
+MGY,Energy
+WFRD,Energy
+MUR,Energy
+KGS,Energy
+AROC,Energy
+CRGY,Energy
+WHD,Energy
+CNX,Energy
+GLNG,Energy
+CRC,Energy
+IEP,Energy
+DK,Energy
+UEC,Energy
+OII,Energy
+CNR,Energy
+PTEN,Energy
+TDW,Energy
+TRMD,Energy
+TGS,Energy
+PARR,Energy
+GOOGL,Communication Services
+META,Communication Services
+NFLX,Communication Services
+DIS,Communication Services
+VZ,Communication Services
+TMUS,Communication Services
+T,Communication Services
+SPOT,Communication Services
+APP,Communication Services
+NTES,Communication Services
+CMCSA,Communication Services
+AMX,Communication Services
+NBIS,Communication Services
+TTWO,Communication Services
+LYV,Communication Services
+VOD,Communication Services
+CHT,Communication Services
+RBLX,Communication Services
+TKO,Communication Services
+RDDT,Communication Services
+BIDU,Communication Services
+ECHO,Communication Services
+FOXA,Communication Services
+FOX,Communication Services
+FWONK,Communication Services
+FWONA,Communication Services
+ROKU,Communication Services
+OMC,Communication Services
+VIV,Communication Services
+BCE,Communication Services
+CHTR,Communication Services
+RCI,Communication Services
+NWSA,Communication Services
+WMG,Communication Services
+TME,Communication Services
+TIGO,Communication Services
+SKM,Communication Services
+TLK,Communication Services
+TU,Communication Services
+PINS,Communication Services
+GSAT,Communication Services
+NYT,Communication Services
+SNAP,Communication Services
+SKYD,Communication Services
+PSO,Communication Services
+MSGS,Communication Services
+MTCH,Communication Services
+KT,Communication Services
+LLYVA,Communication Services
+SIRI,Communication Services
+TIMB,Communication Services
+BZ,Communication Services
+Z,Communication Services
+BILI,Communication Services
+TTD,Communication Services
+TEO,Communication Services
+WPP,Communication Services
+LUMN,Communication Services
+VEON,Communication Services
+IRDM,Communication Services
+NXST,Communication Services
+TKC,Communication Services
+VSNT,Communication Services
+CNK,Communication Services
+JOYY,Communication Services
+PHI,Communication Services
+TDS,Communication Services
+MSGE,Communication Services
+SPHR,Communication Services
+MGNI,Communication Services
+MANU,Communication Services
+BATRA,Communication Services
+BATRK,Communication Services
+PPLI,Communication Services
+LBTYB,Communication Services
+LBTYK,Communication Services
+LBTYA,Communication Services
+AD,Communication Services
+KYIV,Communication Services
+IMAX,Communication Services
+RUM,Communication Services
+AMC,Communication Services
+LFTO,Communication Services
+CARG,Communication Services
+WLY,Communication Services
+ATHM,Communication Services
+STUB,Communication Services
+DJT,Communication Services
+STGW,Communication Services
+DV,Communication Services
+IDT,Communication Services
+ZD,Communication Services
+GENI,Communication Services
+ATEX,Communication Services
+WB,Communication Services
+LILAK,Communication Services
+LILA,Communication Services
+OPRA,Communication Services
+WBTN,Communication Services
+NMAX,Communication Services
+WELL,Real Estate
+PLD,Real Estate
+EQIX,Real Estate
+AMT,Real Estate
+SPG,Real Estate
+DLR,Real Estate
+PSA,Real Estate
+O,Real Estate
+VMRK,Real Estate
+VTR,Real Estate
+CBRE,Real Estate
+IRM,Real Estate
+CCI,Real Estate
+EXR,Real Estate
+VICI,Real Estate
+BEKE,Real Estate
+SBAC,Real Estate
+ESS,Real Estate
+INVH,Real Estate
+HST,Real Estate
+KIM,Real Estate
+LAMR,Real Estate
+WPC,Real Estate
+SUI,Real Estate
+OHI,Real Estate
+MAA,Real Estate
+JLL,Real Estate
+NLY,Real Estate
+WY,Real Estate
+REG,Real Estate
+DOC,Real Estate
+AMH,Real Estate
+CSGP,Real Estate
+AHR,Real Estate
+ELS,Real Estate
+UDR,Real Estate
+GLPI,Real Estate
+EGP,Real Estate
+BXP,Real Estate
+AGNC,Real Estate
+CPT,Real Estate
+FRT,Real Estate
+LINE,Real Estate
+JAN,Real Estate
+CUBE,Real Estate
+CTRE,Real Estate
+REXR,Real Estate
+BRX,Real Estate
+RHP,Real Estate
+ADC,Real Estate
+FR,Real Estate
+ARE,Real Estate
+NNN,Real Estate
+COMP,Real Estate
+TRNO,Real Estate
+STAG,Real Estate
+VNO,Real Estate
+MAC,Real Estate
+HR,Real Estate
+FSV,Real Estate
+RYN,Real Estate
+EPRT,Real Estate
+PECO,Real Estate
+OUT,Real Estate
+KRG,Real Estate
+SBRA,Real Estate
+RITM,Real Estate
+STWD,Real Estate
+CUZ,Real Estate
+CIGI,Real Estate
+HHH,Real Estate
+SKT,Real Estate
+EPR,Real Estate
+KRC,Real Estate
+COLD,Real Estate
+CDP,Real Estate
+APLE,Real Estate
+MRP,Real Estate
+SLG,Real Estate
+JOE,Real Estate
+BNL,Real Estate
+LXP,Real Estate
+IRT,Real Estate
+HIW,Real Estate
+NHI,Real Estate
+VTMX,Real Estate
+CURB,Real Estate
+PK,Real Estate
+NMRK,Real Estate
+IHS,Real Estate
+CWK,Real Estate
+DX,Real Estate
+AKR,Real Estate
+DRH,Real Estate
+UE,Real Estate
+FCPT,Real Estate
+IVT,Real Estate
+LTC,Real Estate
+FRMI,Real Estate
+PEB,Real Estate
+WMT,Consumer Defensive
+COST,Consumer Defensive
+KO,Consumer Defensive
+PG,Consumer Defensive
+PM,Consumer Defensive
+PEP,Consumer Defensive
+BUD,Consumer Defensive
+UL,Consumer Defensive
+BTI,Consumer Defensive
+MO,Consumer Defensive
+MNST,Consumer Defensive
+MDLZ,Consumer Defensive
+CL,Consumer Defensive
+TGT,Consumer Defensive
+ABEV,Consumer Defensive
+DEO,Consumer Defensive
+CCEP,Consumer Defensive
+KDP,Consumer Defensive
+ADM,Consumer Defensive
+SYY,Consumer Defensive
+KR,Consumer Defensive
+FMX,Consumer Defensive
+EL,Consumer Defensive
+KVUE,Consumer Defensive
+HSY,Consumer Defensive
+KMB,Consumer Defensive
+DG,Consumer Defensive
+KHC,Consumer Defensive
+CHD,Consumer Defensive
+KOF,Consumer Defensive
+DLTR,Consumer Defensive
+USFD,Consumer Defensive
+STZ,Consumer Defensive
+BG,Consumer Defensive
+TSN,Consumer Defensive
+GIS,Consumer Defensive
+PFGC,Consumer Defensive
+JBS,Consumer Defensive
+COKE,Consumer Defensive
+SJM,Consumer Defensive
+BJ,Consumer Defensive
+BF-A,Consumer Defensive
+BF-B,Consumer Defensive
+MKC,Consumer Defensive
+HRL,Consumer Defensive
+MICC,Consumer Defensive
+CLX,Consumer Defensive
+DAR,Consumer Defensive
+EDU,Consumer Defensive
+SFD,Consumer Defensive
+CELH,Consumer Defensive
+TAL,Consumer Defensive
+PRMB,Consumer Defensive
+TAP,Consumer Defensive
+PPC,Consumer Defensive
+TBBB,Consumer Defensive
+LW,Consumer Defensive
+ELF,Consumer Defensive
+CAG,Consumer Defensive
+SFM,Consumer Defensive
+INGR,Consumer Defensive
+ACI,Consumer Defensive
+CPB,Consumer Defensive
+LAUR,Consumer Defensive
+PSMT,Consumer Defensive
+OLLI,Consumer Defensive
+CHEF,Consumer Defensive
+CVSA,Consumer Defensive
+AKO-A,Consumer Defensive
+AKO-B,Consumer Defensive
+LOPE,Consumer Defensive
+IPAR,Consumer Defensive
+LRN,Consumer Defensive
+COCO,Consumer Defensive
+POST,Consumer Defensive
+FRPT,Consumer Defensive
+CALM,Consumer Defensive
+FIZZ,Consumer Defensive
+TR,Consumer Defensive
+MZTI,Consumer Defensive
+UNFI,Consumer Defensive
+MH,Consumer Defensive
+CENT,Consumer Defensive
+COTY,Consumer Defensive
+NWL,Consumer Defensive
+CENTA,Consumer Defensive
+XXI,Consumer Defensive
+ANDE,Consumer Defensive
+RLX,Consumer Defensive
+PRDO,Consumer Defensive
+DAO,Consumer Defensive
+UTZ,Consumer Defensive
+CCU,Consumer Defensive
+STRA,Consumer Defensive
+WMK,Consumer Defensive
+SPB,Consumer Defensive
+SAM,Consumer Defensive
+IMKTA,Consumer Defensive
+NOMD,Consumer Defensive
+JJSF,Consumer Defensive
+NEE,Utilities
+CEG,Utilities
+SO,Utilities
+SOMN,Utilities
+DUK,Utilities
+NGG,Utilities
+AEP,Utilities
+D,Utilities
+VST,Utilities
+SRE,Utilities
+ETR,Utilities
+XEL,Utilities
+EXC,Utilities
+ED,Utilities
+PEG,Utilities
+WEC,Utilities
+PCG,Utilities
+AEE,Utilities
+ATO,Utilities
+FTS,Utilities
+DTE,Utilities
+FE,Utilities
+PPL,Utilities
+AWK,Utilities
+CNP,Utilities
+ES,Utilities
+SBS,Utilities
+NRG,Utilities
+EIX,Utilities
+CMS,Utilities
+BEP,Utilities
+NI,Utilities
+EVRG,Utilities
+TLN,Utilities
+BIP,Utilities
+LNT,Utilities
+EMA,Utilities
+KEP,Utilities
+PNW,Utilities
+WTRG,Utilities
+AES,Utilities
+ELPC,Utilities
+BEPC,Utilities
+OGE,Utilities
+ENLT,Utilities
+CIG,Utilities
+CIG-C,Utilities
+UGI,Utilities
+IDA,Utilities
+OKLO,Utilities
+TXNM,Utilities
+CWEN,Utilities
+SWX,Utilities
+ENIC,Utilities
+BKH,Utilities
+ORA,Utilities
+POR,Utilities
+MWH,Utilities
+NJR,Utilities
+SR,Utilities
+BIPC,Utilities
+NWE,Utilities
+OGS,Utilities
+TAC,Utilities
+FRVO,Utilities
+MDU,Utilities
+AQN,Utilities
+AWR,Utilities
+KEN,Utilities
+CPK,Utilities
+AVA,Utilities
+CWT,Utilities
+MGEE,Utilities
+RNW,Utilities
+HTO,Utilities
+CTRI,Utilities
+CEPU,Utilities
+NWN,Utilities
+HE,Utilities
+FLNC,Utilities
+SPH,Utilities
+MSEX,Utilities
+XIFR,Utilities
+UTL,Utilities
+EDN,Utilities
+HNRG,Utilities
+NRGV,Utilities
+YORW,Utilities
+CWCO,Utilities
+GNE,Utilities
+NKLR,Utilities
+IMSR,Utilities
+ARTNA,Utilities
+DGXX,Utilities
+ELLO,Utilities
+PCYO,Utilities
+GWRS,Utilities
+RGCO,Utilities
+ONEN,Utilities
+SAFX,Utilities

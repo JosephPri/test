@@ -1,0 +1,151 @@
+---
+title: "References"
+---
+
+### Sources:
+
+##### **Yahoo Finance:**  
+- **How it was used:** underlying data aggregator behind yfinance library
+- **Link:** [yahoo.com/kb/finance-for-web/SLN2310.html?locale=en_US](https://www.help.yahoo.com/kb/finance-for-web/SLN2310.html?locale=en_US)
+- **License:** None
+- **Date accessed**: October 11th, 2026
+
+##### **StockAnalysis.com:**
+- **How it was used:** to create a list of the top 100 stocks by market cap per sector
+- **Link:** [stockanalysis.com/stocks/industry/sectors/](https://www.stockanalysis.com/stocks/industry/sectors/)
+- **License:** None.
+- **Date accessed**: October 11th, 2026
+
+##### **Investopedia:**  
+- **How it was used:** For general knowledge, and to add the market cap column
+- **Link:** [investopedia.com](https://www.investopedia.com)
+- **License:** None.
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **OpenStreetMap (Nominatim):**
+- **How it was used:** map data behind the geocoder that Geopy used to look up each headquarters' coordinates
+- **Link:** [openstreetmap.org/copyright](https://www.openstreetmap.org/copyright)
+- **License:** ODbL (© OpenStreetMap contributors)
+- **Date accessed**: October 11th, 2026
+
+##### **vega-datasets:**
+- **How it was used:** the map outlines of the world (Chapter 1) and of the US states (Chapter 5)
+- **Link:** [github.com/vega/vega-datasets](https://github.com/vega/vega-datasets)
+- **License:** BSD-3-Clause for the repository; individual datasets keep their own licences
+- **Date accessed**: November 16th, 2026 (onwards)
+
+---
+
+### Tools:
+
+#### Data collection and preparation
+
+##### **Python:**
+- **How it was used:** the programming language used to pull the data, clean it and make the charts
+- **Link:** [python.org](https://www.python.org)
+- **License:** PSF License Version 2
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **yfinance:**  
+- **How it was used:** to create the datasets
+- **Link:** [https://www.github.com/ranaroussi/yfinance](https://www.github.com/ranaroussi/yfinance)
+- **License:** Apache-2.0
+- **Date accessed**: October 11th, 2026
+
+##### **Geopy:**  
+- **How it was used:** to add the stock headquarter coordinates
+- **Link:** [github.com/geopy/geopy](https://www.github.com/geopy/geopy)
+- **License:** MIT
+- **Date accessed**: October 11th, 2026
+
+##### **pandas:**
+- **How it was used:** to load, clean and reshape the datasets
+- **Link:** [pandas.pydata.org](https://pandas.pydata.org)
+- **License:** BSD-3-Clause
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **NumPy:**
+- **How it was used:** for calculations during data preparation and analysis
+- **Link:** [numpy.org](https://numpy.org)
+- **License:** BSD-3-Clause
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **scikit-learn:**
+- **How it was used:** to rescale values (`MinMaxScaler`) when preparing the Chapter 2 data
+- **Link:** [scikit-learn.org](https://scikit-learn.org)
+- **License:** BSD-3-Clause
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **tqdm:**
+- **How it was used:** to show progress bars while downloading the data
+- **Link:** [tqdm.github.io](https://tqdm.github.io)
+- **License:** Open source (OSI approved)
+- **Date accessed**: October 11th, 2026 (onwards)
+
+#### Data exploration
+
+##### **Matplotlib:**
+- **How it was used:** to draw the missing-data plots during data exploration
+- **Link:** [matplotlib.org](https://matplotlib.org)
+- **License:** Matplotlib License (based on the PSF license)
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **UpSetPlot:**
+- **How it was used:** to plot patterns of missing values during data exploration
+- **Link:** [github.com/jnothman/UpSetPlot](https://github.com/jnothman/UpSetPlot)
+- **License:** BSD-3-Clause
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **Sweetviz:**
+- **How it was used:** to make the data exploration reports
+- **Link:** [github.com/fbdesignpro/sweetviz](https://github.com/fbdesignpro/sweetviz)
+- **License:** MIT
+- **Date accessed**: October 11th, 2026 (onwards)
+
+#### Charts
+
+##### **Altair:**
+- **How it was used:** to make the charts and dashboards
+- **Link:** [github.com/vega/altair](https://github.com/vega/altair)
+- **License:** BSD-3-Clause
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **Vega-Lite:**
+- **How it was used:** the chart format Altair writes, which draws the interactive charts in the browser
+- **Link:** [github.com/vega/vega-lite](https://github.com/vega/vega-lite)
+- **License:** BSD-3-Clause
+- **Date accessed**: October 11th, 2026 (onwards)
+
+##### **vega-embed:**
+- **How it was used:** to show the interactive charts on the website
+- **Link:** [github.com/vega/vega-embed](https://github.com/vega/vega-embed)
+- **License:** BSD-3-Clause
+- **Date accessed**: November 27th, 2026 (onwards)
+
+##### **vl-convert:**
+- **How it was used:** to export the charts as images
+- **Link:** [github.com/vega/vl-convert](https://github.com/vega/vl-convert)
+- **License:** BSD-3-Clause
+- **Date accessed**: November 14th, 2026 (onwards)
+
+#### Website
+
+##### **Quarto:**
+- **How it was used:** to build this website
+- **Link:** [github.com/quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
+- **License:** GPL-2.0
+- **Date accessed**: November 27th, 2026 (onwards)
+
+##### **Closeread:**
+- **How it was used:** to make the scrollytelly pages
+- **Link:** [github.com/qmd-lab/closeread](https://github.com/qmd-lab/closeread)
+- **License:** MIT
+- **Date accessed**: November 27th, 2026 (onwards)
+
+#### Contributions
+
+- **Ezra:** Chapter 1, Impact and Utility, Limitations
+- **Finley:** Chapter 2, limitations, dataset and introduction.
+- **Ian:** Chapter 3, Dataset, Limitations, Impact and Utility
+- **Mohak:** Chapter 5, The Dataset 
+- **Joseph:** Chapter 4, Dataset Information, References, yfinance dataset pipeline 

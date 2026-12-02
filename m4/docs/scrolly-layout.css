@@ -1,0 +1,18 @@
+/* Closeread defaults to screen-start/screen-end, which includes the docked
+   navigation. Use Quarto's responsive grid lines rather than a fixed offset.
+   This stylesheet is loaded only by the scrollytelling finding. */
+body.nav-sidebar .cr-section.cr-column-screen {
+  grid-column: body-content-start / screen-end-inset !important;
+  min-width: 0;
+}
+
+/* Let narrative text wrap within its assigned column. Do not set overflow on
+   the section: doing so would change the sticky chart's scroll container. */
+body.nav-sidebar .cr-section .narrative-col,
+body.nav-sidebar .cr-section .sticky-col {
+  min-width: 0;
+}
+
+body.nav-sidebar .cr-section .narrative {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "objectID": "reference.html",
+    "href": "reference.html",
+    "title": "References",
+    "section": "",
+    "text": "TODO: Cite your actual datasets, analysis methods, and external sources, including dataset URLs, licenses, and access dates.",
+    "crumbs": [
+      "References & Sources"
+    ]
+  },
+  {
+    "objectID": "finding-02-scrolly.html",
+    "href": "finding-02-scrolly.html",
+    "title": "Finding 2 (Scrollytelling)",
+    "section": "",
+    "text": "spec1 = FileAttachment(\"charts/scrollytelling/placeholder_chart.json\").json()\nspec2 = FileAttachment(\"charts/scrollytelling/scatter_placeholder.json\").json()\n\nvegaEmbed = require(\"vega-embed@6.24.0\")\n\n// ============================================================================\n// 2. CHART RENDERERS\n// These blocks wait for Closeread to generate the target DOM nodes before\n// binding a Vega view to them. Copy/paste this block per chart, renaming\n// #chartN, specN, and the returned variable to match.\n// ============================================================================\nchart1 = {\n  let el;\n  while (!(el = document.querySelector(\"#chart1\"))) {\n    await new Promise(r =&gt; setTimeout(r, 100));\n  }\n  el.innerHTML = \"\";\n  const result = await vegaEmbed(el, spec1, { renderer: \"svg\", actions: false });\n  return result.view;\n}\n\nchart2 = {\n  let el;\n  while (!(el = document.querySelector(\"#chart2\"))) {\n    await new Promise(r =&gt; setTimeout(r, 100));\n  }\n  el.innerHTML = \"\";\n  const result = await vegaEmbed(el, spec2, { renderer: \"svg\", actions: false });\n  return result.view;\n}\n// ============================================================================\n// 3. SCROLLYTELLING INTERACTION LOGIC (REACTIVE SIGNALS)\n// Maps narrative step indices (crTriggerIndex) to your Vega parameters.\n// crTriggerIndex is 0-based across the document, so log it with\n// console.log(crTriggerIndex) while scrolling to confirm the numbers below\n// actually correspond to the steps you think they do.\n//\n// Pattern for a MULTI-SELECT array param (e.g. highlighting categories):\n//   await chartN.signal(\"paramName\", [\"Alpha\", \"Beta\"]).runAsync();\n//   -&gt; Altair condition must use indexof(paramName, datum.Field) !== -1\n//\n// Pattern for a SCALAR param (e.g. a numeric threshold):\n//   await chartN.signal(\"paramName\", 6.0).runAsync();\n//   -&gt; Altair condition can use datum.Field &gt;= paramName directly\n// ============================================================================\nupdateChartSignals = {\n  const step = crTriggerIndex;\n\n  // --- Section 1 interaction logic (chart1) ---\n  // TODO: replace step numbers to match where these moments land in your\n  // finished narrative copy below.\n  if (chart1 && typeof chart1.signal === 'function') {\n    if (step === 0) {\n      // naive / all-categories starting view\n      await chart1.signal(\"highlight\", [\"Alpha\", \"Beta\", \"Gamma\", \"Delta\", \"Epsilon\"]).runAsync();\n    } else if (step === 1) {\n      await chart1.signal(\"highlight\", [\"Alpha\"]).runAsync();\n    } else {\n      await chart1.signal(\"highlight\", []).runAsync();\n    }\n  }\n\n  // --- Section 2 interaction logic (chart2) ---\n  // TODO: replace step numbers to match where these moments land.\n  if (chart2 && typeof chart2.signal === 'function') {\n    if (step === 3) {\n      await chart2.signal(\"x_threshold\", 0).runAsync();\n    } else if (step === 4) {\n      await chart2.signal(\"x_threshold\", 60).runAsync();\n    } else if (step === 5) {\n      await chart2.signal(\"x_threshold\", 75).runAsync();\n    } else {\n      await chart2.signal(\"x_threshold\", 0).runAsync();\n    }\n  }\n}\nScroll through the two original charts below. The bar chart changes its highlighted categories, and the scatter plot changes its X threshold. Scroll upward to revisit earlier states.",
+    "crumbs": [
+      "Findings",
+      "Finding 2 (Scrollytelling)"
+    ]
+  },
+  {
+    "objectID": "finding-02-scrolly.html#takeaway",
+    "href": "finding-02-scrolly.html#takeaway",
+    "title": "Finding 2 (Scrollytelling)",
+    "section": "Takeaway",
+    "text": "Takeaway\nTODO: Summarize the second finding and how it complements Finding 1.\nBack to Finding 1 (Martini) · Project limitations",
+    "crumbs": [
+      "Findings",
+      "Finding 2 (Scrollytelling)"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "TODO: 2–3 sentences framing the “hook” (the top of the Martini stem). What does the raw/unfiltered data seem to say at first glance, and why is that first impression misleading or incomplete? This sets up the central tension your guided narrative will resolve before handing control over to the reader.\nTODO: 2–3 sentences describing what dataset you’re using and how the Martini Glass structure unfolds (e.g., “This project explores X to uncover Y, beginning with a tightly guided, author-driven walkthrough of key findings along the stem before opening up into an interactive exploration tool at the bowl where you can test your own questions”).",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "index.html#the-dataset",
+    "href": "index.html#the-dataset",
+    "title": "Introduction",
+    "section": "The Dataset",
+    "text": "The Dataset\nTODO: 1 short paragraph. Where did this data come from, what does it capture, and over what scope/time window?\nTODO: List out the 2–4 attributes that matter most to your story, in the same style as below. Group them by theme if it helps (e.g. “Spatial attributes” vs. “Engineered/derived attributes”).\nfield_name_1: What it measures and why it matters to the story.\nfield_name_2: What it measures and why it matters to the story.\nfield_name_3: What it measures and why it matters to the story.",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "index.html#dataset-information-hello",
+    "href": "index.html#dataset-information-hello",
+    "title": "Introduction",
+    "section": "Dataset Information hello",
+    "text": "Dataset Information hello\nDataset: TODO — dataset name\nSource: TODO — organization/provider\nURL: TODO — link to raw data\nLicense: TODO\nDate Accessed: TODO\nTime Period: TODO\nTODO: List out all attributes in the dataset\n\n\n\n\n\n\n\n\n\nAttribute Name\nAttribute Type\nData Semantics\nCardinality\n\n\n\n\nTODO\nQuantitative / Categorical (Nominal/Ordinal)\nTODO description\nTODO\n\n\nTODO\nQuantitative / Categorical (Nominal/Ordinal)\nTODO description\nTODO\n\n\nTODO\nQuantitative / Categorical (Nominal/Ordinal)\nTODO description\nTODO",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "index.html#impact-and-utility",
+    "href": "index.html#impact-and-utility",
+    "title": "Introduction",
+    "section": "Impact and Utility",
+    "text": "Impact and Utility\nTODO: 1–2 sentences on who benefits from this analysis and why (e.g. planners, analysts, decision-makers in your domain).\nTo guide the reader down the stem of the Martini structure, this story addresses the following questions before opening up to free exploration:\n\nTODO: Research Question 1\nTODO: 2–3 sentences previewing what section 1 (chart1) will reveal.\n\n\nTODO: Research Question 2\nTODO: 2–3 sentences previewing what section 2 (chart2) will reveal.",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "index.html#read-the-findings",
+    "href": "index.html#read-the-findings",
+    "title": "Introduction",
+    "section": "Read the findings",
+    "text": "Read the findings\n\nFinding 1 (Martini): the original bar chart and scatter-plot dashboard layout.\nFinding 2 (Scrollytelling): the original scroll-driven bar and scatter charts.\n\nThe included charts use illustrative sample data. Replace the TODO text with your project content.",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "finding-01-martini.html",
+    "href": "finding-01-martini.html",
+    "title": "Finding 1 (Martini)",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "Finding 1 (Martini)"
+    ]
+  },
+  {
+    "objectID": "finding-01-martini.html#dashboard-title",
+    "href": "finding-01-martini.html#dashboard-title",
+    "title": "Finding 1 (Martini)",
+    "section": "Dashboard title",
+    "text": "Dashboard title\n\n\n\nTODO: Explain the significance of the dashboard\nTODO: Explain the instructions of the dashboard\n\nmartiniEmbed = require(\"vega-embed@6.24.0\")\nmartiniBarSpec = FileAttachment(\"charts/martini/placeholder_chart.json\").json()\nmartiniScatterSpec = FileAttachment(\"charts/martini/scatter_placeholder.json\").json()\nmartiniBar = martiniEmbed(document.querySelector(\"#chart1\"), martiniBarSpec, {renderer: \"svg\", actions: false})\nmartiniScatter = martiniEmbed(document.querySelector(\"#chart2\"), martiniScatterSpec, {renderer: \"svg\", actions: false})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nContinue to Finding 2 (Scrollytelling)",
+    "crumbs": [
+      "Findings",
+      "Finding 1 (Martini)"
+    ]
+  },
+  {
+    "objectID": "limitations.html",
+    "href": "limitations.html",
+    "title": "Limitations",
+    "section": "",
+    "text": "The included data are teaching examples. The category and scatter-plot data are separate examples and should not be interpreted as a linked dataset.\nTODO: Describe missing data, sampling, measurement uncertainty, and limitations of your transformations. Explain why your interactive choices support the research questions, and what readers cannot infer.\nReferences and sources",
+    "crumbs": [
+      "Project Limitations"
+    ]
+  }
+]

@@ -1,0 +1,226 @@
+---
+title: "Greater analyst coverage is associated with wider price-target spreads"
+format:
+  closeread-html:
+    theme: [cosmo]
+    css: scrolly-layout.css
+    toc: false
+    cr-style:
+      section-background-color: "#FFFFFF"
+      narrative-background-color-sidebar: "#FFFFFF"
+      narrative-text-color-sidebar: "#000000"
+      narrative-background-color-overlay: "#FFFFFF"
+      narrative-text-color-overlay: "#000000"
+      narrative-font-size: 26px
+---
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 1. DATA FILE ATTACHMENTS
+// Point each specN at the Altair-exported JSON for that chart.
+// Add/remove lines here to match however many interactive charts you have.
+// ============================================================================
+spec1 = FileAttachment("charts/scrollytelling/chapter3_chart1.json").json()
+spec2 = FileAttachment("charts/scrollytelling/chapter3_chart2.json").json()
+spec3 = FileAttachment("charts/scrollytelling/chapter3_dashboard.json").json()
+vegaEmbed = require("vega-embed@6.24.0")
+
+// ============================================================================
+// 2. CHART RENDERERS
+// These blocks wait for Closeread to generate the target DOM nodes before
+// binding a Vega view to them. Copy/paste this block per chart, renaming
+// #chartN, specN, and the returned variable to match.
+// ============================================================================
+chart1 = {
+  let el;
+  while (!(el = document.querySelector("#chart1"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec1, { renderer: "svg", actions: false });
+  return result.view;
+}
+
+chart2 = {
+  let el;
+  while (!(el = document.querySelector("#chart2"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec2, { renderer: "svg", actions: false });
+  return result.view;
+}
+
+chart3 = {
+  let el;
+  while (!(el = document.querySelector("#chart3"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+
+  el.innerHTML = "";
+
+  const result = await vegaEmbed(el, spec3, {
+    renderer: "svg",
+    actions: false
+  });
+
+  return result.view;
+}
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 3. SCROLLYTELLING INTERACTION LOGIC (REACTIVE SIGNALS)
+// Maps narrative step indices (crTriggerIndex) to your Vega parameters.
+// crTriggerIndex is 0-based across the document, so log it with
+// console.log(crTriggerIndex) while scrolling to confirm the numbers below
+// actually correspond to the steps you think they do.
+//
+// Pattern for a MULTI-SELECT array param (e.g. highlighting categories):
+//   await chartN.signal("paramName", ["Alpha", "Beta"]).runAsync();
+//   -> Altair condition must use indexof(paramName, datum.Field) !== -1
+//
+// Pattern for a SCALAR param (e.g. a numeric threshold):
+//   await chartN.signal("paramName", 6.0).runAsync();
+//   -> Altair condition can use datum.Field >= paramName directly
+// ============================================================================
+  // TODO: replace step numbers to match where these moments land.
+updateChartSignals = {
+  const step = crTriggerIndex;
+
+  console.log("Current trigger:", step);
+
+  if (Number.isInteger(step) && step >= 0 && step <= 6) {
+
+    await chart1.signal(
+      "histogram_step", Math.min(step, 2)
+    ).runAsync();
+
+    await chart2.signal(
+      "scroll_step", Math.max(0, step - 3)
+    ).runAsync();
+
+  }
+}
+```
+
+
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 1
+
+  ============================================================================
+-->
+In the previous chapter, we discovered that higher-valued stocks do not necessarily exhibit stronger financial health. This highlights the importance of using more than one single indicator when evaluating an investment
+In this chapter, we look into investment uncertainty through the lens of analyst expectations, exploring how the extent of disagreement among analysts varies across stocks
+
+## How much do analysts disagree?
+
+:::{.cr-section}
+
+
+**Measuring analyst disagreement.** Analysts publish price
+targets reflecting their expectations of a stock's future
+price. To compare stocks with different price levels, we
+calculated the **relative price-target spread** as the difference
+between the highest and lowest analyst targets, divided by
+the mean target and expressed as a percentage. [@cr-plot1]
+
+**Establishing a benchmark.** Across the 1,072 stocks,
+the median relative price-target spread is **37.6%.**
+This gives us a reference point to understand the
+typical extent of analyst disagreement. [@cr-plot1]
+
+**Is one benchmark sufficient?** Although most stocks have
+relative price-target spreads below 60%, some exhibit
+considerably wider spreads. But does a wide spread
+necessarily mean it is unusual? Each stock receives a different
+numbers of analyst opinions. Let's
+examine how analyst coverage relates to the extent of
+disagreement. [@cr-plot1]
+
+:::{#cr-plot1}
+<div id="chart1"></div>
+<p class="figure-caption">
+  Among the 1,072 stocks examined, 80.2% have
+  relative price-target spreads below 60%,
+  with a median spread of 37.6%.
+</p>
+:::
+
+:::
+
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 2
+  Same arc, second chart. Adjust step count/pacing independently — sections
+  don't need the same number of steps as each other.
+  ============================================================================
+-->
+## Does greater analyst coverage correspond to wider spreads?
+:::{.cr-section}
+**Where are stocks concentrated?** Each blue rectangle represents stocks with similar analyst coverage and relative price-target spreads. Darker rectangles represent more stocks. [@cr-plot2]
+
+**Greater coverage is associated with wider spreads**. The fitted regression line represents the expected relative price-target spread based on the number of analyst opinions. It reveals a **moderate positive association** (Pearson's r = 0.472). However, considerable variation exists among similarly covered stocks. [@cr-plot2]
+
+**What qualifies as an unusually wide spread?** We measure
+how far each stock's observed spread differs from its fitted
+value, known as its residual. Using the upper 1.5 IQR rule
+on these residuals, we classify stocks whose spreads exceed
+their fitted values by more than **47.4 percentage points**
+as unusually wide. [@cr-plot2]
+
+**Some stocks deviate substantially from the general pattern.** Of the 1,072 stocks examined, 55 meet this criterion. The five stocks with the largest positive residuals are highlighted here. [@cr-plot2]
+
+:::{#cr-plot2}
+<div id="chart2"></div>
+<p class="figure-caption">
+  Analyst coverage and relative price-target spread
+  are moderately positively associated (r = 0.472).
+  Of the 1,072 stocks examined, 55 have spreads
+  unusually wide relative to their analyst coverage.
+</p>
+
+:::
+:::
+
+## Takeaway
+A wide analyst price-target spread is not necessarily unusual without considering the number of analyst opinions a stock receives. When we account for analyst coverage, we can better contextualize unusually wide spreads rather than relying on a single benchmark for all stocks.
+
+## Exploring unusually wide price-target spreads
+
+We have seen that stocks with greater analyst coverage tends to have a wider relative price-target spread.
+However, some stocks exhibit a considerably wider spread than expected, given their analyst coverage.
+
+Drag horizontally across the scatterplot to select stocks
+with similar levels of analyst coverage. Compare their
+normalized analyst target ranges and market capitalization
+to investigate what distinguishes unusually wide-spread
+stocks from other stocks.
+
+<div id="chart3"></div>
+
+The target ranges connect each group's median normalized
+low and high price targets, with 1 representing the mean
+price target. The boxplots summarize company sizes 
+The boxplots summarize company sizes
+
+The shaded bands represent the five company-size categories 
+used in the next chapter, where Joseph looks into the attribute of Market Capitalization
+
+::: {style="width: 50%; margin: 0 auto;"}
+| Company Size | Market Capitalization |
+|:-------------|----------------------:|
+| Micro Cap    | $50M – $300M           | 
+| Small Cap    | $300M – $2B            |
+| Mid Cap      | $2B – $10B             |
+| Large Cap    | $10B – $200B           |
+| Mega Cap     | $200B and above        |
+
+[Back to Chapter 2 (Financial Health)](finding-02-scrolly.qmd) · [Continue to Chapter 4 (Financial Performance)](finding-04-scrolly.qmd)

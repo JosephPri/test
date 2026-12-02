@@ -1,0 +1,13 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Files with size > 50MB
+stocks_history_max.csv
+stocks_history_max_wider.csv
+
+# macOS system files
+.DS_Store
+
+# Local untracked folder
+UNTRACKED/

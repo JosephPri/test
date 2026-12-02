@@ -1,0 +1,1035 @@
+symbol,shortName,sector,country,latitude,longitude,fullTimeEmployees,debtToEquity,country_group,non_us
+BRK-B,Berkshire Hathaway Inc. New,Financial Services,United States,41.2574068,-95.9653894,387800.0,17.142,United States,0
+JPM,JP Morgan Chase & Co.,Financial Services,United States,40.7559787,-73.9759701,320560.0,,United States,0
+V,Visa Inc.,Financial Services,United States,37.7754338,-122.3887262,34100.0,67.821,United States,0
+MA,Mastercard Incorporated,Financial Services,United States,41.0253802,-73.7131634,39800.0,439.583,United States,0
+BAC,Bank of America Corporation,Financial Services,United States,35.2273122,-80.8422255,211000.0,,United States,0
+HSBC,"HSBC Holdings, plc.",Financial Services,United Kingdom,51.5054316,-0.0174404,206161.0,,United Kingdom,1
+MS,Morgan Stanley,Financial Services,United States,40.7599838,-73.9855237,83000.0,517.282,United States,0
+GS,"Goldman Sachs Group, Inc. (The)",Financial Services,United States,40.7147237,-74.0144315,46200.0,725.381,United States,0
+RY,Royal Bank Of Canada,Financial Services,Canada,43.6460142,-79.3798782,101269.0,,Canada,1
+WFC,Wells Fargo & Company,Financial Services,United States,37.7919383,-122.3974036,197466.0,,United States,0
+MUFG,"Mitsubishi UFJ Financial Group,",Financial Services,Japan,35.6790703,139.7652988,156000.0,,Other,1
+C,"Citigroup, Inc.",Financial Services,United States,40.7206458,-74.0111721,219000.0,,United States,0
+AXP,American Express Company,Financial Services,United States,40.7136414,-74.0148204,76800.0,172.38,United States,0
+SAN,"Banco Santander, S.A. Sponsored",Financial Services,Spain,40.416782,-3.703507,185279.0,,Other,1
+TD,Toronto Dominion Bank (The),Financial Services,Canada,43.6472606,-79.3814529,105005.0,,Canada,1
+BLK,"BlackRock, Inc.",Financial Services,United States,40.7545193,-74.0001188,26200.0,23.192,United States,0
+SCHW,Charles Schwab Corporation (The,Financial Services,United States,32.9953159,-97.2094533,33700.0,151.106,United States,0
+SMFG,Sumitomo Mitsui Financial Group,Financial Services,Japan,35.6849855,139.7623942,123000.0,,Other,1
+UBS,UBS Group AG Registered,Financial Services,Switzerland,47.3719906,8.5382867,99085.0,,Other,1
+BBVA,Banco Bilbao Vizcaya Argentaria,Financial Services,Spain,43.2598281,-2.9224268,126994.0,,Other,1
+BX,Blackstone Inc.,Financial Services,United States,40.7577559,-73.9722731,5285.0,68.185,United States,0
+CB,Chubb Limited,Financial Services,Switzerland,47.3694381,8.5361187,45000.0,30.941,Other,1
+PGR,Progressive Corporation (The),Financial Services,United States,41.5651476,-81.4430631,70053.0,24.428,United States,0
+MFG,"Mizuho Financial Group, Inc. Sp",Financial Services,Japan,35.6853655,139.7653986,52427.0,,Other,1
+COF,Capital One Financial Corporati,Financial Services,United States,38.9242279,-77.2134433,78400.0,,United States,0
+SPGI,S&P Global Inc.,Financial Services,United States,40.7032255,-74.0090671,44500.0,42.98,United States,0
+BMO,Bank Of Montreal,Financial Services,Canada,45.4454881,-73.6454916,53234.0,,Canada,1
+HDB,HDFC Bank Limited,Financial Services,India,19.054999,72.8692035,212958.0,,Other,1
+BNS,Bank Nova Scotia Halifax Pfd 3,Financial Services,Canada,43.6510462,-79.3803646,81734.0,,Canada,1
+CME,CME Group Inc.,Financial Services,United States,41.8812366,-87.6374072,3875.0,14.587,United States,0
+IBN,ICICI Bank Limited,Financial Services,India,19.054999,72.8692035,124029.0,,Other,1
+CM,Canadian Imperial Bank of Comme,Financial Services,Canada,43.6442176,-79.377481,51711.0,,Canada,1
+HOOD,"Robinhood Markets, Inc.",Financial Services,United States,37.453055,-122.166029,2900.0,240.279,United States,0
+BNY,The Bank of New York Mellon Cor,Financial Services,United States,40.7152837,-74.0113289,46500.0,,United States,0
+ING,"ING Group, N.V.",Financial Services,Netherlands,52.3149341,4.9504874,60000.0,,Other,1
+USB,U.S. Bancorp,Financial Services,United States,44.9757059,-93.2738535,70000.0,,United States,0
+ICE,Intercontinental Exchange Inc.,Financial Services,United States,33.9091733,-84.4311836,12725.0,69.226,United States,0
+PNC,"PNC Financial Services Group, I",Financial Services,United States,40.4406968,-80.0025666,55704.0,,United States,0
+MRSH,Marsh,Financial Services,United States,40.7568778,-73.9820036,95000.0,145.027,United States,0
+KKR,KKR & Co. Inc.,Financial Services,United States,40.753983,-74.0006028,5043.0,69.812,United States,0
+MCO,Moody's Corporation,Financial Services,United States,40.7127281,-74.0060152,16000.0,240.682,United States,0
+LYG,Lloyds Banking Group Plc,Financial Services,United Kingdom,51.5158235,-0.0835294,60061.0,,United Kingdom,1
+TRV,"The Travelers Companies, Inc.",Financial Services,United States,40.7540963,-73.9736301,34000.0,27.378,United States,0
+BCS,Barclays PLC,Financial Services,United Kingdom,51.5047075,-0.0145414,93000.0,,United Kingdom,1
+BAM,Brookfield Asset Management Inc,Financial Services,United States,40.7129846,-74.0150822,5800.0,34.454,United States,0
+MFC,Manulife Financial Corporation,Financial Services,Canada,43.6725675,-79.3823807,37000.0,42.485,Canada,1
+APO,"Apollo Global Management, Inc. ",Financial Services,United States,40.7638353,-73.9749533,6140.0,100.969,United States,0
+NWG,NatWest Group plc,Financial Services,United Kingdom,55.938054,-3.332331,59000.0,,United Kingdom,1
+MET,"MetLife, Inc.",Financial Services,United States,40.7534645,-73.9766148,46000.0,179.933,United States,0
+DB,Deutsche Bank AG,Financial Services,Germany,50.1135127,8.6683631,89742.0,,Other,1
+AJG,Arthur J. Gallagher & Co.,Financial Services,United States,42.0536623,-88.0168709,67456.0,59.401,United States,0
+ALL,Allstate Corporation (The),Financial Services,United States,42.0968402,-87.8765835,53000.0,22.261,United States,0
+AON,Aon plc,Financial Services,Ireland,53.3473836,-6.2521241,60000.0,163.481,Other,1
+AFL,AFLAC Incorporated,Financial Services,United States,32.4680084,-84.9642553,12716.0,53.365,United States,0
+TFC,Truist Financial Corporation,Financial Services,United States,35.2276451,-80.8406605,37849.0,,United States,0
+NDAQ,"Nasdaq, Inc.",Financial Services,United States,40.7554036,-73.9852254,9630.0,77.687,United States,0
+VYLR,Vylor Inc.,Financial Services,United States,41.672767,-93.715058,21500.0,19.191,United States,0
+STT,State Street Corporation,Financial Services,United States,42.3626575,-71.0600162,50596.0,,United States,0
+PYPL,"PayPal Holdings, Inc.",Financial Services,United States,37.3768714,-121.9228061,23800.0,71.751,United States,0
+COIN,"Coinbase Global, Inc.",Financial Services,United States,40.7437008,-73.9859199,4951.0,50.982,United States,0
+FITB,Fifth Third Bancorp,Financial Services,United States,39.1017152,-84.5118358,25197.0,,United States,0
+AMP,"Ameriprise Financial, Inc.",Financial Services,United States,44.9772995,-93.2654692,13600.0,67.578,United States,0
+BBD,Banco Bradesco Sa,Financial Services,Brazil,-23.5474163,-46.7702041,68814.0,,Other,1
+SLF,Sun Life Financial Inc.,Financial Services,Canada,43.6417091,-79.379678,32151.0,58.012,Canada,1
+MSCI,MSCI Inc.,Financial Services,United States,40.713324,-74.012095,6327.0,,United States,0
+AIG,"American International Group, I",Financial Services,United States,40.7606976,-73.9811755,22100.0,22.466,United States,0
+IX,ORIX Corporation,Financial Services,Japan,35.6438022,139.7422625,37286.0,130.278,Other,1
+IBKR,"Interactive Brokers Group, Inc.",Financial Services,United States,41.0264862,-73.6284598,3265.0,205.748,United States,0
+PRU,"Prudential Financial, Inc.",Financial Services,United States,40.7368007,-74.1715553,36607.0,163.891,United States,0
+ARES,Ares Management Corporation,Financial Services,United States,34.0609972,-118.4173148,4343.0,172.378,United States,0
+HIG,"The Hartford Insurance Group, I",Financial Services,United States,41.7663058,-72.6710035,19200.0,22.33,United States,0
+SHG,Shinhan Financial Group Co Ltd,Financial Services,South Korea,37.5624497,126.9739494,184.0,,Other,1
+RKT,"Rocket Companies, Inc.",Financial Services,United States,42.3326923,-83.0474874,23500.0,140.911,United States,0
+ACGL,Arch Capital Group Ltd.,Financial Services,Bermuda,32.2909062,-64.7900486,8000.0,17.836,Other,1
+CBOE,"Cboe Global Markets, Inc.",Financial Services,United States,41.8759856,-87.6387645,1661.0,28.09,United States,0
+MTB,M&T Bank Corporation,Financial Services,United States,42.8837697,-78.874268,21662.0,,United States,0
+HBAN,Huntington Bancshares Incorpora,Financial Services,United States,39.9611747,-83.0010939,25527.0,,United States,0
+NTRS,Northern Trust Corporation,Financial Services,United States,41.8755616,-87.6244212,23600.0,,United States,0
+RJF,"Raymond James Financial, Inc.",Financial Services,United States,27.8921472,-82.6691146,19500.0,47.594,United States,0
+BAP,Credicorp Ltd.,Financial Services,Peru,-12.0697448,-76.9366217,52770.0,,Other,1
+PUK,Prudential Public Limited Compa,Financial Services,Hong Kong,22.2818286,114.1582784,15338.0,28.701,Other,1
+WRB,W.R. Berkley Corporation,Financial Services,United States,41.0187004,-73.622281,8804.0,31.527,United States,0
+WTW,Willis Towers Watson Public Lim,Financial Services,United Kingdom,51.5128703,-0.0814756,48100.0,91.39,United Kingdom,1
+NMR,Nomura Holdings Inc,Financial Services,Japan,35.6822336,139.7755701,28677.0,945.609,Other,1
+AFRM,"Affirm Holdings, Inc.",Financial Services,United States,37.7903719,-122.3921857,2358.0,182.77,United States,0
+CFG,"Citizens Financial Group, Inc.",Financial Services,United States,41.8274821,-71.4107573,17727.0,,United States,0
+LPLA,LPL Financial Holdings Inc.,Financial Services,United States,32.8759933,-117.2049816,10081.0,135.371,United States,0
+TW,Tradeweb Markets Inc.,Financial Services,United States,40.7546124,-73.9746719,1613.0,2.049,United States,0
+CINF,Cincinnati Financial Corporatio,Financial Services,United States,39.309395,-84.523119,5705.0,5.255,United States,0
+CIB,Grupo Cibest S.A.,Financial Services,Colombia,6.2143155,-75.5760759,31568.0,,Other,1
+SYF,Synchrony Financial,Financial Services,United States,41.0965151,-73.5615215,20000.0,,United States,0
+FCNCA,"First Citizens BancShares, Inc.",Financial Services,United States,35.8389502,-78.6410147,17876.0,,United States,0
+RF,Regions Financial Corporation,Financial Services,United States,33.5206824,-86.8024326,20003.0,,United States,0
+PFG,Principal Financial Group Inc,Financial Services,United States,41.5886671,-93.6276408,19700.0,35.307,United States,0
+TROW,"T. Rowe Price Group, Inc.",Financial Services,United States,39.2803288,-76.5976308,7544.0,3.702,United States,0
+PS,Pershing Square Inc.,Financial Services,United States,40.768828,-73.9927766,44.0,17.957,United States,0
+LLY,Eli Lilly and Company,Healthcare,United States,39.7546888,-86.1537802,50000.0,162.071,United States,0
+JNJ,Johnson & Johnson,Healthcare,United States,40.4936119,-74.4436416,138200.0,57.709,United States,0
+ABBV,AbbVie Inc.,Healthcare,United States,42.3081213,-87.8919519,57000.0,,United States,0
+MRK,"Merck & Company, Inc.",Healthcare,United States,40.6099469,-74.258659,73000.0,128.408,United States,0
+UNH,UnitedHealth Group Incorporated,Healthcare,United States,44.8546856,-93.470786,390000.0,69.211,United States,0
+NVS,Novartis AG,Healthcare,Switzerland,47.5728393,7.5794524,75267.0,116.85,Other,1
+AZN,AstraZeneca PLC,Healthcare,United Kingdom,52.175268,0.1341117,96100.0,64.225,United Kingdom,1
+TMO,Thermo Fisher Scientific Inc,Healthcare,United States,42.3922706,-71.2611867,125000.0,80.575,United States,0
+AMGN,Amgen Inc.,Healthcare,United States,34.1910399,-118.9206609,31500.0,490.281,United States,0
+GILD,"Gilead Sciences, Inc.",Healthcare,United States,37.568163,-122.283238,17000.0,223.465,United States,0
+ABT,Abbott Laboratories,Healthcare,United States,42.3010531,-87.8955374,122000.0,63.212,United States,0
+NVO,Novo Nordisk A/S,Healthcare,Denmark,55.754555,12.455185,66700.0,63.327,Other,1
+PFE,"Pfizer, Inc.",Healthcare,United States,40.7552308,-73.999549,75000.0,74.253,United States,0
+DHR,Danaher Corporation,Healthcare,United States,38.8950982,-77.0363849,58000.0,52.97,United States,0
+ISRG,"Intuitive Surgical, Inc.",Healthcare,United States,37.3751422,-122.0133548,17021.0,,United States,0
+VRTX,Vertex Pharmaceuticals Incorpor,Healthcare,United States,42.3535931,-71.0461764,6400.0,9.767,United States,0
+BMY,Bristol-Myers Squibb Company,Healthcare,United States,40.3496953,-74.6597376,32500.0,201.859,United States,0
+MDT,Medtronic plc.,Healthcare,Ireland,53.2744122,-9.0490601,95000.0,55.365,Other,1
+CVS,CVS Health Corporation,Healthcare,United States,41.9919663,-71.4770385,219000.0,95.503,United States,0
+MCK,McKesson Corporation,Healthcare,United States,32.9100395,-96.944288,41600.0,,United States,0
+SYK,Stryker Corporation,Healthcare,United States,42.2243041,-85.5652925,56000.0,64.391,United States,0
+HCA,"HCA Healthcare, Inc.",Healthcare,United States,36.1622767,-86.7742984,230000.0,,United States,0
+SNY,Sanofi,Healthcare,France,48.8763667,2.2879942,74846.0,33.89,Other,1
+GSK,GSK plc,Healthcare,United Kingdom,51.516827,-0.1274758,66841.0,106.497,United Kingdom,1
+MRNA,"Moderna, Inc.",Healthcare,United States,42.3674657,-71.0885651,4700.0,19.036,United States,0
+ELV,"Elevance Health, Inc.",Healthcare,United States,39.7631664,-86.1508708,96129.0,68.953,United States,0
+CI,The Cigna Group,Healthcare,United States,41.8129234,-72.7432083,65669.0,74.29,United States,0
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,United States,41.0783771,-73.8235844,15410.0,8.535,United States,0
+BSX,Boston Scientific Corporation,Healthcare,United States,42.3612451,-71.5616206,59000.0,50.151,United States,0
+COR,"Cencora, Inc.",Healthcare,United States,40.0738835,-75.30625,47000.0,446.516,United States,0
+TAK,Takeda Pharmaceutical Company L,Healthcare,Japan,35.6876242,139.7747608,47029.0,73.245,Other,1
+NTRA,"Natera, Inc.",Healthcare,United States,30.404794,-97.664001,6135.0,13.093,United States,0
+CAH,"Cardinal Health, Inc.",Healthcare,United States,40.110128,-83.117655,58788.0,,United States,0
+HUM,Humana Inc.,Healthcare,United States,38.2564864,-85.7586594,67060.0,76.485,United States,0
+ARGX,argenx SE,Healthcare,Netherlands,52.301633,4.9469952,1863.0,0.558,Other,1
+BDX,"Becton, Dickinson and Company",Healthcare,United States,41.015711,-74.207782,72000.0,68.84,United States,0
+EW,Edwards Lifesciences Corporatio,Healthcare,United States,33.6986329,-117.8501723,16000.0,6.568,United States,0
+A,"Agilent Technologies, Inc.",Healthcare,United States,37.325462,-121.999033,18200.0,56.336,United States,0
+VEEV,Veeva Systems Inc.,Healthcare,United States,37.690186,-121.8952677,7928.0,2.041,United States,0
+TEVA,Teva Pharmaceutical Industries ,Healthcare,Israel,32.0852997,34.7818064,31173.0,217.79,Other,1
+MDLN,Medline Inc.,Healthcare,United States,42.105628,-87.794573,45000.0,66.258,United States,0
+IQV,"IQVIA Holdings, Inc.",Healthcare,United States,35.9358331,-78.8545067,94000.0,257.975,United States,0
+WAT,Waters Corporation,Healthcare,United States,42.1415267,-71.4876191,16000.0,36.045,United States,0
+ILMN,"Illumina, Inc.",Healthcare,United States,32.7157062,-117.1638284,8600.0,89.042,United States,0
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,United States,43.66323,-70.3749323,11000.0,67.971,United States,0
+HLN,Haleon plc,Healthcare,United Kingdom,51.3727175,-0.4549297,24535.0,50.195,United Kingdom,1
+RVMD,"Revolution Medicines, Inc.",Healthcare,United States,37.5024341,-122.220411,883.0,45.678,United States,0
+ONC,BeOne Medicines Ltd.,Healthcare,Switzerland,47.5581077,7.5878261,12000.0,39.612,Other,1
+BIIB,Biogen Inc.,Healthcare,United States,42.3664031,-71.0852265,7500.0,44.329,United States,0
+RPRX,Royalty Pharma plc,Healthcare,United States,40.7622471,-73.9694737,100.0,91.581,United States,0
+RMD,ResMed Inc.,Healthcare,United States,32.825906,-117.134327,11370.0,12.542,United States,0
+CNC,Centene Corporation,Healthcare,United States,38.6254063,-90.190009,61100.0,71.082,United States,0
+DXCM,"DexCom, Inc.",Healthcare,United States,32.9069589,-117.1859864,11000.0,53.346,United States,0
+ALNY,"Alnylam Pharmaceuticals, Inc.",Healthcare,United States,42.3646882,-71.0826058,2500.0,220.623,United States,0
+MTD,"Mettler-Toledo International, I",Healthcare,Switzerland,47.3660814,8.6847733,16600.0,16668.447,Other,1
+ALC,Alcon Inc.,Healthcare,Switzerland,46.2204091,6.0988337,25000.0,24.537,Other,1
+ZTS,Zoetis Inc.,Healthcare,United States,40.8454306,-74.4444379,14500.0,293.996,United States,0
+GEHC,GE HealthCare Technologies Inc.,Healthcare,United States,41.8807836,-87.6408671,54000.0,93.965,United States,0
+WST,"West Pharmaceutical Services, I",Healthcare,United States,40.0299755,-75.6290436,10800.0,10.585,United States,0
+ROIV,Roivant Sciences Ltd.,Healthcare,United Kingdom,51.5000721,-0.1333391,721.0,2.177,United Kingdom,1
+DGX,Quest Diagnostics Incorporated,Healthcare,United States,40.7879322,-74.0447826,46000.0,81.074,United States,0
+LH,Labcorp Holdings Inc.,Healthcare,United States,36.0918149,-79.4385891,71000.0,79.124,United States,0
+BNTX,BioNTech SE,Healthcare,Germany,49.9877842,8.2713763,7807.0,1.78,Other,1
+PHG,Koninklijke Philips N.V. NY Reg,Healthcare,Netherlands,52.3447359,4.9163133,63670.0,65.049,Other,1
+UTHR,United Therapeutics Corporation,Healthcare,United States,38.998961,-77.026365,1400.0,,United States,0
+INCY,Incyte Corporation,Healthcare,United States,39.7459468,-75.546589,2844.0,0.603,United States,0
+GH,"Guardant Health, Inc.",Healthcare,United States,37.4136262,-122.1458747,2490.0,,United States,0
+INSM,Insmed Incorporated,Healthcare,United States,41.9902206,-70.9754432,1664.0,97.654,United States,0
+GMAB,Genmab A/S,Healthcare,Denmark,55.655837,12.512847,3119.0,88.518,Other,1
+THC,Tenet Healthcare Corporation,Healthcare,United States,32.94056,-96.8242055,77000.0,152.276,United States,0
+STE,STERIS plc (Ireland),Healthcare,United States,41.7105232,-81.3069117,17937.0,28.312,United States,0
+VTRS,Viatris Inc.,Healthcare,United States,40.2588173,-80.1867206,30000.0,95.535,United States,0
+RVTY,"Revvity, Inc.",Healthcare,United States,42.3762385,-71.2355644,11000.0,46.225,United States,0
+MEDP,"Medpace Holdings, Inc.",Healthcare,United States,39.1595817,-84.4004744,6500.0,33.216,United States,0
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,United States,41.2391681,-85.8547511,17000.0,60.175,United States,0
+ASND,Ascendis Pharma A/S,Healthcare,Denmark,55.727164,12.580751,1189.0,31.331,Other,1
+SOLV,Solventum Corporation,Healthcare,United States,44.8323714,-93.1953178,20584.0,110.313,United States,0
+EXEL,"Exelixis, Inc.",Healthcare,United States,37.726179,-122.2437431,1077.0,8.999,United States,0
+NBIX,"Neurocrine Biosciences, Inc.",Healthcare,United States,32.9557368,-117.1943988,2500.0,12.497,United States,0
+CRL,Charles River Laboratories Inte,Healthcare,United States,42.5954551,-71.1579323,18300.0,105.047,United States,0
+JAZZ,Jazz Pharmaceuticals plc,Healthcare,Ireland,53.3326906,-6.243903,2890.0,91.828,Other,1
+SMMT,Summit Therapeutics Inc.,Healthcare,United States,25.7669537,-80.1859962,265.0,3.236,United States,0
+BTSG,"BrightSpring Health Services, I",Healthcare,United States,38.2542376,-85.759407,23500.0,116.007,United States,0
+CORT,Corcept Therapeutics Incorporat,Healthcare,United States,37.5187285,-122.2533542,730.0,1.335,United States,0
+TEM,"Tempus AI, Inc.",Healthcare,United States,41.8982912,-87.6443417,3800.0,324.58,United States,0
+BBIO,"BridgeBio Pharma, Inc.",Healthcare,United States,37.4064298,-122.15197,999.0,,United States,0
+ICLR,ICON plc,Healthcare,Ireland,53.2687468,-6.1972761,40200.0,37.596,Other,1
+BAX,Baxter International Inc.,Healthcare,United States,42.1711365,-87.8445119,37500.0,156.449,United States,0
+PEN,"Penumbra, Inc.",Healthcare,United States,37.7267699,-122.2344365,4700.0,13.896,United States,0
+HALO,"Halozyme Therapeutics, Inc.",Healthcare,United States,32.9417095,-117.2408344,423.0,1517.687,United States,0
+EHC,Encompass Health Corporation,Healthcare,United States,33.4772175,-86.7038159,29699.0,82.121,United States,0
+ELAN,Elanco Animal Health Incorporat,Healthcare,United States,39.7683331,-86.1583502,9400.0,64.253,United States,0
+DVA,DaVita Inc.,Healthcare,United States,39.7529194,-105.0039285,78000.0,1241.986,United States,0
+TECH,Bio-Techne Corp,Healthcare,United States,44.9772995,-93.2654692,3000.0,13.712,United States,0
+SNN,"Smith & Nephew SNATS, Inc.",Healthcare,United Kingdom,51.6943276,-0.4120329,17000.0,73.069,United Kingdom,1
+IBRX,"ImmunityBio, Inc.",Healthcare,United States,32.892708,-117.238638,684.0,,United States,0
+FMS,Fresenius Medical Care AG,Healthcare,Germany,50.215275,8.6240543,107226.0,81.131,Other,1
+MDGL,"Madrigal Pharmaceuticals, Inc.",Healthcare,United States,40.0665176,-75.3071928,915.0,66.4,United States,0
+PCVX,"Vaxcyte, Inc.",Healthcare,United States,37.5071602,-122.2513684,507.0,4.186,United States,0
+BMRN,BioMarin Pharmaceutical Inc.,Healthcare,United States,37.9702677,-122.5260055,3221.0,66.473,United States,0
+NVDA,NVIDIA Corporation,Technology,United States,37.3705437,-121.9670806,42000.0,16.971,United States,0
+AAPL,Apple Inc.,Technology,United States,37.3349372,-122.0126936,150000.0,78.445,United States,0
+MSFT,Microsoft Corporation,Technology,United States,47.6411813,-122.1266792,223000.0,29.118,United States,0
+TSM,Taiwan Semiconductor Manufactur,Technology,Taiwan,24.8061646,121.0406054,76907.0,16.504,Other,1
+AVGO,Broadcom Inc.,Technology,United States,37.3990267,-122.1444156,33000.0,59.604,United States,0
+AMD,"Advanced Micro Devices, Inc.",Technology,United States,37.3829605,-121.9703774,31000.0,6.361,United States,0
+SKHY,SK hynix Inc.,Technology,South Korea,37.2529798,127.4806835,36042.0,8.037,Other,1
+ASML,ASML Holding N.V. - New York Re,Technology,Netherlands,51.4044463,5.4170159,43938.0,9.092,Other,1
+INTC,Intel Corporation,Technology,United States,37.3882663,-121.963779,85100.0,48.997,United States,0
+PLTR,Palantir Technologies Inc.,Technology,United States,25.9562124,-80.1435698,4401.0,2.139,United States,0
+CSCO,"Cisco Systems, Inc.",Technology,United States,37.4083584,-121.9540909,82400.0,62.017,United States,0
+ORCL,Oracle Corporation,Technology,United States,30.243505,-97.721831,141000.0,251.716,United States,0
+AMAT,"Applied Materials, Inc.",Technology,United States,37.376829,-121.97789,38900.0,28.666,United States,0
+LRCX,Lam Research Corporation,Technology,United States,37.4886142,-121.9569958,23300.0,33.049,United States,0
+DELL,Dell Technologies Inc.,Technology,United States,30.4866538,-97.6728171,97000.0,,United States,0
+PANW,"Palo Alto Networks, Inc.",Technology,United States,37.3834303,-121.9827445,21921.0,9.337,United States,0
+ARM,Arm Holdings plc,Technology,United Kingdom,52.1820434,0.1743872,9584.0,5.62,United Kingdom,1
+CRWD,"CrowdStrike Holdings, Inc.",Technology,United States,30.2705927,-97.7397399,11706.0,15.958,United States,0
+ANET,"Arista Networks, Inc.",Technology,United States,37.4120263,-121.9759495,5115.0,,United States,0
+TXN,Texas Instruments Incorporated,Technology,United States,32.910586,-96.758035,33000.0,78.036,United States,0
+KLAC,KLA Corporation,Technology,United States,37.4206902,-121.9225038,17000.0,96.88,United States,0
+SAP,SAP  SE,Technology,Germany,49.293679,8.6420534,112019.0,21.966,Other,1
+MRVL,"Marvell Technology, Inc.",Technology,United States,39.7471805,-75.5500972,7480.0,28.525,United States,0
+SNDK,Sandisk Corporation,Technology,United States,37.4179087,-121.9215515,11100.0,1.277,United States,0
+SHOP,Shopify Inc.,Technology,Canada,45.4199879,-75.6970497,7600.0,1.403,Canada,1
+APH,Amphenol Corporation,Technology,United States,41.4603453,-72.8330835,170000.0,120.415,United States,0
+IBM,International Business Machines,Technology,United States,41.1095893,-73.7239304,264300.0,188.97,United States,0
+ADI,"Analog Devices, Inc.",Technology,United States,42.5306634,-71.1459115,24500.0,27.314,United States,0
+CRM,"Salesforce, Inc.",Technology,United States,37.7897744,-122.3969321,83334.0,110.417,United States,0
+QCOM,QUALCOMM Incorporated,Technology,United States,32.8959414,-117.1958195,52000.0,55.21,United States,0
+STX,Seagate Technology Holdings PLC,Technology,Singapore,1.4338006,103.8034814,30000.0,179.88,Other,1
+WDC,Western Digital Corporation,Technology,United States,37.25065,-121.795226,40000.0,13.436,United States,0
+UBER,"Uber Technologies, Inc.",Technology,United States,37.7673882,-122.388581,36600.0,51.872,United States,0
+NOW,"ServiceNow, Inc.",Technology,United States,37.3758244,-121.9627088,29187.0,67.538,United States,0
+FTNT,"Fortinet, Inc.",Technology,United States,37.3761432,-122.0181729,15472.0,36.194,United States,0
+SONY,Sony Group Corporation,Technology,Japan,35.6301291,139.7507521,94900.0,21.318,Other,1
+GLW,Corning Incorporated,Technology,United States,42.1435257,-77.0543408,67200.0,71.448,United States,0
+SNOW,Snowflake Inc.,Technology,United States,37.4850492,-122.1762094,9394.0,128.57,United States,0
+NET,"Cloudflare, Inc.",Technology,United States,37.7803446,-122.390613,5156.0,217.858,United States,0
+ACN,Accenture plc,Technology,Ireland,53.343382,-6.2392513,814000.0,40.283,Other,1
+ADP,"Automatic Data Processing, Inc.",Technology,United States,40.8160074,-74.3052897,67000.0,91.436,United States,0
+DDOG,"Datadog, Inc.",Technology,United States,40.7558946,-73.9896743,8100.0,29.259,United States,0
+ASX,"ASE Technology Holding Co., Ltd",Technology,Taiwan,22.7212638,120.3060869,114179.0,70.562,Other,1
+LITE,Lumentum Holdings Inc.,Technology,United States,37.383246,-121.9020706,13757.0,35.987,United States,0
+SNPS,"Synopsys, Inc.",Technology,United States,37.3980452,-122.0323385,28000.0,34.804,United States,0
+HPE,Hewlett Packard Enterprise Comp,Technology,United States,30.096441,-95.440725,67000.0,76.464,United States,0
+CDNS,"Cadence Design Systems, Inc.",Technology,United States,37.400416,-121.9254051,15445.0,38.661,United States,0
+ADBE,Adobe Inc.,Technology,United States,37.3294709,-121.8947723,31360.0,57.693,United States,0
+INTU,Intuit Inc.,Technology,United States,37.4304208,-122.0968582,18600.0,44.34,United States,0
+MSI,"Motorola Solutions, Inc.",Technology,United States,41.8807836,-87.6408671,23000.0,357.85,United States,0
+MPWR,"Monolithic Power Systems, Inc.",Technology,United States,26.7251259,-80.0788237,4501.0,0.486,United States,0
+KEYS,Keysight Technologies Inc.,Technology,United States,38.4799629,-122.7105591,16600.0,42.094,United States,0
+CIEN,Ciena Corporation,Technology,United States,39.1480128,-76.9063866,8898.0,107.496,United States,0
+TEL,TE Connectivity plc,Technology,Ireland,53.2960514,-8.9998503,90000.0,43.441,Other,1
+TER,"Teradyne, Inc.",Technology,United States,42.5556183,-71.1356049,6600.0,2.883,United States,0
+COHR,Coherent Corp.,Technology,United States,40.7506014,-79.8141177,51478.0,31.612,United States,0
+ALAB,"Astera Labs, Inc.",Technology,United States,37.38008,-121.923175,756.0,2.574,United States,0
+MSTR,Strategy Inc,Technology,United States,38.9191272,-77.2229636,1539.0,14.938,United States,0
+NOK,Nokia Corporation Sponsored,Technology,Finland,60.2220147,24.7559471,78005.0,15.776,Other,1
+UMC,United Microelectronics Corpora,Technology,Taiwan,24.8061646,121.0406054,20000.0,14.293,Other,1
+NXPI,NXP Semiconductors N.V.,Technology,Netherlands,51.4088881,5.4603907,32169.0,93.325,Other,1
+TEAM,Atlassian Corporation,Technology,Australia,-33.8672623,151.2064867,13301.0,116.483,Other,1
+GRMN,Garmin Ltd.,Technology,Switzerland,47.7041806,8.6296438,23000.0,2.513,Other,1
+P,"Everpure, Inc.",Technology,United States,37.3824167,-121.9738557,6400.0,14.622,United States,0
+ADSK,"Autodesk, Inc.",Technology,United States,37.7920877,-122.3978511,14300.0,109.518,United States,0
+XYZ,"Block, Inc.",Technology,United States,37.8086721,-122.2687246,10205.0,32.58,United States,0
+NTAP,"NetApp, Inc.",Technology,United States,37.3188218,-121.9474184,11700.0,169.498,United States,0
+STM,STMicroelectronics N.V.,Technology,Netherlands,52.3080392,4.7621975,49000.0,23.446,Other,1
+CRWV,"CoreWeave, Inc.",Technology,United States,40.7960054,-74.3363978,2189.0,1027.329,United States,0
+WDAY,"Workday, Inc.",Technology,United States,37.6986699,-121.9264412,20896.0,58.39,United States,0
+TWLO,Twilio Inc.,Technology,United States,37.7925915,-122.3930383,5492.0,11.868,United States,0
+FLEX,Flex Ltd.,Technology,United States,30.2649261,-97.7474086,149686.0,107.818,United States,0
+INFY,Infosys Limited,Technology,India,12.9767936,77.590082,328062.0,9.541,Other,1
+CLS,"Celestica, Inc.",Technology,Canada,43.768298,-79.413896,23803.0,39.571,Canada,1
+MCHP,Microchip Technology Incorporat,Technology,United States,33.3040695,-111.8835606,17900.0,83.688,United States,0
+CRDO,Credo Technology Group Holding ,Technology,Cayman Islands,19.3298472,-81.1712216,807.0,0.96,Other,1
+OKTA,"Okta, Inc.",Technology,United States,37.789207,-122.397587,6366.0,0.76,United States,0
+UI,Ubiquiti Inc.,Technology,United States,40.8088444,-73.9303577,1818.0,5.552,United States,0
+CBRS,Cerebras Systems Inc.,Technology,United States,37.380586,-121.9976017,708.0,16.244,United States,0
+ZS,"Zscaler, Inc.",Technology,United States,37.4182054,-121.9531508,8700.0,71.894,United States,0
+PAYX,"Paychex, Inc.",Technology,United States,43.1251599,-77.4920402,17600.0,124.704,United States,0
+ROP,"Roper Technologies, Inc.",Technology,United States,27.3861783,-82.3739349,19400.0,60.531,United States,0
+ERIC,Ericsson,Technology,Sweden,59.4049493,17.9532852,86536.0,37.682,Other,1
+MDB,"MongoDB, Inc.",Technology,United States,40.762093,-73.9846559,5783.0,1.846,United States,0
+ON,ON Semiconductor Corporation,Technology,United States,33.5194469,-111.8891151,22600.0,65.055,United States,0
+ZM,"Zoom Communications, Inc.",Technology,United States,37.3329622,-121.8950563,7438.0,0.533,United States,0
+TDY,Teledyne Technologies Incorpora,Technology,United States,34.1931286,-118.8939224,15800.0,18.565,United States,0
+SMCI,"Super Micro Computer, Inc.",Technology,United States,37.3892079,-121.9049207,7000.0,63.951,United States,0
+VRSN,"VeriSign, Inc.",Technology,United States,38.9566443,-77.3622507,926.0,,United States,0
+HPQ,HP Inc.,Technology,United States,37.4142218,-122.1492233,55000.0,,United States,0
+FFIV,"F5, Inc.",Technology,United States,47.6054786,-122.3313101,6512.0,6.546,United States,0
+CTSH,Cognizant Technology Solutions ,Technology,United States,40.8860164,-74.0072568,356700.0,14.479,United States,0
+Q,"Qnity Electronics, Inc.",Technology,United States,39.7459468,-75.546589,10000.0,59.992,United States,0
+GFS,GlobalFoundries Inc.,Technology,United States,42.9668951,-73.7584054,14000.0,14.132,United States,0
+CPAY,"Corpay, Inc.",Technology,United States,33.8444863,-84.3712171,11800.0,275.291,United States,0
+RBRK,"Rubrik, Inc.",Technology,United States,37.3966553,-122.1534276,3797.0,,United States,0
+ENTG,"Entegris, Inc.",Technology,United States,42.5495197,-71.2741901,7700.0,85.655,United States,0
+SPCX,Space Exploration Technologies ,Industrials,United States,25.9914611,-97.1829783,21000.0,31.211,United States,0
+CAT,"Caterpillar, Inc.",Industrials,United States,32.8697645,-96.9394928,118000.0,232.783,United States,0
+GE,GE Aerospace,Industrials,United States,39.246683,-84.446287,57000.0,113.225,United States,0
+GEV,GE Vernova Inc.,Industrials,United States,42.3673664,-71.0800055,78000.0,28.364,United States,0
+RTX,RTX Corporation,Industrials,United States,38.8941639,-77.069626,180000.0,57.02,United States,0
+DE,Deere & Company,Industrials,United States,41.5066112,-90.5149988,73100.0,230.298,United States,0
+ETN,"Eaton Corporation, PLC",Industrials,Ireland,53.3115981,-6.282925,97303.0,105.059,Other,1
+UNP,Union Pacific Corporation,Industrials,United States,41.2592348,-95.9351915,28716.0,150.772,United States,0
+BA,Boeing Company (The),Industrials,United States,38.8645633,-77.0501894,182000.0,790.875,United States,0
+PH,Parker-Hannifin Corporation,Industrials,United States,41.4996574,-81.6936772,59850.0,56.66,United States,0
+LMT,Lockheed Martin Corporation,Industrials,United States,39.0303212,-77.1371191,123000.0,234.238,United States,0
+PWR,"Quanta Services, Inc.",Industrials,United States,29.8067425,-95.4458537,69500.0,67.78,United States,0
+TT,Trane Technologies plc,Industrials,Ireland,53.4487497,-6.2196499,44000.0,53.404,Other,1
+JCI,Johnson Controls International ,Industrials,Ireland,51.897801,-8.4638933,87000.0,70.107,Other,1
+VRT,"Vertiv Holdings, LLC",Industrials,United States,40.139365,-82.9472421,34000.0,70.166,United States,0
+EMR,Emerson Electric Company,Industrials,United States,38.6461998,-90.3034052,71000.0,67.677,United States,0
+HWM,Howmet Aerospace Inc.,Industrials,United States,40.4477854,-80.0011452,25430.0,81.368,United States,0
+GD,General Dynamics Corporation,Industrials,United States,38.9469296,-77.3282692,117000.0,35.335,United States,0
+CSX,CSX Corporation,Industrials,United States,30.3245086,-81.6641398,22200.0,138.068,United States,0
+WM,"Waste Management, Inc.",Industrials,United States,29.7597418,-95.364662,60500.0,235.301,United States,0
+BE,Bloom Energy Corporation,Industrials,United States,37.3973247,-121.9362806,2214.0,171.578,United States,0
+MMM,3M Company,Industrials,United States,44.9497487,-93.0931028,60500.0,437.937,United States,0
+UPS,"United Parcel Service, Inc.",Industrials,United States,33.7544657,-84.3898151,460000.0,189.9,United States,0
+CTAS,Cintas Corporation,Industrials,United States,39.1012809,-84.5127405,48100.0,52.096,United States,0
+ITW,Illinois Tool Works Inc.,Industrials,United States,42.0578814,-87.8040606,43000.0,334.853,United States,0
+CP,Canadian Pacific Kansas City Li,Industrials,Canada,51.0456064,-114.057541,19687.0,52.822,Canada,1
+CMI,Cummins Inc.,Industrials,United States,39.2039719,-85.9228837,67400.0,59.586,United States,0
+NSC,Norfolk Southern Corporation,Industrials,United States,33.772442,-84.387448,19300.0,105.519,United States,0
+CNI,Canadian National Railway Compa,Industrials,Canada,45.5013827,-73.5650475,23825.0,103.89,Canada,1
+FDX,FedEx Corporation,Industrials,United States,35.105625,-89.8582318,300000.0,135.697,United States,0
+NOC,Northrop Grumman Corporation,Industrials,United States,38.8671148,-77.2150414,95000.0,95.348,United States,0
+RSG,"Republic Services, Inc.",Industrials,United States,33.4484367,-112.074141,42000.0,118.798,United States,0
+HON,Honeywell International Inc.,Industrials,United States,35.2241736,-80.8524978,101000.0,185.369,United States,0
+URI,"United Rentals, Inc.",Industrials,United States,41.0438344,-73.5493851,28500.0,166.793,United States,0
+RELX,RELX PLC PLC,Industrials,United Kingdom,51.5075129,-0.1272174,37000.0,709.641,United Kingdom,1
+TDG,Transdigm Group Incorporated,Industrials,United States,41.5003198,-81.6818083,16500.0,,United States,0
+GWW,"W.W. Grainger, Inc.",Industrials,United States,42.2586461,-87.8407055,22100.0,61.977,United States,0
+FIX,"Comfort Systems USA, Inc.",Industrials,United States,29.7834047,-95.53287,22700.0,11.498,United States,0
+FAST,Fastenal Company,Industrials,United States,44.0623172,-91.6836102,22230.0,10.851,United States,0
+AME,"AMETEK, Inc.",Industrials,United States,40.0617792,-75.4634567,22500.0,20.522,United States,0
+PCAR,PACCAR Inc.,Industrials,United States,47.6144219,-122.192337,25900.0,72.91,United States,0
+DAL,"Delta Air Lines, Inc.",Industrials,United States,33.6581071,-84.422993,103000.0,96.649,United States,0
+HONA,Honeywell Aerospace Inc.,Industrials,United States,33.4422846,-112.0410387,30000.0,,United States,0
+WAB,Westinghouse Air Brake Technolo,Industrials,United States,40.447529,-80.0036977,31000.0,61.686,United States,0
+ROK,"Rockwell Automation, Inc.",Industrials,United States,43.0386475,-87.9090751,26000.0,103.347,United States,0
+CARR,Carrier Global Corporation,Industrials,United States,26.8821465,-80.1228428,47000.0,91.998,United States,0
+TRI,Thomson Reuters Corp,Industrials,Canada,43.6480393,-79.3883733,27100.0,28.809,Canada,1
+LHX,"L3Harris Technologies, Inc.",Industrials,United States,28.0927294,-80.6374213,45000.0,52.753,United States,0
+FERG,Ferguson Enterprises Inc.,Industrials,United States,37.0883483,-76.4726785,35000.0,111.063,United States,0
+HEI,Heico Corporation,Industrials,United States,26.0249393,-80.1688056,11100.0,45.034,United States,0
+RKLB,Rocket Lab Corporation,Industrials,United States,33.8303459,-118.1429311,2600.0,3.828,United States,0
+WCN,"Waste Connections, Inc.",Industrials,Canada,43.780973,-79.5875874,24214.0,121.68,Canada,1
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,United States,35.9089197,-80.0588492,20173.0,0.44,United States,0
+FER,Ferrovial N.V.,Industrials,Netherlands,52.3730796,4.8924534,22359.0,144.091,Other,1
+HEI-A,Heico Corporation,Industrials,United States,26.0249393,-80.1688056,11100.0,45.034,United States,0
+UAL,"United Airlines Holdings, Inc.",Industrials,United States,41.878738,-87.6359612,117500.0,201.641,United States,0
+EME,"EMCOR Group, Inc.",Industrials,United States,41.1175966,-73.4078968,44000.0,13.432,United States,0
+AXON,"Axon Enterprise, Inc.",Industrials,United States,33.6482023,-111.8984672,5100.0,50.363,United States,0
+ESLT,Elbit Systems Ltd.,Industrials,Israel,32.7846329,34.9597652,21000.0,19.325,Other,1
+SUNB,"Sunbelt Rentals Holdings, Inc.",Industrials,United States,35.0073697,-80.9450759,26613.0,153.391,United States,0
+IR,Ingersoll Rand Inc.,Industrials,United States,35.5049672,-80.8634466,21000.0,47.903,United States,0
+NVT,nVent Electric plc,Industrials,United Kingdom,51.4887589,-0.3135491,12000.0,40.957,United Kingdom,1
+RYAAY,Ryanair Holdings plc,Industrials,Ireland,53.4627368,-6.2173055,30000.0,1.919,Other,1
+ATI,ATI Inc.,Industrials,United States,32.7913386,-96.8037557,7600.0,109.699,United States,0
+SYM,Symbotic Inc.,Industrials,United States,42.6051499,-71.1580508,2000.0,2.278,United States,0
+DOV,Dover Corporation,Industrials,United States,41.8333193,-88.0075737,24000.0,42.316,United States,0
+CPRT,"Copart, Inc.",Industrials,United States,32.9390795,-96.8226586,21000.0,0.97,United States,0
+EXPD,Expeditors International of Was,Industrials,United States,47.6144219,-122.192337,20389.0,26.745,United States,0
+OTIS,Otis Worldwide Corporation,Industrials,United States,41.7162489,-72.799735,72000.0,,United States,0
+HUBB,Hubbell Inc,Industrials,United States,41.2959054,-73.0806903,19400.0,141.642,United States,0
+XYL,Xylem Inc.,Industrials,United States,38.8732845,-77.001694,22000.0,28.642,United States,0
+VLTO,Veralto Corp,Industrials,United States,42.4044362,-71.2560705,17000.0,115.978,United States,0
+VRSK,"Verisk Analytics, Inc.",Industrials,United States,40.7276801,-74.0351045,8000.0,,United States,0
+AER,AerCap Holdings N.V.,Industrials,Ireland,53.3359551,-6.2577388,668.0,232.664,Other,1
+GPN,Global Payments Inc.,Industrials,United States,33.8495865,-84.3613842,26000.0,98.273,United States,0
+JBHT,"J.B. Hunt Transport Services, I",Industrials,United States,36.2446589,-94.1494189,31750.0,38.373,United States,0
+XPO,"XPO, Inc.",Industrials,United States,41.0264862,-73.6284598,38000.0,206.167,United States,0
+ARXS,"Arxis, Inc.",Industrials,United States,41.859096,-72.710161,5753.0,40.097,United States,0
+LUV,Southwest Airlines Company,Industrials,United States,32.7762719,-96.7968559,73456.0,97.275,United States,0
+WWD,"Woodward, Inc.",Industrials,United States,40.5858194,-105.058473,10200.0,55.941,United States,0
+CRS,Carpenter Technology Corporatio,Industrials,United States,39.953644,-75.1695204,4500.0,32.658,United States,0
+CW,Curtiss-Wright Corporation,Industrials,United States,35.5030564,-80.8637456,9200.0,41.482,United States,0
+SNA,Snap-On Incorporated,Industrials,United States,42.558673,-87.842782,13000.0,21.595,United States,0
+NDSN,Nordson Corporation,Industrials,United States,41.4702112,-81.9369284,8200.0,55.619,United States,0
+ITT,ITT Inc.,Industrials,United States,41.0399723,-73.5422031,11600.0,79.73,United States,0
+WCC,"WESCO International, Inc.",Industrials,United States,40.4339278,-80.0055803,21000.0,128.65,United States,0
+FTAI,FTAI Aviation Ltd.,Industrials,United States,40.7404631,-74.0061208,985.0,865.454,United States,0
+APG,APi Group Corporation,Industrials,United States,45.06689,-93.193273,29000.0,109.272,United States,0
+IEX,IDEX Corporation,Industrials,United States,42.0968402,-87.8765835,8700.0,47.06,United States,0
+FDXF,"FedEx Freight Holding Company, ",Industrials,United States,35.0573563,-89.7877675,40000.0,,United States,0
+EFX,"Equifax, Inc.",Industrials,United States,33.7544657,-84.3898151,15000.0,120.956,United States,0
+MTZ,"MasTec, Inc.",Industrials,United States,25.7549559,-80.2547642,37000.0,89.874,United States,0
+CLH,"Clean Harbors, Inc.",Industrials,United States,42.1606515,-70.8840744,22155.0,110.951,United States,0
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,United States,44.824085,-93.467547,11599.0,121.188,United States,0
+J,Jacobs Solutions Inc.,Industrials,United States,32.7848118,-96.7971807,47000.0,124.734,United States,0
+RBC,RBC Bearings Incorporated,Industrials,United States,34.3663773,-89.5187664,5816.0,25.364,United States,0
+RBA,"RB Global, Inc.",Industrials,United States,41.1763139,-73.7907554,8000.0,77.606,United States,0
+STRL,"Sterling Infrastructure, Inc.",Industrials,United States,30.1720364,-95.4703018,6200.0,24.222,United States,0
+GFL,GFL Environmental Inc. Subordin,Industrials,United States,25.792843,-80.1441501,15500.0,134.488,United States,0
+ZTO,ZTO Express (Cayman) Inc.,Industrials,China,31.2312707,121.4700152,23888.0,34.579,China,1
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,United States,47.622298,-122.3365001,1595000.0,45.617,United States,0
+TSLA,"Tesla, Inc.",Consumer Cyclical,United States,30.2219321,-97.6187733,134785.0,18.373,United States,0
+HD,"Home Depot, Inc. (The)",Consumer Cyclical,United States,33.8588031,-84.4544925,470000.0,380.261,United States,0
+BABA,Alibaba Group Holding Limited,Consumer Cyclical,China,30.2489634,120.2052342,132165.0,23.928,China,1
+TM,Toyota Motor Corporation,Consumer Cyclical,Japan,35.0834524,137.156737,367990.0,114.974,Other,1
+MCD,McDonald's Corporation,Consumer Cyclical,United States,41.8839897,-87.6538477,150000.0,,United States,0
+TJX,"TJX Companies, Inc. (The)",Consumer Cyclical,United States,42.303475,-71.4006629,377000.0,134.419,United States,0
+BKNG,Booking Holdings Inc. Common St,Consumer Cyclical,United States,41.0932565,-73.4541467,25550.0,,United States,0
+PDD,PDD Holdings Inc.,Consumer Cyclical,Ireland,53.3390659,-6.2566546,25474.0,1.082,Other,1
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,United States,35.544798,-80.851769,300000.0,,United States,0
+SBUX,Starbucks Corporation,Consumer Cyclical,United States,47.5807667,-122.3359179,381000.0,,United States,0
+ABNB,"Airbnb, Inc.",Consumer Cyclical,United States,37.7719568,-122.4054484,8200.0,32.004,United States,0
+MELI,"MercadoLibre, Inc.",Consumer Cyclical,Uruguay,-34.9027399,-56.134432,123670.0,168.586,Other,1
+MAR,Marriott International,Consumer Cyclical,United States,38.9876218,-77.0954899,414000.0,,United States,0
+DASH,"DoorDash, Inc.",Consumer Cyclical,United States,37.7685277,-122.3884608,31400.0,33.276,United States,0
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,United States,25.7741566,-80.1935973,107950.0,224.816,United States,0
+RACE,Ferrari N.V.,Consumer Cyclical,Italy,44.5354281,10.8628832,5743.0,86.386,Other,1
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,United States,38.9287768,-77.2156427,182000.0,,United States,0
+GM,General Motors Company,Consumer Cyclical,United States,42.3332665,-83.0479797,156000.0,202.341,United States,0
+ROST,"Ross Stores, Inc.",Consumer Cyclical,United States,37.7113719,-121.8881625,111000.0,70.281,United States,0
+CVNA,Carvana Co.,Consumer Cyclical,United States,33.4301646,-111.9347975,23100.0,110.88,United States,0
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,United States,37.2088686,-93.248021,95822.0,,United States,0
+SE,Sea Limited,Consumer Cyclical,Singapore,1.2997362,103.7883776,102700.0,31.621,Other,1
+NKE,"Nike, Inc.",Consumer Cyclical,United States,45.5069342,-122.8248135,73000.0,73.095,United States,0
+EBAY,eBay Inc.,Consumer Cyclical,United States,37.2951544,-121.9261317,12300.0,153.012,United States,0
+F,Ford Motor Company,Consumer Cyclical,United States,42.3132549,-83.210954,169000.0,456.708,United States,0
+HMC,"Honda Motor Company, Ltd.",Consumer Cyclical,Japan,35.6768601,139.7638947,195109.0,113.838,Other,1
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,United States,33.6183314,-117.872528,140000.0,246.35,United States,0
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,United States,38.1999626,-85.6950601,49000.0,,United States,0
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,United States,32.7610867,-97.0913027,14341.0,29.451,United States,0
+VIK,Viking Holdings Ltd,Consumer Cyclical,Bermuda,32.2944895,-64.7961015,13000.0,374.759,Other,1
+JD,"JD.com, Inc.",Consumer Cyclical,China,39.9057136,116.3912972,900000.0,37.294,China,1
+CCL,Carnival Corporation Ltd.,Consumer Cyclical,United States,25.7741566,-80.1935973,160000.0,177.11,United States,0
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,United States,47.6284196,-122.3748587,16000.0,230.271,United States,0
+QSR,Restaurant Brands International,Consumer Cyclical,United States,25.7741566,-80.1935973,53500.0,290.102,United States,0
+WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,United States,37.8066728,-122.4258839,19800.0,71.369,United States,0
+CPNG,"Coupang, Inc.",Consumer Cyclical,United States,47.614199,-122.3348513,108000.0,188.584,United States,0
+SN,"SharkNinja, Inc.",Consumer Cyclical,United States,42.3005402,-71.2168048,4143.0,32.11,United States,0
+TCOM,Trip.com Group Limited,Consumer Cyclical,Singapore,1.2841645,103.8519646,43574.0,16.768,Other,1
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,United States,41.6782511,-88.1058707,21382.0,95.472,United States,0
+CASY,"Caseys General Stores, Inc.",Consumer Cyclical,United States,41.6968899,-93.572947,23490.0,70.547,United States,0
+IHG,Intercontinental Hotels Group,Consumer Cyclical,United Kingdom,51.4837886,-0.6040419,13049.0,,United Kingdom,1
+LVS,Las Vegas Sands Corp.,Consumer Cyclical,United States,36.1295573,-115.2790606,41000.0,1703.902,United States,0
+TPR,"Tapestry, Inc.",Consumer Cyclical,United States,40.7526862,-74.0015457,12600.0,571.608,United States,0
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,United States,28.5421218,-81.379045,209931.0,415.302,United States,0
+RL,Ralph Lauren Corporation,Consumer Cyclical,United States,40.7638797,-73.971616,15600.0,110.373,United States,0
+SW,Smurfit WestRock plc,Consumer Cyclical,Ireland,53.3145581,-6.2336232,96000.0,78.427,Other,1
+PHM,"PulteGroup, Inc.",Consumer Cyclical,United States,33.8483773,-84.3664347,6506.0,19.065,United States,0
+PKG,Packaging Corporation of Americ,Consumer Cyclical,United States,42.243193,-87.897397,16800.0,94.474,United States,0
+RIVN,"Rivian Automotive, Inc.",Consumer Cyclical,United States,33.7111447,-117.8030184,15232.0,104.408,United States,0
+AMCR,Amcor plc,Consumer Cyclical,Switzerland,47.4135911,8.5513959,75000.0,128.294,Other,1
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,United States,44.8640169,-93.3065797,82000.0,130.097,United States,0
+LEN,Lennar Corporation,Consumer Cyclical,United States,25.7741566,-80.1935973,12532.0,28.201,United States,0
+TSCO,Tractor Supply Company,Consumer Cyclical,United States,36.0342587,-86.813557,54000.0,248.71,United States,0
+GPC,Genuine Parts Company,Consumer Cyclical,United States,33.9108373,-84.4558879,65000.0,146.415,United States,0
+BURL,"Burlington Stores, Inc.",Consumer Cyclical,United States,44.4761601,-73.212906,17495.0,294.974,United States,0
+IP,International Paper Company,Consumer Cyclical,United States,35.100267,-89.850297,62602.0,68.509,United States,0
+MGA,"Magna International, Inc.",Consumer Cyclical,Canada,44.0043223,-79.4320967,156000.0,53.427,Canada,1
+AS,"Amer Sports, Inc.",Consumer Cyclical,Finland,60.1780463,24.9495962,15400.0,15.993,Other,1
+NVR,"NVR, Inc.",Consumer Cyclical,United States,38.9526451,-77.349993,6300.0,32.15,United States,0
+BALL,Ball Corporation,Consumer Cyclical,United States,39.893453,-105.1032526,16000.0,131.495,United States,0
+ROL,"Rollins, Inc.",Consumer Cyclical,United States,33.7544657,-84.3898151,22000.0,78.015,United States,0
+H,Hyatt Hotels Corporation,Consumer Cyclical,United States,41.8825427,-87.638745,50000.0,124.421,United States,0
+YUMC,"Yum China Holdings, Inc.",Consumer Cyclical,China,31.2312707,121.4700152,130000.0,37.981,China,1
+W,Wayfair Inc.,Consumer Cyclical,United States,42.3588336,-71.0578303,11800.0,,United States,0
+HTHT,H World Group Limited,Consumer Cyclical,China,31.2312707,121.4700152,26458.0,240.492,China,1
+FLUT,Flutter Entertainment plc,Consumer Cyclical,United States,40.7437008,-73.9859199,28518.0,134.484,United States,0
+GME,GameStop Corporation,Consumer Cyclical,United States,32.904102,-97.0957291,4000.0,70.557,United States,0
+HAS,"Hasbro, Inc.",Consumer Cyclical,United States,41.882975,-71.3543015,4520.0,531.042,United States,0
+SGI,Somnigroup International Inc.,Consumer Cyclical,United States,32.7939116,-96.8033152,19000.0,198.088,United States,0
+STLA,Stellantis N.V.,Consumer Cyclical,Netherlands,52.291819,4.6991915,258668.0,84.387,Other,1
+PAG,"Penske Automotive Group, Inc.",Consumer Cyclical,United States,42.6025598,-83.2879999,28600.0,160.647,United States,0
+AVY,Avery Dennison Corporation,Consumer Cyclical,United States,41.6516688,-81.3442426,35000.0,158.653,United States,0
+BWA,BorgWarner Inc.,Consumer Cyclical,United States,42.646479,-83.212294,37500.0,70.11,United States,0
+TOL,"Toll Brothers, Inc.",Consumer Cyclical,United States,40.1367835,-75.1900856,4900.0,34.101,United States,0
+DKS,Dick's Sporting Goods Inc,Consumer Cyclical,United States,40.5071989,-80.2649352,31600.0,139.077,United States,0
+FIVE,"Five Below, Inc.",Consumer Cyclical,United States,39.9516322,-75.1526843,7800.0,82.332,United States,0
+ONON,On Holding AG,Consumer Cyclical,Switzerland,47.3923719,8.5102101,3963.0,29.429,Other,1
+AUR,"Aurora Innovation, Inc.",Consumer Cyclical,United States,40.449842,-79.9870205,1900.0,4.199,United States,0
+CCK,"Crown Holdings, Inc.",Consumer Cyclical,United States,28.0746141,-82.3573291,23000.0,186.334,United States,0
+LI,Li Auto Inc.,Consumer Cyclical,China,39.9057136,116.3912972,27048.0,22.273,China,1
+DECK,Deckers Outdoor Corporation,Consumer Cyclical,United States,34.4287022,-119.8628915,6000.0,20.521,United States,0
+CART,Maplebear Inc.,Consumer Cyclical,United States,37.7912566,-122.3964864,3600.0,1.348,United States,0
+TXRH,"Texas Roadhouse, Inc.",Consumer Cyclical,United States,38.2269738,-85.6406841,101000.0,68.842,United States,0
+SCI,Service Corporation Internation,Consumer Cyclical,United States,29.7606375,-95.3869008,25000.0,344.863,United States,0
+LULU,lululemon athletica inc.,Consumer Cyclical,Canada,49.2719955,-123.1470927,39000.0,44.689,Canada,1
+DPZ,Domino's Pizza Inc,Consumer Cyclical,United States,42.3171455,-83.6824566,6200.0,,United States,0
+MUSA,Murphy USA Inc.,Consumer Cyclical,United States,33.2146354,-92.6623612,5900.0,352.932,United States,0
+DKNG,DraftKings Inc.,Consumer Cyclical,United States,42.3514077,-71.0730278,5500.0,336.48,United States,0
+MOD,Modine Manufacturing Company,Consumer Cyclical,United States,42.7313756,-87.7834769,13000.0,55.497,United States,0
+XPEV,XPeng Inc.,Consumer Cyclical,China,23.1288429,113.2589581,20632.0,99.445,China,1
+APTV,Aptiv PLC,Consumer Cyclical,Switzerland,47.6982627,8.6316463,140000.0,64.938,Other,1
+LTH,"Life Time Group Holdings, Inc.",Consumer Cyclical,United States,44.8624172,-93.5961111,52000.0,129.478,United States,0
+ALSN,"Allison Transmission Holdings, ",Consumer Cyclical,United States,39.7683331,-86.1583502,4000.0,211.925,United States,0
+NIO,NIO Inc.,Consumer Cyclical,China,31.2323437,121.4691024,35032.0,203.22,China,1
+GAP,"Gap, Inc. (The)",Consumer Cyclical,United States,37.7879363,-122.4075201,79000.0,144.773,United States,0
+EAT,"Brinker International, Inc.",Consumer Cyclical,United States,32.9399892,-96.9924125,20096.0,395.763,United States,0
+ALV,"Autoliv, Inc.",Consumer Cyclical,Sweden,59.3311805,18.0571328,56515.0,87.525,Other,1
+LIN,Linde plc,Basic Materials,United Kingdom,51.3201891,-0.5564726,64649.0,68.947,United Kingdom,1
+BHP,BHP Group Limited,Basic Materials,Australia,-37.8156486,144.968287,38833.0,50.473,Other,1
+SCCO,Southern Copper Corporation,Basic Materials,United States,33.544707,-112.0476141,16617.0,67.863,United States,0
+RIO,Rio Tinto Plc,Basic Materials,United Kingdom,51.5081148,-0.1353296,56890.0,31.872,United Kingdom,1
+NEM,Newmont Corporation,Basic Materials,United States,39.6292532,-104.8879066,17500.0,15.807,United States,0
+FCX,"Freeport-McMoRan, Inc.",Basic Materials,United States,33.4035428,-111.9891604,29000.0,32.149,United States,0
+ECL,Ecolab Inc.,Basic Materials,United States,44.946633,-93.0977622,48000.0,138.023,United States,0
+SHW,Sherwin-Williams Company (The),Basic Materials,United States,41.4991705,-81.6969355,64249.0,389.958,United States,0
+APD,"Air Products and Chemicals, Inc",Basic Materials,United States,40.6022552,-75.4716115,21087.0,110.091,United States,0
+VALE,VALE S.A.,Basic Materials,Brazil,-22.9409281,-43.1797476,65805.0,54.603,Other,1
+NUE,Nucor Corporation,Basic Materials,United States,35.1585303,-80.8342599,33000.0,30.512,United States,0
+CRH,CRH PLC,Basic Materials,Ireland,53.2832499,-6.2636956,83032.0,77.592,Other,1
+MT,Arcelor Mittal NY Registry Shar,Basic Materials,Luxembourg,49.604755,6.1369646,125554.0,25.379,Other,1
+AU,AngloGold Ashanti PLC,Basic Materials,United States,39.6004074,-104.8922283,38000.0,16.676,United States,0
+STLD,"Steel Dynamics, Inc.",Basic Materials,United States,41.0405056,-85.2376351,14400.0,46.924,United States,0
+MLM,"Martin Marietta Materials, Inc.",Basic Materials,United States,35.8338306,-78.689238,9600.0,54.945,United States,0
+TECK,Teck Resources Ltd,Basic Materials,Canada,49.2857124,-123.1180204,7429.0,34.254,Canada,1
+VMC,Vulcan Materials Company (Holdi,Basic Materials,United States,33.5206824,-86.8024326,11548.0,58.22,United States,0
+PPG,"PPG Industries, Inc.",Basic Materials,United States,40.4400104,-80.0037606,43500.0,86.938,United States,0
+IFF,International Flavors & Fragran,Basic Materials,United States,40.7696465,-73.9894119,21500.0,44.821,United States,0
+RS,"Reliance, Inc.",Basic Materials,United States,33.4576159,-112.0983549,15700.0,26.921,United States,0
+DOW,Dow Inc.,Basic Materials,United States,43.6150102,-84.1990362,32800.0,111.913,United States,0
+RGLD,"Royal Gold, Inc.",Basic Materials,United States,39.7470275,-104.9976087,39.0,5.186,United States,0
+AMRZ,Amrize Ltd,Basic Materials,Switzerland,47.174158,8.5126553,19000.0,55.149,Other,1
+LYB,LyondellBasell Industries NV,Basic Materials,Netherlands,51.9248539,4.4726482,18970.0,132.759,Other,1
+PAAS,Pan American Silver Corp.,Basic Materials,Canada,49.281388,-123.1182982,9348.0,11.427,Canada,1
+SQM,Sociedad Quimica y Minera S.A.,Basic Materials,Chile,-33.4137949,-70.586542,7637.0,61.25,Other,1
+CDE,"Coeur Mining, Inc.",Basic Materials,United States,41.8789393,-87.6373533,2620.0,6.851,United States,0
+DD,"DuPont de Nemours, Inc.",Basic Materials,United States,39.7459468,-75.546589,15000.0,22.902,United States,0
+PKX,POSCO Holdings Inc.,Basic Materials,South Korea,37.5056814,127.0559028,383.0,49.601,Other,1
+CF,"CF Industries Holdings, Inc.",Basic Materials,United States,42.128704,-87.8265089,2900.0,40.504,United States,0
+JHX,James Hardie Industries plc.,Basic Materials,Ireland,53.3336442,-6.2613302,7500.0,69.137,Other,1
+CX,"Cemex, S.A.B. de C.V. Sponsored",Basic Materials,Mexico,25.652395,-100.3726067,38495.0,53.59,Other,1
+AGI,Alamos Gold Inc.,Basic Materials,Canada,43.6469639,-79.3782214,2400.0,4.502,Canada,1
+RPM,RPM International Inc.,Basic Materials,United States,41.2036306,-81.8418052,17500.0,78.764,United States,0
+ALB,Albemarle Corporation,Basic Materials,United States,35.1552442,-80.8376361,7800.0,18.976,United States,0
+HL,Hecla Mining Company,Basic Materials,United States,47.7317793,-116.7945978,1865.0,0.802,United States,0
+TX,Ternium S.A. Ternium S.A.,Basic Materials,Luxembourg,49.6109863,6.1257865,33253.0,18.225,Other,1
+AA,Alcoa Corporation,Basic Materials,United States,40.4477854,-80.0011452,14900.0,29.918,United States,0
+IAG,Iamgold Corporation,Basic Materials,Canada,43.6481125,-79.3844631,3800.0,12.152,Canada,1
+EGO,Eldorado Gold Corporation,Basic Materials,Canada,49.2857124,-123.1180204,8400.0,25.685,Canada,1
+SOLS,Solstice Advanced Materials Inc,Basic Materials,United States,40.848402,-74.4742488,4100.0,152.771,United States,0
+SSL,Sasol Ltd.,Basic Materials,South Africa,-26.0682406,28.0479844,26943.0,65.33,Other,1
+GGB,Gerdau S.A.,Basic Materials,Brazil,-23.5734931,-46.6978208,30000.0,28.232,Other,1
+ESI,Element Solutions Inc.,Basic Materials,United States,25.7681519,-80.1348733,5200.0,74.976,United States,0
+MP,MP Materials Corp.,Basic Materials,United States,36.1611159,-115.3307731,998.0,41.402,United States,0
+NEU,NewMarket Corp,Basic Materials,United States,37.5385087,-77.43428,2050.0,51.129,United States,0
+WLK,Westlake Corporation,Basic Materials,United States,29.737807,-95.46057,14600.0,63.814,United States,0
+CLF,Cleveland-Cliffs Inc.,Basic Materials,United States,41.4999675,-81.691827,25000.0,132.743,United States,0
+SSRM,SSR Mining Inc.,Basic Materials,United States,39.6292532,-104.8879066,2900.0,0.068,United States,0
+EMN,Eastman Chemical Company,Basic Materials,United States,36.533098,-82.551931,13000.0,88.518,United States,0
+SSD,"Simpson Manufacturing Company, ",Basic Materials,United States,37.6825051,-121.8992912,5545.0,21.084,United States,0
+AXTA,Axalta Coating Systems Ltd.,Basic Materials,United States,39.8912415,-75.1696718,12200.0,119.424,United States,0
+ICL,ICL Group Ltd.,Basic Materials,Israel,32.0852997,34.7818064,12000.0,51.172,Other,1
+MOS,Mosaic Company (The),Basic Materials,United States,27.947072,-82.45949,13000.0,52.249,United States,0
+MTRN,Materion Corporation,Basic Materials,United States,41.5094684,-81.4563353,3000.0,51.424,United States,0
+SXT,Sensient Technologies Corporati,Basic Materials,United States,43.0381861,-87.902074,4070.0,60.63,United States,0
+BCPC,Balchem Corporation,Basic Materials,United States,41.053123,-74.0552109,1379.0,12.801,United States,0
+EXP,Eagle Materials Inc,Basic Materials,United States,32.8647265,-96.809677,2800.0,120.746,United States,0
+WFG,West Fraser Timber Co. Ltd,Basic Materials,Canada,49.2836188,-123.119488,9600.0,7.025,Canada,1
+CLMT,"Calumet, Inc",Basic Materials,United States,39.7814294,-86.1618896,1540.0,,United States,0
+CE,Celanese Corporation,Basic Materials,United States,32.8712447,-96.9438503,11000.0,270.205,United States,0
+HCC,"Warrior Met Coal, Inc.",Basic Materials,United States,33.2556719,-87.3208336,1485.0,10.297,United States,0
+MEOH,Methanex Corporation,Basic Materials,Canada,49.2608724,-123.113952,1649.0,108.918,Canada,1
+PRM,"Perimeter Solutions, SA",Basic Materials,United States,38.6515772,-90.339934,356.0,134.983,United States,0
+SIM,"Grupo Simec, S.A.B. de C.V.",Basic Materials,Mexico,20.6720375,-103.338396,4961.0,0.009,Other,1
+SKE,Skeena Resources Limited,Basic Materials,Canada,49.2873437,-123.1228238,170.0,657.169,Canada,1
+UFPI,"UFP Industries, Inc.",Basic Materials,United States,42.9632425,-85.6678639,13800.0,13.347,United States,0
+AYA,Aya Gold & Silver Inc.,Basic Materials,Canada,45.5167269,-73.6402408,810.0,17.248,Canada,1
+CBT,Cabot Corporation,Basic Materials,United States,42.3588336,-71.0578303,4064.0,74.394,United States,0
+CENX,Century Aluminum Company,Basic Materials,United States,41.8815863,-87.636141,2906.0,31.281,United States,0
+ARIS,Aris Mining Corporation,Basic Materials,Canada,49.2857124,-123.1180204,3578.0,28.652,Canada,1
+CSTM,Constellium SE,Basic Materials,France,48.8746739,2.3053301,11500.0,153.349,Other,1
+AVNT,Avient Corporation,Basic Materials,United States,41.4934687,-82.0508763,9000.0,76.563,United States,0
+ALM,Almonty Industries Inc.,Basic Materials,United States,45.2168425,-112.6366968,341.0,147.363,United States,0
+ASH,Ashland Inc.,Basic Materials,United States,39.7459468,-75.546589,2900.0,78.93,United States,0
+XOM,ExxonMobil Holdings Corporation,Energy,United States,30.1032424,-95.4461518,57900.0,15.921,United States,0
+CVX,Chevron Corporation,Energy,United States,29.755578,-95.3718129,43039.0,18.959,United States,0
+SHEL,Shell PLC,Energy,United Kingdom,51.5037985,-0.116905,84000.0,40.2,United Kingdom,1
+TTE,TotalEnergies SE,Energy,France,48.8953328,2.2561602,94847.0,48.045,Other,1
+COP,ConocoPhillips,Energy,United States,29.7833518,-95.6178012,9600.0,35.639,United States,0
+PBR,Petroleo Brasileiro S.A. Petrob,Energy,Brazil,-22.9102288,-43.1860348,43199.0,76.067,Other,1
+PBR-A,Petroleo Brasileiro S.A. Petrob,Energy,Brazil,-22.9102288,-43.1860348,43199.0,76.067,Other,1
+MPC,Marathon Petroleum Corporation,Energy,United States,41.0360752,-83.6497439,18500.0,133.328,United States,0
+VLO,Valero Energy Corporation,Energy,United States,29.5871165,-98.6074065,9785.0,40.148,United States,0
+BP,BP p.l.c.,Energy,United Kingdom,51.507825,-0.134197,93700.0,95.123,United Kingdom,1
+PSX,Phillips 66,Energy,United States,29.740843,-95.5614946,12600.0,62.884,United States,0
+ENB,Enbridge Inc,Energy,Canada,51.0456064,-114.057541,14800.0,162.975,Canada,1
+EQNR,Equinor ASA,Energy,Norway,58.8928159,5.7191106,23545.0,75.162,Other,1
+CNQ,Canadian Natural Resources Limi,Energy,Canada,51.0456064,-114.057541,10750.0,43.13,Canada,1
+WMB,"Williams Companies, Inc. (The)",Energy,United States,36.1563122,-95.9927516,5987.0,200.371,United States,0
+SU,Suncor Energy  Inc.,Energy,Canada,51.0456064,-114.057541,15424.0,30.48,Canada,1
+E,ENI S.p.A.,Energy,Italy,41.8271955,12.4716672,32168.0,64.975,Other,1
+EOG,"EOG Resources, Inc.",Energy,United States,29.7587831,-95.3707262,3400.0,25.891,United States,0
+SLB,SLB Limited,Energy,United States,29.7496296,-95.4733679,109000.0,47.002,United States,0
+KMI,"Kinder Morgan, Inc.",Energy,United States,29.7578893,-95.3673868,11028.0,98.619,United States,0
+ET,Energy Transfer LP,Energy,United States,32.861457,-96.8071542,22311.0,138.33,United States,0
+TRP,TC Energy Corporation,Energy,Canada,51.0489308,-114.064589,6574.0,170.37,Canada,1
+TRGP,"Targa Resources, Inc.",Energy,United States,29.7598078,-95.3663969,3570.0,515.794,United States,0
+OXY,Occidental Petroleum Corporatio,Energy,United States,29.7306513,-95.4317595,10412.0,34.511,United States,0
+IMO,Imperial Oil Limited,Energy,Canada,51.0456064,-114.057541,5000.0,17.113,Canada,1
+CVE,Cenovus Energy Inc,Energy,Canada,51.0456064,-114.057541,7211.0,33.995,Canada,1
+LNG,"Cheniere Energy, Inc.",Energy,United States,29.7608402,-95.3638205,1717.0,243.42,United States,0
+OKE,"ONEOK, Inc.",Energy,United States,36.1563122,-95.9927516,6326.0,143.07,United States,0
+BKR,Baker Hughes Company,Energy,United States,29.7685505,-95.6063352,54000.0,80.925,United States,0
+DVN,Devon Energy Corporation,Energy,United States,29.7589382,-95.3676974,2200.0,28.488,United States,0
+FANG,"Diamondback Energy, Inc.",Energy,United States,31.998854,-102.0806286,1762.0,28.678,United States,0
+WDS,Woodside Energy Group Limited,Energy,Australia,-31.9543849,115.8502644,4693.0,32.758,Other,1
+EQT,EQT Corporation,Energy,United States,40.2588173,-80.1867206,1523.0,19.595,United States,0
+VG,"Venture Global, Inc.",Energy,United States,38.8973746,-77.0691532,2000.0,354.624,United States,0
+TS,Tenaris S.A.,Energy,Luxembourg,49.6109863,6.1257865,26000.0,2.596,Other,1
+PBA,Pembina Pipeline Corp.,Energy,Canada,51.0456064,-114.057541,2974.0,80.918,Canada,1
+FTI,TechnipFMC plc,Energy,United Kingdom,54.9755484,-1.6089316,22000.0,37.898,United Kingdom,1
+HAL,Halliburton Company,Energy,United States,29.9381974,-95.3415344,46000.0,74.186,United States,0
+TPL,Texas Pacific Land Corporation,Energy,United States,32.7988554,-96.8027236,114.0,1.077,United States,0
+DINO,HF Sinclair Corporation,Energy,United States,32.7856958,-96.8103404,5165.0,32.261,United States,0
+EXE,Expand Energy Corporation,Energy,United States,30.097461,-95.438175,1600.0,19.207,United States,0
+PR,Permian Resources Corporation,Energy,United States,31.9996774,-102.0789806,515.0,26.246,United States,0
+WES,"Western Midstream Partners, LP",Energy,United States,30.160749,-95.4550861,1704.0,207.376,United States,0
+OVV,Ovintiv Inc. (DE),Energy,United States,39.7434959,-104.9886472,1465.0,43.734,United States,0
+PAA,"Plains All American Pipeline, L",Energy,United States,29.7573566,-95.3719143,3900.0,60.423,United States,0
+APA,APA Corporation,Energy,United States,29.7462013,-95.5596306,1791.0,48.854,United States,0
+DTM,"DT Midstream, Inc.",Energy,United States,42.3300644,-83.0449346,588.0,68.543,United States,0
+FRO,Frontline Plc,Energy,Cyprus,34.6852901,33.0332657,85.0,77.182,Other,1
+AR,Antero Resources Corporation,Energy,United States,39.7524612,-105.001076,632.0,55.493,United States,0
+SUN,Sunoco LP,Energy,United States,32.861457,-96.8071542,8910.0,177.779,United States,0
+PBF,PBF Energy Inc.,Energy,United States,40.8439987,-74.4388435,3678.0,38.424,United States,0
+AM,Antero Midstream Corporation,Energy,United States,39.7524612,-105.001076,632.0,185.545,United States,0
+RRC,Range Resources Corporation,Energy,United States,32.756915,-97.334896,564.0,21.589,United States,0
+SM,SM Energy Company,Energy,United States,39.7435942,-104.9854851,1241.0,95.136,United States,0
+KNTK,Kinetik Holdings Inc.,Energy,United States,32.0342784,-102.0879647,500.0,136.574,United States,0
+UGP,Ultrapar Participacoes S.A. (Ne,Energy,Brazil,-23.5506507,-46.6333824,11557.0,97.688,Other,1
+CHRD,Chord Energy Corporation,Energy,United States,29.7557946,-95.3639251,676.0,17.982,United States,0
+NFG,National Fuel Gas Company,Energy,United States,42.9611444,-78.755198,2322.0,90.92,United States,0
+VIST,Vista Energy S.A.B. de C.V.,Energy,Mexico,19.3207722,-99.1514678,584.0,106.502,Other,1
+NE,Noble Corporation plc A,Energy,United States,29.7589382,-95.3676974,4500.0,42.557,United States,0
+NOV,NOV Inc.,Energy,United States,29.7272033,-95.5554683,31605.0,37.151,United States,0
+MTDR,Matador Resources Company,Energy,United States,32.7762719,-96.7968559,483.0,69.104,United States,0
+RIG,Transocean Ltd (Switzerland),Energy,Switzerland,47.1886829,8.480063,5220.0,61.159,Other,1
+INSW,"International Seaways, Inc.",Energy,United States,40.7493233,-73.9758905,2837.0,28.815,United States,0
+NXE,Nexgen Energy Ltd.,Energy,Canada,49.2876487,-123.1175808,142.0,33.569,Canada,1
+SEI,"Solaris Energy Infrastructure, ",Energy,United States,29.7837332,-95.5310977,468.0,216.673,United States,0
+CVI,CVR Energy Inc.,Energy,United States,29.5954249,-95.6210989,1532.0,241.801,United States,0
+VAL,Valaris Limited,Energy,United States,29.7501095,-95.4837315,3800.0,36.22,United States,0
+MGY,Magnolia Oil & Gas Corporation,Energy,United States,29.7320846,-95.4344868,262.0,19.243,United States,0
+WFRD,Weatherford International plc,Energy,United States,29.7463957,-95.4731027,16700.0,90.665,United States,0
+MUR,Murphy Oil Corporation,Energy,United States,29.7837562,-95.535422,813.0,41.896,United States,0
+KGS,"Kodiak Gas Services, Inc.",Energy,United States,30.160749,-95.4550861,1300.0,130.257,United States,0
+AROC,"Archrock, Inc.",Energy,United States,29.783763,-95.536222,1350.0,151.872,United States,0
+CRGY,Crescent Energy Company,Energy,United States,29.7603205,-95.3639963,1066.0,100.234,United States,0
+WHD,"Cactus, Inc. Class A Common Sto",Energy,United States,29.7817107,-95.5355633,1500.0,3.301,United States,0
+CNX,CNX Resources Corporation,Energy,United States,40.2588173,-80.1867206,390.0,49.137,United States,0
+GLNG,Golar LNG Limited,Energy,Bermuda,32.2951713,-64.7878619,500.0,122.344,Other,1
+CRC,California Resources Corporatio,Energy,United States,33.7690164,-118.191604,2500.0,39.594,United States,0
+IEP,Icahn Enterprises L.P. - Deposi,Energy,United States,25.9295036,-80.1227145,13562.0,318.686,United States,0
+DK,"Delek US Holdings, Inc.",Energy,United States,37.9317766,-121.696026,1902.0,812.326,United States,0
+UEC,Uranium Energy Corp.,Energy,United States,27.795922,-97.391608,257.0,0.214,United States,0
+OII,"Oceaneering International, Inc.",Energy,United States,29.9374201,-95.5157168,11100.0,70.343,United States,0
+CNR,"Core Natural Resources, Inc.",Energy,United States,40.2790909,-80.1726349,4850.0,12.037,United States,0
+PTEN,"Patterson-UTI Energy, Inc.",Energy,United States,29.8726532,-95.5604627,7900.0,41.383,United States,0
+TDW,Tidewater Inc.,Energy,United States,29.780464,-95.5619061,7300.0,47.051,United States,0
+TRMD,TORM plc,Energy,United Kingdom,51.5126253,-0.0949203,588.0,42.199,United Kingdom,1
+TGS,Transportadora de Gas del Sur S,Energy,Argentina,-34.6095579,-58.3887904,1187.0,43.07,Other,1
+PARR,"Par Pacific Holdings, Inc. Comm",Energy,United States,29.7805737,-95.558591,1758.0,56.166,United States,0
+GOOGL,Alphabet Inc.,Communication Services,United States,37.4224858,-122.0855846,198933.0,18.859,United States,0
+META,"Meta Platforms, Inc.",Communication Services,United States,37.4810509,-122.1590645,75472.0,42.997,United States,0
+NFLX,"Netflix, Inc.",Communication Services,United States,37.2569243,-121.9639389,16000.0,55.236,United States,0
+DIS,Walt Disney Company (The),Communication Services,United States,34.1551262,-118.3265025,175560.0,39.404,United States,0
+VZ,Verizon Communications Inc.,Communication Services,United States,40.7546492,-73.9848112,97600.0,184.081,United States,0
+TMUS,"T-Mobile US, Inc.",Communication Services,United States,47.5765917,-122.167289,75000.0,214.035,United States,0
+T,AT&T Inc.,Communication Services,United States,32.7796042,-96.798763,133030.0,129.054,United States,0
+SPOT,Spotify Technology S.A.,Communication Services,Sweden,59.3309068,18.0681567,7000.0,5.558,Other,1
+APP,Applovin Corporation,Communication Services,United States,37.4068596,-122.1556066,876.0,111.13,United States,0
+NTES,"NetEase, Inc.",Communication Services,China,30.2489634,120.2052342,25382.0,7.347,China,1
+CMCSA,Comcast Corporation,Communication Services,United States,39.9527237,-75.1635262,179000.0,100.474,United States,0
+AMX,"America Movil, S.A.B. de C.V.",Communication Services,Mexico,19.3207722,-99.1514678,176618.0,157.801,Other,1
+NBIS,Nebius Group N.V.,Communication Services,Netherlands,52.3083266,4.7588903,1543.0,98.596,Other,1
+TTWO,"Take-Two Interactive Software, ",Communication Services,United States,40.7562298,-73.9836046,12909.0,81.607,United States,0
+LYV,"Live Nation Entertainment, Inc.",Communication Services,United States,34.074174,-118.399135,17700.0,620.214,United States,0
+VOD,Vodafone Group Plc,Communication Services,United Kingdom,51.4166593,-1.3197651,91128.0,100.153,United Kingdom,1
+RBLX,Roblox Corporation,Communication Services,United States,37.5395634,-122.2982756,3065.0,1423.256,United States,0
+TKO,"TKO Group Holdings, Inc.",Communication Services,United States,40.9141649,-73.8079547,4000.0,59.216,United States,0
+RDDT,"Reddit, Inc.",Communication Services,United States,37.7685277,-122.3884608,2555.0,0.635,United States,0
+BIDU,"Baidu, Inc.",Communication Services,China,39.9057136,116.3912972,33500.0,38.258,China,1
+ECHO,EchoStar Corporation,Communication Services,United States,40.8929329,-73.9726508,12100.0,123.757,United States,0
+FOXA,Fox Corporation,Communication Services,United States,40.7586695,-73.9823756,10550.0,64.06,United States,0
+FOX,Fox Corporation,Communication Services,United States,40.7586695,-73.9823756,10550.0,64.06,United States,0
+ROKU,"Roku, Inc.",Communication Services,United States,37.3540818,-121.9275467,3600.0,16.792,United States,0
+OMC,Omnicom Group Inc.,Communication Services,United States,40.7564853,-73.975049,120000.0,107.744,United States,0
+VIV,Telefonica Brasil S.A.,Communication Services,Brazil,-23.6020399,-46.6916165,35010.0,30.209,Other,1
+BCE,"BCE, Inc.",Communication Services,Canada,45.459099,-73.5731712,38683.0,172.785,Canada,1
+CHTR,"Charter Communications, Inc.",Communication Services,United States,41.044873,-73.543086,91900.0,441.578,United States,0
+RCI,"Rogers Communication, Inc.",Communication Services,Canada,43.6711904,-79.3798441,25000.0,199.991,Canada,1
+NWSA,News Corporation,Communication Services,United States,40.7586695,-73.9823756,21700.0,31.561,United States,0
+WMG,Warner Music Group Corp.,Communication Services,United States,40.762093,-73.9846559,5500.0,452.947,United States,0
+TME,Tencent Music Entertainment Gro,Communication Services,China,22.5952397,113.9662242,5690.0,20.826,China,1
+TIGO,Millicom International Cellular,Communication Services,Luxembourg,49.6049289,6.1243374,14250.0,485.158,Other,1
+SKM,"SK Telecom Co., Ltd.",Communication Services,South Korea,37.5666791,126.9782914,4840.0,66.084,Other,1
+TLK,"PT Telekomunikasi Indonesia, Tb",Communication Services,Indonesia,-6.9218457,107.6070833,17438.0,59.982,Other,1
+TU,Telus Corporation,Communication Services,Canada,49.281174,-123.116823,111500.0,223.806,Canada,1
+PINS,"Pinterest, Inc.",Communication Services,United States,37.7752457,-122.3996673,5116.0,41.35,United States,0
+GSAT,"Globalstar, Inc.",Communication Services,United States,39.0831712,-84.5107548,477.0,143.243,United States,0
+NYT,New York Times Company (The),Communication Services,United States,40.9160751,-73.8043958,6000.0,,United States,0
+SNAP,Snap Inc.,Communication Services,United States,34.0194773,-118.4515816,5261.0,219.281,United States,0
+SKYD,Skydance Corporation,Communication Services,United States,40.7579139,-73.9864456,17600.0,126.479,United States,0
+PSO,"Pearson, Plc",Communication Services,United Kingdom,51.5097337,-0.1213094,13665.0,52.426,United Kingdom,1
+MSGS,Madison Square Garden Sports Co,Communication Services,United States,40.7127281,-74.0060152,522.0,,United States,0
+MTCH,"Match Group, Inc.",Communication Services,United States,32.8670638,-96.7690386,2200.0,,United States,0
+KT,KT Corporation,Communication Services,South Korea,37.4201556,127.1262092,13886.0,61.744,Other,1
+LLYVA,"Liberty Live Holdings, Inc. - S",Communication Services,United States,39.5531875,-104.8457162,300.0,,United States,0
+SIRI,SiriusXM Holdings Inc.,Communication Services,United States,40.7595136,-73.9825069,5119.0,81.105,United States,0
+BZ,KANZHUN LIMITED - American Depo,Communication Services,China,39.9057136,116.3912972,5219.0,1.027,China,1
+Z,"Zillow Group, Inc.",Communication Services,United States,47.672327,-122.3821463,7232.0,12.953,United States,0
+BILI,Bilibili Inc.,Communication Services,China,31.2448716,121.5865079,8287.0,59.785,China,1
+TTD,"The Trade Desk, Inc.",Communication Services,United States,34.281424,-119.2913006,3843.0,16.863,United States,0
+TEO,Telecom Argentina SA,Communication Services,Argentina,-34.6353905,-58.3768908,17289.0,67.375,Other,1
+WPP,WPP plc,Communication Services,United Kingdom,51.507974,-0.1068403,97388.0,257.604,United Kingdom,1
+LUMN,"Lumen Technologies, Inc.",Communication Services,United States,32.5904389,-92.0663521,24000.0,,United States,0
+VEON,VEON Ltd.,Communication Services,United Arab Emirates,25.0742823,55.1885624,18938.0,304.685,Other,1
+IRDM,Iridium Communications Inc,Communication Services,United States,38.9242635,-77.2285636,975.0,378.657,United States,0
+VSNT,"Versant Media Group, Inc.",Communication Services,United States,40.7574721,-73.9874718,4400.0,38.869,United States,0
+CNK,Cinemark Holdings Inc Cinemark ,Communication Services,United States,33.0652777,-96.82422,8451.0,587.527,United States,0
+JOYY,JOYY Inc.,Communication Services,Singapore,1.2748633,103.7977634,5421.0,1.075,Other,1
+PHI,PLDT Inc. Sponsored,Communication Services,Philippines,14.5540824,121.0234886,14036.0,267.181,Other,1
+TDS,"Telephone and Data Systems, Inc",Communication Services,United States,41.8828458,-87.632914,4000.0,23.12,United States,0
+MSGE,Madison Square Garden Entertain,Communication Services,United States,40.7127281,-74.0060152,1060.0,2567.364,United States,0
+SPHR,Sphere Entertainment Co.,Communication Services,United States,40.7127281,-74.0060152,1100.0,40.995,United States,0
+MGNI,"Magnite, Inc.",Communication Services,United States,40.747666,-73.9878545,971.0,44.536,United States,0
+MANU,Manchester,Communication Services,United Kingdom,53.4634874,-2.2892776,805.0,460.369,United Kingdom,1
+BATRA,"Atlanta Braves Holdings, Inc. -",Communication Services,United States,33.890738,-84.4676163,1610.0,170.267,United States,0
+BATRK,"Atlanta Braves Holdings, Inc. -",Communication Services,United States,33.890738,-84.4676163,1610.0,170.267,United States,0
+PPLI,People Incorporated,Communication Services,United States,40.712272,-74.0154361,5156.0,27.577,United States,0
+LBTYB,Liberty Global Ltd.,Communication Services,Bermuda,32.2935751,-64.7878249,6636.0,98.619,Other,1
+LBTYK,Liberty Global Ltd.,Communication Services,Bermuda,32.2935751,-64.7878249,6636.0,98.619,Other,1
+LBTYA,Liberty Global Ltd.,Communication Services,Bermuda,32.2935751,-64.7878249,6636.0,98.619,Other,1
+AD,"Array Digital Infrastructure, I",Communication Services,United States,41.8825674,-87.6404921,60.0,94.166,United States,0
+KYIV,Kyivstar Group Ltd.,Communication Services,United Arab Emirates,25.2074274,55.2777164,5667.0,39.278,Other,1
+IMAX,Imax Corporation,Communication Services,Canada,43.5163385,-79.6640044,679.0,62.748,Canada,1
+RUM,RUM Group Inc.,Communication Services,United States,27.3391062,-82.5938249,156.0,35.194,United States,0
+AMC,"AMC Entertainment Holdings, Inc",Communication Services,United States,38.966673,-94.6169012,2931.0,,United States,0
+LFTO,"Liftoff Mobile, Inc.",Communication Services,United States,37.4850404,-122.2297083,649.0,,United States,0
+CARG,"CarGurus, Inc.",Communication Services,United States,42.3471716,-71.0887214,1218.0,70.035,United States,0
+WLY,"John Wiley & Sons, Inc.",Communication Services,United States,40.7370551,-74.0281221,4500.0,172.531,United States,0
+ATHM,Autohome Inc.,Communication Services,China,39.9057136,116.3912972,3839.0,0.198,China,1
+STUB,"StubHub Holdings, Inc.",Communication Services,United States,40.711006,-74.0116426,900.0,67.198,United States,0
+DJT,Trump Media & Technology Group ,Communication Services,United States,27.3421623,-82.4523187,31.0,95.149,United States,0
+STGW,Stagwell Inc.,Communication Services,United States,40.7129992,-74.0131894,10951.0,241.336,United States,0
+DV,"DoubleVerify Holdings, Inc.",Communication Services,United States,40.7208788,-74.0010136,1231.0,10.218,United States,0
+IDT,IDT Corporation,Communication Services,United States,40.7438474,-74.1690294,1965.0,0.385,United States,0
+ZD,"Ziff Davis, Inc.",Communication Services,United States,40.7419732,-73.9852933,3900.0,39.98,United States,0
+GENI,Genius Sports Limited,Communication Services,United Kingdom,51.5148227,-0.1316875,2000.0,120.039,United Kingdom,1
+ATEX,Anterix Inc.,Communication Services,United States,40.9018039,-74.1899976,63.0,1.43,United States,0
+WB,Weibo Corporation,Communication Services,China,39.9057136,116.3912972,5651.0,45.934,China,1
+LILAK,Liberty Latin America Ltd.,Communication Services,Bermuda,32.2935751,-64.7878249,9000.0,905.528,Other,1
+LILA,Liberty Latin America Ltd.,Communication Services,Bermuda,32.2935751,-64.7878249,9000.0,905.528,Other,1
+OPRA,Opera Limited,Communication Services,Norway,59.9457451,10.776065,605.0,0.79,Other,1
+WBTN,WEBTOON Entertainment Inc.,Communication Services,United States,34.0614937,-118.3533897,1800.0,1.852,United States,0
+NMAX,"Newsmax, Inc.",Communication Services,United States,26.4005119,-80.1014654,500.0,10.23,United States,0
+WELL,Welltower Inc.,Real Estate,United States,41.6529667,-83.6486488,712.0,41.375,United States,0
+PLD,"Prologis, Inc.",Real Estate,United States,37.7879363,-122.4075201,2802.0,63.823,United States,0
+EQIX,"Equinix, Inc.",Real Estate,United States,37.5275451,-122.2618297,13716.0,162.217,United States,0
+AMT,American Tower Corporation (REI,Real Estate,United States,42.3514077,-71.0730278,4866.0,438.721,United States,0
+SPG,"Simon Property Group, Inc.",Real Estate,United States,39.7669316,-86.1619915,3100.0,503.504,United States,0
+DLR,"Digital Realty Trust, Inc.",Real Estate,United States,30.265617,-97.7504086,4282.0,67.944,United States,0
+PSA,Public Storage,Real Estate,United States,33.1021769,-96.8306046,5770.0,109.632,United States,0
+O,Realty Income Corporation,Real Estate,United States,32.9359583,-117.237797,544.0,74.722,United States,0
+VTR,"Ventas, Inc.",Real Estate,United States,41.8868828,-87.6324633,542.0,84.928,United States,0
+CBRE,CBRE Group Inc,Real Estate,United States,32.790866,-96.8012551,155000.0,117.789,United States,0
+IRM,Iron Mountain Incorporated (Del,Real Estate,United States,43.0827941,-70.8090842,29400.0,,United States,0
+CCI,Crown Castle Inc.,Real Estate,United States,29.783217,-95.4824752,1500.0,,United States,0
+EXR,Extra Space Storage Inc,Real Estate,United States,40.7596198,-111.886797,8393.0,101.674,United States,0
+VICI,VICI Properties Inc.,Real Estate,United States,40.760443,-73.9733474,28.0,60.277,United States,0
+BEKE,KE Holdings Inc,Real Estate,China,39.9057136,116.3912972,107409.0,21.941,China,1
+SBAC,SBA Communications Corporation,Real Estate,United States,26.4199626,-80.0939625,1844.0,,United States,0
+ESS,"Essex Property Trust, Inc.",Real Estate,United States,37.5450351,-122.2910506,1686.0,122.409,United States,0
+INVH,Invitation Homes Inc.,Real Estate,United States,32.9251152,-96.8026826,1725.0,94.425,United States,0
+HST,"Host Hotels & Resorts, Inc.",Real Estate,United States,38.9811223,-77.0944518,162.0,85.298,United States,0
+KIM,Kimco Realty Corporation (HC),Real Estate,United States,40.7906553,-73.5346576,710.0,84.993,United States,0
+LAMR,Lamar Advertising Company,Real Estate,United States,30.4255788,-91.1348024,3500.0,500.114,United States,0
+WPC,W. P. Carey Inc. REIT,Real Estate,United States,40.7527237,-73.997689,199.0,101.882,United States,0
+SUI,"Sun Communities, Inc.",Real Estate,United States,42.4930604,-83.2993089,3607.0,72.848,United States,0
+OHI,"Omega Healthcare Investors, Inc",Real Estate,United States,39.5001059,-76.6657195,69.0,71.471,United States,0
+MAA,Mid-America Apartment Communiti,Real Estate,United States,35.0977339,-89.8358029,2507.0,102.377,United States,0
+JLL,Jones Lang LaSalle Incorporated,Real Estate,United States,41.884596,-87.620392,112000.0,42.352,United States,0
+NLY,Annaly Capital Management Inc.,Real Estate,United States,40.7586695,-73.9823756,212.0,737.543,United States,0
+WY,Weyerhaeuser Company,Real Estate,United States,47.6005431,-122.3325752,9500.0,57.625,United States,0
+REG,Regency Centers Corporation,Real Estate,United States,30.3254371,-81.6592663,503.0,71.972,United States,0
+DOC,"Healthpeak Properties, Inc.",Real Estate,United States,39.6292327,-104.8988136,411.0,108.653,United States,0
+AMH,American Homes 4 Rent,Real Estate,United States,36.0697311,-115.1594714,1598.0,68.848,United States,0
+CSGP,"CoStar Group, Inc.",Real Estate,United States,38.8949492,-77.0715922,8441.0,14.537,United States,0
+AHR,"American Healthcare REIT, Inc.",Real Estate,United States,33.6780813,-117.8523542,121.0,41.888,United States,0
+ELS,"Equity Lifestyle Properties, In",Real Estate,United States,41.8755616,-87.6244212,3700.0,182.359,United States,0
+UDR,"UDR, Inc.",Real Estate,United States,39.5531915,-105.0092254,1420.0,156.144,United States,0
+GLPI,"Gaming and Leisure Properties, ",Real Estate,United States,40.3515299,-75.9703083,20.0,155.719,United States,0
+EGP,"EastGroup Properties, Inc.",Real Estate,United States,32.438993,-90.149075,103.0,46.09,United States,0
+BXP,"BXP, Inc.",Real Estate,United States,42.3470908,-71.081655,826.0,211.631,United States,0
+AGNC,AGNC Investment Corp.,Real Estate,United States,38.9828657,-77.093743,54.0,717.093,United States,0
+CPT,Camden Property Trust,Real Estate,United States,29.7373,-95.4612679,1640.0,125.648,United States,0
+FRT,Federal Realty Investment Trust,Real Estate,United States,39.0514867,-77.1161182,314.0,134.114,United States,0
+LINE,"Lineage, Inc.",Real Estate,United States,42.5020296,-83.5080014,24000.0,95.008,United States,0
+CUBE,CubeSmart,Real Estate,United States,40.0431418,-75.5195872,3121.0,134.3,United States,0
+CTRE,"CareTrust REIT, Inc.",Real Estate,United States,33.4631235,-117.6952794,43.0,26.701,United States,0
+REXR,"Rexford Industrial Realty, Inc.",Real Estate,United States,34.0501083,-118.4597381,256.0,41.445,United States,0
+BRX,Brixmor Property Group Inc.,Real Estate,United States,40.7513385,-73.9790005,462.0,176.202,United States,0
+RHP,"Ryman Hospitality Properties, I",Real Estate,United States,36.1622767,-86.7742984,1012.0,334.57,United States,0
+ADC,Agree Realty Corporation,Real Estate,United States,42.5272425,-83.1959723,90.0,58.984,United States,0
+FR,"First Industrial Realty Trust, ",Real Estate,United States,41.8823509,-87.6365945,151.0,90.051,United States,0
+ARE,Alexandria Real Estate Equities,Real Estate,United States,34.146811,-118.14283,514.0,68.67,United States,0
+NNN,"NNN REIT, Inc.",Real Estate,United States,28.5372122,-81.3791654,85.0,112.118,United States,0
+COMP,"Compass, Inc.",Real Estate,United States,40.9124979,-73.8088497,3200.0,137.563,United States,0
+TRNO,Terreno Realty Corporation,Real Estate,United States,47.6176123,-122.2004108,47.0,21.396,United States,0
+STAG,"Stag Industrial, Inc.",Real Estate,United States,42.3550533,-71.055957,93.0,93.78,United States,0
+VNO,Vornado Realty Trust,Real Estate,United States,40.9138474,-73.8064848,3145.0,122.317,United States,0
+MAC,Macerich Company (The),Real Estate,United States,34.0198933,-118.4986529,596.0,168.927,United States,0
+HR,Healthcare Realty Trust Incorpo,Real Estate,United States,36.140831,-86.817607,539.0,103.031,United States,0
+FSV,FirstService Corporation,Real Estate,Canada,43.6712606,-79.3897744,30000.0,90.367,Canada,1
+RYN,Rayonier Inc. REIT,Real Estate,United States,30.6320594,-81.6012807,285.0,36.025,United States,0
+EPRT,Essential Properties Realty Tru,Real Estate,United States,40.3178492,-74.6290723,56.0,65.659,United States,0
+PECO,"Phillips Edison & Company, Inc.",Real Estate,United States,39.1012809,-84.5127405,320.0,91.852,United States,0
+OUT,OUTFRONT Media Inc.,Real Estate,United States,40.7507394,-73.9794358,1981.0,573.64,United States,0
+KRG,Kite Realty Group Trust,Real Estate,United States,39.766104,-86.1585158,228.0,96.238,United States,0
+SBRA,"Sabra Health Care REIT, Inc.",Real Estate,United States,33.7049903,-117.836478,58.0,95.672,United States,0
+RITM,Rithm Capital Corp.,Real Estate,United States,40.7324321,-73.9918284,7240.0,387.643,United States,0
+STWD,"STARWOOD PROPERTY TRUST, INC. S",Real Estate,United States,25.7991146,-80.1277791,324.0,331.119,United States,0
+CUZ,Cousins Properties Incorporated,Real Estate,United States,33.8469605,-84.3686449,351.0,84.208,United States,0
+CIGI,Colliers International Group In,Real Estate,Canada,43.6683252,-79.3890928,28000.0,115.958,Canada,1
+HHH,Howard Hughes Holdings Inc.,Real Estate,United States,30.160749,-95.4550861,500.0,135.448,United States,0
+SKT,Tanger Inc.,Real Estate,United States,36.0885081,-79.833839,407.0,278.311,United States,0
+EPR,EPR Properties,Real Estate,United States,39.1033185,-94.5815661,54.0,152.233,United States,0
+KRC,Kilroy Realty Corporation,Real Estate,United States,34.0320549,-118.4550551,241.0,85.616,United States,0
+COLD,"Americold Realty Trust, Inc.",Real Estate,United States,33.7544657,-84.3898151,12690.0,188.566,United States,0
+CDP,COPT Defense Properties,Real Estate,United States,39.1850684,-76.806275,430.0,164.15,United States,0
+APLE,"Apple Hospitality REIT, Inc.",Real Estate,United States,37.5386468,-77.4365163,64.0,51.367,United States,0
+SLG,SL Green Realty Corp,Real Estate,United States,40.7529739,-73.9785396,1289.0,142.556,United States,0
+JOE,St. Joe Company (The),Real Estate,United States,30.198377,-85.8086575,906.0,71.346,United States,0
+BNL,"Broadstone Net Lease, Inc.",Real Estate,United States,43.0282469,-77.4345116,62.0,89.326,United States,0
+LXP,LXP Industrial Trust,Real Estate,United States,26.7171657,-80.0507108,58.0,69.889,United States,0
+IRT,"Independence Realty Trust, Inc.",Real Estate,United States,39.9537066,-75.1711096,904.0,70.156,United States,0
+HIW,"Highwoods Properties, Inc.",Real Estate,United States,35.778668,-78.6396987,315.0,132.648,United States,0
+NHI,"National Health Investors, Inc.",Real Estate,United States,35.8534094,-86.4287298,32.0,80.432,United States,0
+CURB,Curbline Properties Corp.,Real Estate,United States,40.7575952,-73.9739924,39.0,28.476,United States,0
+PK,Park Hotels & Resorts Inc.,Real Estate,United States,38.9241768,-77.2222661,90.0,135.246,United States,0
+NMRK,"Newmark Group, Inc.",Real Estate,United States,40.7517892,-73.9774878,10000.0,129.849,United States,0
+IHS,IHS Holding Limited,Real Estate,United Kingdom,51.5074456,-0.1277653,2344.0,,United Kingdom,1
+CWK,Cushman & Wakefield Ltd.,Real Estate,United States,41.8862507,-87.6350904,53000.0,149.834,United States,0
+DX,"Dynex Capital, Inc.",Real Estate,United States,33.9147418,-87.7400804,28.0,713.492,United States,0
+AKR,Acadia Realty Trust,Real Estate,United States,40.9733062,-73.7008424,138.0,63.176,United States,0
+DRH,Diamondrock Hospitality Company,Real Estate,United States,38.9833019,-77.0939767,35.0,78.244,United States,0
+UE,Urban Edge Properties,Real Estate,United States,40.7572391,-73.9770084,104.0,126.633,United States,0
+FCPT,"Four Corners Property Trust, In",Real Estate,United States,37.8940749,-122.5167221,496.0,77.616,United States,0
+IVT,InvenTrust Properties Corp.,Real Estate,United States,41.8330696,-88.0056535,103.0,62.113,United States,0
+LTC,"LTC Properties, Inc.",Real Estate,United States,34.1513449,-118.8211572,25.0,58.1,United States,0
+FRMI,Fermi Inc.,Real Estate,United States,35.2068026,-101.8362831,35.0,55.87,United States,0
+PEB,Pebblebrook Hotel Trust,Real Estate,United States,38.9811223,-77.0944518,52.0,97.934,United States,0
+WMT,Walmart Inc.,Consumer Defensive,United States,36.3643435,-94.1947297,2100000.0,71.653,United States,0
+COST,Costco Wholesale Corporation,Consumer Defensive,United States,47.5486034,-122.0506179,355000.0,28.436,United States,0
+KO,Coca-Cola Company (The),Consumer Defensive,United States,33.7708677,-84.3966253,65900.0,115.519,United States,0
+PG,Procter & Gamble Company (The),Consumer Defensive,United States,39.10304,-84.5075818,104000.0,64.49,United States,0
+PM,Philip Morris International Inc,Consumer Defensive,United States,41.0487264,-73.5421142,84900.0,,United States,0
+PEP,"Pepsico, Inc.",Consumer Defensive,United States,41.0348634,-73.6928308,306000.0,238.949,United States,0
+BUD,Anheuser-Busch Inbev SA Sponsor,Consumer Defensive,Belgium,50.8866229,4.706972,137000.0,71.88,Other,1
+UL,Unilever PLC,Consumer Defensive,United Kingdom,51.5117203,-0.1050384,93731.0,175.397,United Kingdom,1
+BTI,British American Tobacco  Indus,Consumer Defensive,United Kingdom,51.49349,-0.1439089,47797.0,72.154,United Kingdom,1
+MO,"Altria Group, Inc.",Consumer Defensive,United States,37.5808974,-77.4926811,5900.0,,United States,0
+MNST,Monster Beverage Corporation,Consumer Defensive,United States,33.8866745,-117.5132333,5773.0,0.992,United States,0
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,United States,41.8864169,-87.6502131,91000.0,82.643,United States,0
+CL,Colgate-Palmolive Company,Consumer Defensive,United States,40.7570541,-73.9747565,33600.0,1388.163,United States,0
+TGT,Target Corporation,Consumer Defensive,United States,44.9737893,-93.2758321,400000.0,107.583,United States,0
+ABEV,Ambev S.A.,Consumer Defensive,Brazil,-23.5873594,-46.6722232,39000.0,3.317,Other,1
+DEO,Diageo plc,Consumer Defensive,United Kingdom,51.5147252,-0.139181,27972.0,171.345,United Kingdom,1
+CCEP,Coca-Cola Europacific Partners ,Consumer Defensive,United Kingdom,51.5472576,-0.4773375,37003.0,139.064,United Kingdom,1
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,United States,33.1118671,-96.8292374,50000.0,99.649,United States,0
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,United States,41.8865174,-87.6305507,40798.0,39.134,United States,0
+SYY,Sysco Corporation,Consumer Defensive,United States,29.758959,-95.618817,75000.0,564.591,United States,0
+KR,Kroger Company (The),Consumer Defensive,United States,39.1069268,-84.5142328,400000.0,413.24,United States,0
+FMX,Fomento Economico Mexicano S.A.,Consumer Defensive,Mexico,25.6802019,-100.315258,381480.0,84.073,Other,1
+EL,"Estee Lauder Companies, Inc. (T",Consumer Defensive,United States,40.8021613,-73.9453686,37950.0,242.932,United States,0
+KVUE,Kenvue Inc.,Consumer Defensive,United States,41.1457902,-81.5333603,21780.0,81.617,United States,0
+HSY,The Hershey Company,Consumer Defensive,United States,40.285802,-76.6493262,17550.0,129.821,United States,0
+KMB,Kimberly-Clark Corporation,Consumer Defensive,United States,32.7762719,-96.7968559,36000.0,348.933,United States,0
+DG,Dollar General Corporation,Consumer Defensive,United States,36.308947,-86.6991285,194000.0,169.811,United States,0
+KHC,The Kraft Heinz Company,Consumer Defensive,United States,40.4400104,-80.0037606,35000.0,52.591,United States,0
+CHD,"Church & Dwight Company, Inc.",Consumer Defensive,United States,40.2873695,-74.7916305,5550.0,55.851,United States,0
+KOF,Coca Cola Femsa S.A.B. de C.V.,Consumer Defensive,Mexico,19.3207722,-99.1514678,108925.0,61.95,Other,1
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,United States,36.7683132,-76.2418329,150000.0,223.945,United States,0
+USFD,US Foods Holding Corp.,Consumer Defensive,United States,41.990926,-87.85978,30000.0,126.315,United States,0
+STZ,"Constellation Brands, Inc.",Consumer Defensive,United States,43.1548184,-77.6106056,9400.0,116.176,United States,0
+BG,Bunge Limited,Consumer Defensive,United States,38.6483406,-90.5306085,34000.0,97.995,United States,0
+TSN,"Tyson Foods, Inc.",Consumer Defensive,United States,36.1544288,-94.1542328,133000.0,44.025,United States,0
+GIS,"General Mills, Inc.",Consumer Defensive,United States,44.9772995,-93.2654692,30000.0,182.422,United States,0
+PFGC,Performance Food Group Company,Consumer Defensive,United States,37.5385087,-77.43428,43560.0,158.849,United States,0
+JBS,JBS N.V.,Consumer Defensive,Netherlands,52.3012487,4.8695793,283000.0,283.037,Other,1
+COKE,"Coca-Cola Consolidated, Inc.",Consumer Defensive,United States,35.158271,-80.833986,15000.0,,United States,0
+BJ,"BJ's Wholesale Club Holdings, I",Consumer Defensive,United States,42.3255795,-71.5841032,35000.0,126.207,United States,0
+BF-A,Brown Forman Inc,Consumer Defensive,United States,38.2447449,-85.7855264,4900.0,61.502,United States,0
+BF-B,Brown Forman Inc,Consumer Defensive,United States,38.2447449,-85.7855264,4900.0,61.502,United States,0
+MKC,"McCormick & Company, Incorporat",Consumer Defensive,United States,39.4925046,-76.6537721,14100.0,66.141,United States,0
+HRL,Hormel Foods Corporation,Consumer Defensive,United States,43.681662,-92.967988,20000.0,36.326,United States,0
+MICC,The Magnum Ice Cream Company N.,Consumer Defensive,Netherlands,52.3663533,4.8919226,19000.0,342.692,Other,1
+CLX,Clorox Company (The),Consumer Defensive,United States,37.8034727,-122.272327,9200.0,2221.429,United States,0
+DAR,Darling Ingredients Inc.,Consumer Defensive,United States,32.887519,-96.964297,15000.0,78.609,United States,0
+EDU,New Oriental Education & Techno,Consumer Defensive,China,39.9057136,116.3912972,81054.0,19.629,China,1
+SFD,"Smithfield Foods, Inc.",Consumer Defensive,United States,36.9847504,-76.630128,34000.0,32.755,United States,0
+CELH,"Celsius Holdings, Inc.",Consumer Defensive,United States,26.3694316,-80.1287451,1497.0,22.802,United States,0
+TAL,TAL Education Group,Consumer Defensive,China,39.9057136,116.3912972,26100.0,9.942,China,1
+PRMB,Primo Brands Corporation,Consumer Defensive,United States,27.953446,-82.5041709,12000.0,191.165,United States,0
+TAP,Molson Coors Beverage Company,Consumer Defensive,United States,39.7546349,-105.22058,16200.0,76.03,United States,0
+PPC,Pilgrim's Pride Corporation,Consumer Defensive,United States,40.4120341,-104.8550543,63000.0,82.717,United States,0
+TBBB,BBB Foods Inc.,Consumer Defensive,Mexico,19.3207722,-99.1514678,29202.0,265.16,Other,1
+LW,"Lamb Weston Holdings, Inc.",Consumer Defensive,United States,43.6891468,-116.3562785,10000.0,219.001,United States,0
+ELF,"e.l.f. Beauty, Inc.",Consumer Defensive,United States,37.8042716,-122.2763632,849.0,79.503,United States,0
+CAG,"ConAgra Brands, Inc.",Consumer Defensive,United States,41.8888053,-87.6344719,17400.0,121.159,United States,0
+SFM,"Sprouts Farmers Market, Inc.",Consumer Defensive,United States,33.6742027,-111.959854,36000.0,140.338,United States,0
+INGR,Ingredion Incorporated,Consumer Defensive,United States,41.8453588,-87.904053,11000.0,39.412,United States,0
+ACI,"Albertsons Companies, Inc.",Consumer Defensive,United States,43.5987385,-116.1840605,275000.0,973.585,United States,0
+CPB,The Campbell's Company,Consumer Defensive,United States,39.9411627,-75.1079987,13500.0,179.259,United States,0
+LAUR,"Laureate Education, Inc.",Consumer Defensive,United States,25.7639863,-80.1917803,33900.0,64.3,United States,0
+PSMT,"PriceSmart, Inc.",Consumer Defensive,United States,32.809135,-117.1176624,13000.0,24.017,United States,0
+OLLI,Ollie's Bargain Outlet Holdings,Consumer Defensive,United States,40.323607,-76.7827918,6500.0,38.281,United States,0
+CHEF,"The Chefs' Warehouse, Inc.",Consumer Defensive,United States,41.2814842,-73.4981792,5156.0,146.029,United States,0
+CVSA,Covista Inc.,Consumer Defensive,United States,41.878738,-87.6359612,4736.0,62.613,United States,0
+IPAR,"Interparfums, Inc.",Consumer Defensive,United States,40.9192446,-73.8054414,662.0,15.12,United States,0
+LRN,"Stride, Inc.",Consumer Defensive,United States,38.9526125,-77.3506782,9200.0,33.448,United States,0
+COCO,"The Vita Coco Company, Inc.",Consumer Defensive,United States,40.912689,-73.8092467,336.0,3.508,United States,0
+POST,"Post Holdings, Inc.",Consumer Defensive,United States,38.6190242,-90.3343054,13180.0,247.074,United States,0
+FRPT,"Freshpet, Inc.",Consumer Defensive,United States,40.6772271,-74.6487101,1288.0,39.885,United States,0
+CALM,"Cal-Maine Foods, Inc.",Consumer Defensive,United States,32.4473557,-90.1519433,4762.0,,United States,0
+FIZZ,National Beverage Corp.,Consumer Defensive,United States,26.1223084,-80.1433786,1677.0,15.983,United States,0
+TR,"Tootsie Roll Industries, Inc.",Consumer Defensive,United States,41.7609185,-87.7391033,2100.0,1.396,United States,0
+MZTI,The Marzetti Company,Consumer Defensive,United States,40.1459296,-82.9415352,3500.0,24.097,United States,0
+UNFI,"United Natural Foods, Inc.",Consumer Defensive,United States,41.8283361,-71.4136473,23431.0,187.115,United States,0
+MH,"McGraw Hill, Inc.",Consumer Defensive,United States,40.1477377,-82.9675503,4400.0,336.611,United States,0
+CENT,Central Garden & Pet Company,Consumer Defensive,United States,37.9256207,-122.0582802,6000.0,80.634,United States,0
+COTY,Coty Inc.,Consumer Defensive,United States,40.9161016,-73.8071811,11335.0,97.538,United States,0
+NWL,Newell Brands Inc.,Consumer Defensive,United States,33.7544657,-84.3898151,21900.0,232.966,United States,0
+CENTA,Central Garden & Pet Company,Consumer Defensive,United States,37.9256207,-122.0582802,6000.0,80.634,United States,0
+XXI,"Twenty One Capital, Inc.",Consumer Defensive,United States,30.2635437,-97.7435004,3.0,22.245,United States,0
+ANDE,"The Andersons, Inc.",Consumer Defensive,United States,41.5859471,-83.6945967,2028.0,66.35,United States,0
+RLX,RLX Technology Inc.,Consumer Defensive,China,22.5445741,114.0545429,897.0,1.562,China,1
+PRDO,Perdoceo Education Corporation,Consumer Defensive,United States,42.0508051,-88.0356049,6000.0,11.009,United States,0
+DAO,"Youdao, Inc.",Consumer Defensive,China,30.1940694,120.1873565,3595.0,,China,1
+UTZ,Utz Brands Inc,Consumer Defensive,United States,39.8134661,-77.0016738,3100.0,78.587,United States,0
+CCU,"Compania Cervecerias Unidas, S.",Consumer Defensive,Chile,-33.4102775,-70.6022686,9180.0,82.488,Other,1
+STRA,"Strategic Education, Inc.",Consumer Defensive,United States,38.9592515,-77.4145993,3683.0,6.532,United States,0
+WMK,"Weis Markets, Inc.",Consumer Defensive,United States,40.8619754,-76.7936252,22000.0,12.292,United States,0
+SPB,"Spectrum Brands Holdings, Inc.",Consumer Defensive,United States,43.1055089,-89.5182341,3000.0,39.163,United States,0
+SAM,"Boston Beer Company, Inc. (The)",Consumer Defensive,United States,42.3442859,-71.0343297,2736.0,4.415,United States,0
+IMKTA,"Ingles Markets, Incorporated",Consumer Defensive,United States,35.595363,-82.5508407,12152.0,31.255,United States,0
+NOMD,Nomad Foods Limited,Consumer Defensive,United Kingdom,51.3186119,-0.5623956,7024.0,91.837,United Kingdom,1
+JJSF,J & J Snack Foods Corp.,Consumer Defensive,United States,39.9453186,-74.9511189,4600.0,21.512,United States,0
+NEE,"NextEra Energy, Inc.",Utilities,United States,26.8593958,-80.0584184,17400.0,161.676,United States,0
+CEG,Constellation Energy Corporatio,Utilities,United States,39.2804916,-76.5976024,15291.0,76.419,United States,0
+SO,Southern Company (The),Utilities,United States,33.7544657,-84.3898151,29502.0,182.058,United States,0
+SOMN,Southern Company (The) 2025 Ser,Utilities,United States,33.7544657,-84.3898151,29502.0,182.058,United States,0
+DUK,Duke Energy Corporation (Holdin,Utilities,United States,35.2232869,-80.8474645,26441.0,162.155,United States,0
+NGG,"National Grid Transco, PLC Nati",Utilities,United Kingdom,51.5075129,-0.1272174,33026.0,121.294,United Kingdom,1
+AEP,American Electric Power Company,Utilities,United States,39.9650746,-83.0054418,17581.0,160.789,United States,0
+D,"Dominion Energy, Inc.",Utilities,United States,37.5382689,-77.4397524,15200.0,160.459,United States,0
+VST,Vistra Corp.,Utilities,United States,32.8988586,-96.9646235,6390.0,373.28,United States,0
+SRE,DBA Sempra,Utilities,United States,32.7102302,-117.157481,15938.0,84.663,United States,0
+ETR,Entergy Corporation,Utilities,United States,29.9489047,-90.0768165,12000.0,186.77,United States,0
+XEL,Xcel Energy Inc.,Utilities,United States,44.9796327,-93.2704443,11534.0,173.135,United States,0
+EXC,Exelon Corporation,Utilities,United States,41.8816239,-87.6301402,20571.0,177.362,United States,0
+ED,"Consolidated Edison, Inc.",Utilities,United States,40.7340674,-73.9879013,15407.0,110.113,United States,0
+PEG,Public Service Enterprise Group,Utilities,United States,40.737485,-74.1685971,13189.0,142.409,United States,0
+WEC,"WEC Energy Group, Inc.",Utilities,United States,43.0369794,-87.9138315,7000.0,157.985,United States,0
+PCG,Pacific Gas & Electric Co.,Utilities,United States,37.8087787,-122.2640529,29010.0,189.45,United States,0
+AEE,Ameren Corporation,Utilities,United States,38.6224983,-90.2092261,8913.0,157.846,United States,0
+ATO,Atmos Energy Corporation,Utilities,United States,32.7762719,-96.7968559,5487.0,67.662,United States,0
+FTS,Fortis Inc.,Utilities,Canada,47.5646794,-52.7066964,9900.0,132.271,Canada,1
+DTE,DTE Energy Company,Utilities,United States,42.3315509,-83.0466403,9592.0,229.06,United States,0
+FE,FirstEnergy Corp.,Utilities,United States,41.1036355,-81.5795653,11186.0,200.908,United States,0
+PPL,PPL Corporation,Utilities,United States,40.6027078,-75.4711539,6546.0,135.434,United States,0
+AWK,"American Water Works Company, I",Utilities,United States,39.9508457,-75.1304704,7000.0,137.745,United States,0
+CNP,"CenterPoint Energy, Inc (Holdin",Utilities,United States,29.7571299,-95.3679866,8794.0,210.256,United States,0
+ES,Eversource Energy (D/B/A),Utilities,United States,42.1514227,-72.5477536,10731.0,180.7,United States,0
+SBS,Companhia de saneamento Basico ,Utilities,Brazil,-23.5621066,-46.6991442,8914.0,114.009,Other,1
+NRG,"NRG Energy, Inc.",Utilities,United States,29.7554593,-95.3616032,16702.0,483.357,United States,0
+EIX,Edison International,Utilities,United States,34.0539391,-118.0818679,13725.0,228.042,United States,0
+CMS,CMS Energy Corporation,Utilities,United States,42.2466745,-84.4022893,8350.0,185.604,United States,0
+BEP,Brookfield Renewable Partners L,Utilities,Canada,43.6469639,-79.3782214,5870.0,105.23,Canada,1
+NI,NiSource Inc,Utilities,United States,41.462135,-87.329487,7668.0,146.649,United States,0
+EVRG,"Evergy, Inc.",Utilities,United States,39.0996422,-94.583793,4691.0,160.554,United States,0
+TLN,Talen Energy Corporation,Utilities,United States,29.7608452,-95.3974981,1880.0,584.137,United States,0
+LNT,Alliant Energy Corporation,Utilities,United States,43.1507667,-89.296138,2948.0,160.951,United States,0
+EMA,Emera Incorporated,Utilities,Canada,44.6419859,-63.5673509,7812.0,153.868,Canada,1
+KEP,Korea Electric Power Corporatio,Utilities,South Korea,35.0299367,126.792898,22693.0,263.19,Other,1
+PNW,Pinnacle West Capital Corporati,Utilities,United States,33.4484367,-112.074141,6610.0,233.288,United States,0
+WTRG,"Essential Utilities, Inc.",Utilities,United States,40.0204379,-75.3163563,3303.0,121.656,United States,0
+AES,The AES Corporation,Utilities,United States,38.8798838,-77.1125428,8336.0,256.886,United States,0
+ELPC,Companhia Paranaense de Energia,Utilities,Brazil,-25.4384289,-49.3428182,4287.0,97.604,Other,1
+BEPC,Brookfield Renewable Corporatio,Utilities,United States,40.7140007,-74.0158798,2411.0,229.01,United States,0
+OGE,OGE Energy Corp,Utilities,United States,35.4707024,-97.518262,2248.0,117.305,United States,0
+ENLT,Enlight Renewable Energy Ltd.,Utilities,Israel,32.1067602,34.9688634,406.0,262.384,Other,1
+CIG,Comp En De Mn Cemig,Utilities,Brazil,-19.9289307,-43.9506012,5320.0,77.948,Other,1
+CIG-C,Comp En De Mn Cemig,Utilities,Brazil,-19.9289307,-43.9506012,5320.0,77.948,Other,1
+UGI,UGI Corporation,Utilities,United States,40.088674,-75.408501,9400.0,134.987,United States,0
+IDA,"IDACORP, Inc.",Utilities,United States,43.6188167,-116.2081859,2174.0,105.976,United States,0
+OKLO,Oklo Inc.,Utilities,United States,37.3776647,-121.9733533,215.0,0.127,United States,0
+TXNM,"TXNM Energy, Inc.",Utilities,United States,35.0824722,-106.6528129,1755.0,165.512,United States,0
+SWX,"Southwest Gas Holdings, Inc.",Utilities,United States,36.1295573,-115.2790606,2453.0,85.082,United States,0
+ENIC,Enel Chile S.A.,Utilities,Chile,-33.4376995,-70.6510671,1800.0,66.905,Other,1
+BKH,Black Hills Corporation,Utilities,United States,44.0179385,-103.253612,2795.0,111.686,United States,0
+ORA,"Ormat Technologies, Inc.",Utilities,United States,39.465983,-119.7764424,1648.0,124.336,United States,0
+POR,Portland General Electric Co,Utilities,United States,45.5202471,-122.674194,2877.0,136.163,United States,0
+MWH,"SOLV Energy, Inc.",Utilities,United States,33.0144698,-117.0835572,2600.0,9.824,United States,0
+NJR,NewJersey Resources Corporation,Utilities,United States,40.2073372,-74.1279772,1300.0,146.778,United States,0
+SR,Spire Inc.,Utilities,United States,38.6256305,-90.1929911,3497.0,202.612,United States,0
+NWE,"NorthWestern Energy Group, Inc.",Utilities,United States,43.4898152,-96.7578365,1667.0,124.221,United States,0
+OGS,"ONE Gas, Inc.",Utilities,United States,36.1563122,-95.9927516,4000.0,95.903,United States,0
+TAC,TransAlta Corporation,Utilities,Canada,51.0420748,-114.064064,1350.0,229.259,Canada,1
+FRVO,Fervo Energy Company,Utilities,United States,29.7579642,-95.3635267,261.0,11.349,United States,0
+MDU,"MDU Resources Group, Inc.",Utilities,United States,46.832832,-100.8117204,2096.0,88.05,United States,0
+AQN,Algonquin Power & Utilities Cor,Utilities,Canada,43.4599069,-79.6812206,3233.0,133.525,Canada,1
+AWR,American States Water Company,Utilities,United States,34.1225815,-117.795717,900.0,81.811,United States,0
+KEN,Kenon Holdings Ltd.,Utilities,Singapore,1.2926312,103.8603006,354.0,92.735,Other,1
+CPK,Chesapeake Utilities Corporatio,Utilities,United States,39.149223,-75.4990716,1300.0,101.273,United States,0
+CWT,California Water Service Group,Utilities,United States,37.3733256,-121.9181668,1336.0,92.677,United States,0
+MGEE,MGE Energy Inc.,Utilities,United States,43.0769285,-89.3764622,726.0,64.863,United States,0
+RNW,ReNew Energy Global plc,Utilities,United Kingdom,51.5000721,-0.1333391,4720.0,525.048,United Kingdom,1
+HTO,H2O America,Utilities,United States,37.3479524,-121.9014876,837.0,102.581,United States,0
+CTRI,"Centuri Holdings, Inc.",Utilities,United States,33.667698,-112.0838924,9687.0,108.188,United States,0
+NWN,Northwest Natural Holding Compa,Utilities,United States,45.5202471,-122.674194,1619.0,173.275,United States,0
+HE,"Hawaiian Electric Industries, I",Utilities,United States,21.3090878,-157.8602138,2659.0,158.868,United States,0
+FLNC,"Fluence Energy, Inc.",Utilities,United States,38.8930036,-77.0853957,1670.0,95.812,United States,0
+SPH,"Suburban Propane Partners, L.P.",Utilities,United States,40.823275,-74.4138394,3190.0,186.208,United States,0
+MSEX,Middlesex Water Company,Utilities,United States,40.569335,-74.3151125,395.0,83.981,United States,0
+UTL,UNITIL Corporation,Utilities,United States,42.9496579,-70.8643244,614.0,149.588,United States,0
+EDN,Empresa Distribuidora Y Comerci,Utilities,Argentina,-34.5531282,-58.4503128,4576.0,61.913,Other,1
+HNRG,Hallador Energy Company,Utilities,United States,39.4667025,-87.4139119,633.0,25.066,United States,0
+NRGV,"Energy Vault Holdings, Inc.",Utilities,United States,34.1572254,-118.8127938,142.0,751.251,United States,0
+YORW,The York Water Company,Utilities,United States,39.9630473,-76.7246308,129.0,64.566,United States,0
+CWCO,Consolidated Water Co. Ltd.,Utilities,Cayman Islands,19.3298472,-81.1712216,293.0,1.206,Other,1
+GNE,Genie Energy Ltd.,Utilities,United States,40.7438474,-74.1690294,139.0,3.054,United States,0
+NKLR,Terra Innovatum Global N.V.,Utilities,Italy,43.8477012,10.5209332,5.0,,Other,1
+IMSR,Terrestrial Energy Inc.,Utilities,United States,35.1871432,-80.9213337,74.0,1.377,United States,0
+ARTNA,Artesian Resources Corporation,Utilities,United States,39.6887124,-75.6369657,272.0,72.392,United States,0
+DGXX,Digi Power X Inc.,Utilities,United States,25.8000267,-80.1994238,17.0,,United States,0
+ELLO,Ellomay Capital Ltd,Utilities,Israel,32.0637943,34.7743261,29.0,285.938,Other,1
+PCYO,Pure Cycle Corporation,Utilities,United States,39.6392195,-104.5835682,44.0,9.32,United States,0
+GWRS,"Global Water Resources, Inc.",Utilities,United States,33.681183,-112.1005561,126.0,167.061,United States,0
+RGCO,RGC Resources Inc.,Utilities,United States,37.270973,-79.9414313,106.0,121.183,United States,0
+SAFX,"XCF Global, Inc.",Utilities,United States,29.7589382,-95.3676974,53.0,690.703,United States,0

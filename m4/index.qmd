@@ -1,0 +1,180 @@
+---
+title: "Introduction"
+---
+
+## Store Theme
+As a beginner investor, getting started with investing can be particularly overwhelming, especially when faced with unfamiliar financial metrics and uncertainty about losses.
+
+In this website we examine the various attributes used in the yFinance dataset, a commonly used investment dataset, through several analystical lenses to help beginner investor understand the different dimensions of investment risks. By exploring the financial health, analyst expectations, market sensitivity and historical stock performance, readers can develop a more informed understanding of the factors that they wish to consider when evaluating an investment.
+
+## The Dataset
+The dataset's raw structure is based on Yahoo Finance's database, and was created by using the yfinance API to pull static and historical attributes from the **top 100 stocks** *(by market cap)* for **each of the 11 sectors** defined by Yahoo Finance. The temporal window it captures ranges from **January 1st 1962, to October 9th 2026**. Two dataframes were initially created, one for the static attributes *(indexed by stock)*, and another for historical attributes *(indexed by date)*; the two dataframes were also merged to create a wide historical dataframe which is indexed by date, but assigns static attributes for each row. Note that the stock prices are split-adjusted but not adjusted for inflation.
+
+**Analyst Expectations:**  Analysts provide an estimate of a stock's future price. In our dataset, we derived the relative range of their price targets to characterize the extent of disagreements amongst analyst, while taking into account the difference in the number of analyst opinions that each stock receives
+
+**Forward PE Level:** The current share price over the forecasted price per earnings for the next 12 months or fiscal year. The forecasted amount is predicted by analysts.
+
+**Market Capitalization:** Market capitalization (AKA market cap) is the total price of all the shares currently owned by investors. In our dataset, we grouped stocks by market cap, from Micro Cap to Mega Cap, to explore whether company size is linked to investment risk.
+
+**Beta:** Every stock is continuously assessed a beta value, calculated by comparing it's recent historical price movement to the entire stock market's movement. We explore beta's accuracy and reliability in approximating a stock's risk.
+
+**Year:** Describes the calendar year for which the a historical risk metric for a sector/industry of stocks was aggregated from. This attribute is critical for the analysis of the dataset from a historical lens, as the lens is characterized change over time.
+
+## Dataset Information
+
+**Dataset:** Custom made using [yfinance](https://github.com/ranaroussi/yfinance)
+
+**Source:** Sourced from [Yahoo Finance](https://help.yahoo.com/kb/finance-for-web/SLN2310.html?locale=en_CA) via [yfinance](https://github.com/ranaroussi/yfinance)
+
+**URL:** [`stocks_info.csv`](https://github.students.cs.ubc.ca/DSCI320-2026W-T1/c_group27/blob/main/data/stocks_info.csv) & [`stocks_history.csv`](https://github.students.cs.ubc.ca/DSCI320-2026W-T1/c_group27/blob/main/data/stocks_history_sample.csv) (links to sample; use `data/README.md` for instructions on how to generate full `stocks_history.csv` file)
+
+**License:** Apache-2.0
+
+**Date Accessed:** October 11th, 2026
+
+**Time Period:** January 2nd, 1962 to October 9th, 2026
+
+| Attribute Name | Attribute Type | Data Semantics | Cardinality |
+| :--- | :--- | :--- | :---: |
+| **symbol** | Categorical (Nominal) | Identifier (ticker) for a stock. | 1,100 stocks |
+| **shortName** | Categorical (Nominal) | Name of the company. | 1,088 companies |
+| **sector** | Categorical (Nominal) | The sector the company belongs to. | 11 sectors |
+| **industry** | Categorical (Nominal) | The industry the company belongs to. | 132 industries |
+| **address1** | Categorical (Nominal) | Address of the company's headquarters. | 1,046 addresses |
+| **city** | Categorical (Nominal) | City where the headquarters is located. | 438 cities |
+| **state** | Categorical (Nominal) | Abbreviation of the state/province where the headquarters is located. | 66 states/provinces |
+| **zip** | Categorical (Nominal) | Zip/postal code of the company's headquarters. | 839 zip codes |
+| **country** | Categorical (Nominal) | Country the company originates from. | 40 countries |
+| **fullTimeEmployees** | Quantitative (ratio) | Count of full-time employees at the company. | [3, 2,100,000], discrete |
+| **beta** | Quantitative (ratio) | Measures the stock price's volatility in comparison to the overall market. | [-1.52, 6.20], continuous |
+| **trailingPE** | Quantitative (ratio) | Current share price divided by earnings per share over the past year. | [0.68, 4,584], continuous |
+| **forwardPE** | Quantitative (ratio) | Current share price divided by the estimated earnings per share for the next 12 months. | [-8,768, 4,124], continuous |
+| **marketCap** | Quantitative (ratio) | Market capitalization: the estimated company value, share price multiplied by the number of outstanding shares. | [129,572,632, 5,536,424,132,608], continuous |
+| **allTimeHigh** | Quantitative (ratio) | All-time high of the stock's share price. | [6.09, 9,964.77], continuous |
+| **allTimeLow** | Quantitative (ratio) | All-time low of the stock's share price. | [0, 161], continuous |
+| **currency** | Categorical (Nominal) | Currency the stock is traded in. | 1 currency (USD) |
+| **profitMargins** | Quantitative (ratio) | The share of revenue left as profit after deducting operating costs. | [-2.30, 9.33], continuous |
+| **trailingEps** | Quantitative (ratio) | Earnings per share over the past 12 months. | [-99.08, 384.93], continuous |
+| **forwardEps** | Quantitative (ratio) | Estimated earnings per share over the next 12 months. | [-7.19, 391.99], continuous |
+| **pegRatio** | Quantitative (ratio) | The PE ratio divided by the company's expected earnings growth. | [-23.47, 508.87], continuous |
+| **targetHighPrice** | Quantitative (interval) | Highest analyst price target. | [1.20, 7,400], continuous |
+| **targetLowPrice** | Quantitative (interval) | Lowest analyst price target. | [1, 5,058], continuous |
+| **targetMeanPrice** | Quantitative (interval) | Mean analyst price target. | [1.10, 6,395.33], continuous |
+| **targetMedianPrice** | Quantitative (interval) | Median analyst price target. | [1.10, 6,562.50], continuous |
+| **recommendationMean** | Quantitative (interval) | The average analyst recommendation for a stock (on a 1 to 5 scale). | [1, 4.17], continuous |
+| **recommendationKey** | Categorical (Ordinal) | The label that summarizes the analysts' overall recommendation. | 5 categories (strong_buy, buy, hold, underperform, none) |
+| **numberOfAnalystOpinions** | Quantitative (interval) | The total number of analysts that contributed to a stock's evaluation. | [1, 59], discrete |
+| **totalCash** | Quantitative (ratio) | Sum of all cash and cash equivalents owned by the company. | [40,492, 285.7 trillion], continuous |
+| **totalCashPerShare** | Quantitative (ratio) | Total cash divided by total shares. | [0.001, 608,632.44], continuous |
+| **ebitda** | Quantitative (ratio) | Total earnings before interest, taxes, depreciation, and amortization. | [-36.4 billion, 143.6 trillion], continuous |
+| **totalDebt** | Quantitative (ratio) | Total debt that the company holds. | [0, 215.2 trillion], continuous |
+| **totalRevenue** | Quantitative (ratio) | Total revenue the company generated. | [312,000, 189.2 trillion], continuous |
+| **debtToEquity** | Quantitative (ratio) | The company's reliance on debt financing: total liabilities divided by total shareholder equity. | [0.009, 16,668.4], continuous |
+| **revenuePerShare** | Quantitative (ratio) | Total revenue divided by total outstanding shares. | [0.003, 267,561.62], continuous |
+| **returnOnAssets** | Quantitative (ratio) | How effectively a company uses its assets to generate profit: net income divided by total assets. | [-1.02, 0.54], continuous |
+| **grossProfits** | Quantitative (ratio) | Total profit after deducting production costs. | [-1.47 billion, 144.3 trillion], continuous |
+| **freeCashflow** | Quantitative (ratio) | The cash the company has left after operating costs and capital expenditures. | [-3.6 trillion, 57.3 trillion], continuous |
+| **revenueGrowth** | Quantitative (ratio) | Growth of revenue: current revenue minus prior revenue, divided by prior revenue. | [-0.90, 11.11], continuous |
+| **grossMargins** | Quantitative (ratio) | How much money a company keeps after covering production costs, as a share of each sale. | [-1.84, 1.02], continuous |
+| **region** | Categorical (Nominal) | Country of the market the stock is traded on. | 1 country (U.S.) |
+| **market** | Categorical (Nominal) | Same as region, but names the U.S. market instead of simply the U.S. | 1 market (U.S. market) |
+| **fullExchangeName** | Categorical (Nominal) | The stock exchange the stock is traded on. | 6 stock exchanges |
+| **netIncomeToCommon** | Quantitative (ratio) | The profit available to common shareholders: net income minus preferred dividends. | [-169.7 billion, 161.97 trillion], continuous |
+| **ceoAge** | Quantitative (ratio) | The age of the company's CEO. | [34, 93], discrete |
+| **ceoPay** | Quantitative (ratio) | The pay of the company's CEO. | [1, 142.8 million], continuous |
+| **market_cap_group** | Categorical (Ordinal) | Size of the company, based on its marketCap. | 5 values, smallest to largest: Micro, Small, Mid, Large, Mega |
+| **latitude** | Quantitative (interval) | Latitude of the company's headquarters. | [-37.82, 60.22], continuous |
+| **longitude** | Quantitative (interval) | Longitude of the company's headquarters. | [-157.86, 151.21], continuous |
+| **earnings_date_1** | Temporal | Next or most recent day the company reports its earnings. | [2002-08-08, 2027-03-17], discrete |
+| **earnings_date_2** | Temporal | Recorded day the company reported its earnings before earnings_date_1. | [2002-05-08, 2026-10-09], discrete |
+| **earnings_date_3** | Temporal | Recorded day the company reported its earnings before earnings_date_2. | [2002-02-14, 2026-07-30], discrete |
+| **earnings_date_4** | Temporal | Recorded day the company reported its earnings before earnings_date_3. | [2001-11-07, 2026-05-27], discrete |
+| **date_accessed** | Temporal | The day we accessed the data, so all the metrics are up to date until 2026-10-11. | 1 value (2026-10-11) |
+| **Date** | Temporal | The calendar date the row's data was pulled for. | [1962-01-02, 2026-10-09], discrete |
+| **Open** | Quantitative (ratio) | Opening price of the stock in US dollars, recorded at 9:30 a.m. EST. | [0.00, 9,914.17], continuous |
+| **High** | Quantitative (ratio) | Highest recorded transaction price of the stock in the chosen time interval, in US dollars. | [0.00, 9,964.77], continuous |
+| **Low** | Quantitative (ratio) | Lowest recorded transaction price of the stock in the chosen time interval, in US dollars. | [0.00, 9,794.00], continuous |
+| **Close** | Quantitative (ratio) | Closing transaction price of the stock in US dollars, recorded at 4:00 p.m. EST. | [0.00, 9,924.40], continuous |
+| **Volume** | Quantitative (ratio) | Total number of shares traded for the stock that day. | [0, 9,230,856,000], continuous |
+
+
+## Impact and Utility
+
+Our analysis is intended for beginner investors with little to no background knowledge about stocks. 
+
+Our analysis combines guided visual narratives with interactive dashboard to allow users to understand the unamiliar financial metrics, compare different groups of stocks and investigate patterns relavant to investment uncertainty. Instead of relying on a single indicator of risk, readres are encouraged to consider multiple stock characteristics to evaluate potential investments
+
+
+### Research Question 1: How do a stock's sector and country change what kind of company a beginner is buying?
+
+Explore how a stock's sector and headquarters country shape the underlying business a beginner investor is buying. Across 11 sectors, full-time employee counts vary dramatically, from tens of thousands in a typical Financial Services firm to just a few hundred in Real Estate, while wide internal spreads show that two companies sharing the same sector label can still differ greatly in scale. Looking at headquarters location further reveals that US companies make up the majority of every industry, meaning buying across multiple sectors still leaves a portfolio heavily tied to one country. Finally, an interactive dashboard lets you compare corporate debt-to-equity ratios across regions and sectors against the broader market baseline.
+
+### Research Question 2: Do higher-valued stocks have better financial health?
+
+In finding 2 we look at the distribution of percentiles for financial metrics across forward PE levels along with the mean percentile of financial metrics for each forward PE level and then the share of weaker and stronger comapnies within each level. This reveals which forward PE level will generally have stronger comapnies with strong numbers across all financial metrics. This way beginning risk adverse investors can target forward PE valuations that correspond with a greater chance of financial stability to limit the chances of investing in a weak company with higher odds of failing.
+
+### Research Question 3: How do stocks with unusually wide analyst price-target spreads differ from other similarly covered stocks?
+
+We compare the normalized analyst price-target ranges and market capitalization distributions of stocks with similar levels of analyst coverage. This allows beginner investors to investigate whether unusually wide spreads are associated with relatively lower price targets, relatively higher price targets, or both, and whether these stocks differ in company size. Through this comparison, readers can better contextualize disagreement among analysts as one dimension of investment uncertainty.
+
+### Research Question 4: How accurate is beta's approximation of both market risk and market movement?
+
+We compare each stock's listed beta with how it actually moved against the market, check whether that beta stays steady over five years, and let readers explore beta on any period they choose in the dashboard. You will see that beta is a decent guide on average, but low-beta stocks move more than their beta implies and not every year follows the usual pattern. This helps beginner investors learn to treat beta as a rough guide to how much a stock will swing, not as a guaranteed measure of safety.
+
+### Research Question 5: How have the yearly price changes in stocks among different sectors changed over time?
+
+We take a look at the trends in the differences between the first opening price of a stock and the last closing stock in a year, aggregating different sectors and the industries within those sectors from 1962 all the way to 2026. This enables risk-averse investors to understand the relationships between sectors within the overall market and the intensity of their investment risk for each of those sectors for a chosen interval.  
+
+## Limitations
+
+**Temporal Limitations**
+- Our dataset summarizes analyst price targets using the variables `targetLowPrice`, `targetHighPrice`, `targetMeanPrice` and `targetMedianPrice`. However, the dataset  contain individual analyst forecast or explicit forecast dates for each target. Therefore we cannot verify whether all recorded price targets have a comparable forecast horizon. 
+
+- We can not conclude causal effects from this research. While our historical trading dataset records the stock prices and trading volume through the variables `Date`, `Open`, `High`, `Low`,`Close` and `Volume`,these attributes allows us characterize historical price movements across stocks and sectors, but are not able to establish the underlying causes in the movements, therefore it is not a definitive answer in how to make invest without risk. 
+
+**Sector Differences in Financial Health**
+- Our analysis of financial health using `forwardPE` levels does not account for the differences between sectors, which is identified with the `sector` attribute. The financial metrics `profitMargins` and `grossMargins` may vary systemtically across sectors due to differences in business models and industry standards. Therefore, some companies that may be classified as financially weaker relative to the overall dataset could stil be financially health compared to other companies within their respective sectors. Tehrefore, readers should be cautius when interpreting the proportion of financially stronger/weaker companies across the forward P/E levels, as these differences may partly reflect the sector composition of each group.
+
+**Generalization**
+- Our dataset contatins 1,100 stocks that are traded exclusivesly on the US markets. Although the dataset includes companies from 40 countries, the companies are not equally represented. AS a result, smaller companies or companies traded exclusively on foreign markets may be underrepresented or excluded. As a result, associations identified in our analysis might not generalize to the broader global stock market
+
+
+**Ethical Limitations**
+- Our intended audience consist of beginner investors who may have limited experience interpreting the financial metrics. As such, there is a risk that the readers may interpret the relationships we presented in our visualizations as reccomendations or guarentees of future performance. Each of the attributes analysed only captures a particular characteristic of a stock, and does not provide a comprehensive measure of investment risk. 
+
+- Futhermore, our analysis reflects the perspective and information recorded by Yahoo Finance, including the expectations of analystsc covering the sampled companies. Stocks that are underrepresented without sufficient analyst coverage may also be underrepresented within our data
+
+- Therefore, our visualizations are intended to help readers develop a more informed understanding of stock characteristics and  investment uncertainty, rather than acting as a guideline for which stocks to invest/avoid.
+
+
+## Conclusion
+
+Investing always comes with risk, our analysis encourages beginner investors to evaluate stocks through multiple analytical lenses, and with this understanding, a better approach can be formulated to deal with this risk.  
+
+## Credits
+
+**Sources:**  
+
+- Yahoo Finance Market Data via the yfinance API  
+- StockAnalysis.com  
+- Investopedia  
+- OpenStreetMap via Nominatim  
+- vega-datasets  
+
+**Tools:**  
+
+- Data collection and preparation: Python, yfinance, geopy, pandas, NumPy, scikit-learn, tqdm  
+- Data exploration: Matplotlib, UpSetPlot, Sweetviz  
+- Charts: Altair (Vega-Lite), vega-embed, vl-convert  
+- Website: Quarto and Closeread. 
+
+Licences and access dates for every source and tool are on the [References & Sources](reference.qmd) page.
+
+
+## Read the findings
+
+- [Chapter 1: Company/Geography](finding-01-martini.qmd): How does a company’s sector change how big a business you are buying?
+- [Chapter 2: Financial Health](finding-02-scrolly.qmd): Do higher-valued stocks have better financial health?
+- [Chapter 3: Analyst Expectations](finding-03-scrolly.qmd): How do stocks with unusually wide analyst price-target spreads differ from other similarly covered stocks?
+- [Chapter 4: Financial Performance](finding-04-scrolly.qmd): How accurate is beta's approximation of both market risk and market movement?
+- [Chapter 5: Historical Data](finding-05-scrolly.qmd): How have the yearly price changes in stocks among different sectors changed over time?

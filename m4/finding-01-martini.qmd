@@ -1,0 +1,53 @@
+---
+title: "A stock's sector and country reveal sharp differences in company scale, US concentration, and debt load."
+---
+
+Every investment decision begins with a fundamental question: what kind of business are you actually backing? For beginner investors, risk awareness starts long before a stock price moves on a screen; it begins with examining how companies are built, where they are anchored, and how heavily they borrow. Before diving into complex valuation ratios, this chapter explores three structural traits that shape baseline risk: **company scale**, **geographic concentration**, and **corporate leverage**. Understanding these foundations reveals why an industry label alone rarely tells the full story.
+
+<style>
+  #chart1, #chart2, #chart3,
+  #chart1 .vega-embed, #chart2 .vega-embed, #chart3 .vega-embed {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #chart1 .vega-bindings, #chart2 .vega-bindings, #chart3 .vega-bindings {
+    margin-top: 12px;
+    text-align: center;
+  }
+</style>
+
+<div id="chart1"></div>
+*Figure 1: The typical Financial Services company has about 35,354 employees, against about 508 for Real Estate, and every sector contains a few companies far above or below its typical size (n = 1,034 of 1,100 companies; 66 have no employee count).*
+
+Our path begins with workforce scale. Notice how the darker shaded bands highlight where companies cluster most densely, typically between about 1,000 and 100,000 employees, while lighter tails stretch from fewer than 100 workers on the left to well over 100,000 on the right. Looking down the sorted rows reveals that **the spread within a single sector is large, with the middle half of companies typically spanning a seven-fold range in headcount**. Larger enterprises toward the right end of each lane are often associated with broader revenue streams and deeper cash reserves, traits that can help buffer against economic downturns without guaranteeing safety, whereas leaner firms on the left often face tighter margins when demand slows. Switching the Country group dropdown below the chart shows these wide horizontal spreads repeating across international markets (the middle half of non-US companies still spans roughly a ten-fold range, though smaller groups such as Canada, with 44 companies, and China, with 20, give sparse lanes), confirming that **a familiar sector name alone is not enough to judge operational stability.**
+
+<div id="chart2"></div>
+*Figure 2: US companies are the majority in every sector, from 63% in Communication Services to 96% in Real Estate. Row height shows how many companies each sector has in this sample (n = 1,034).*
+
+Once you see how widely companies within the same industry vary in headcount, a natural next instinct is to spread money across several different sectors in hopes of reducing risk. The second chart tests that assumption by shifting focus from what a company produces to where it is headquartered. Notice how the sectors at the top, including Real Estate, Industrials, and Consumer Defensive, are overwhelmingly filled by the blue US segment, and **international representation is notably uneven** across the remaining lanes, with non-US segments from Canada, the United Kingdom, China, and other regions appearing mostly in Communication Services, Basic Materials, and Financial Services. When an investment pool is heavily concentrated in one country, **buying across seemingly unrelated industries may offer less insulation than beginners expect**, as shifts in domestic interest rates or policy can ripple across multiple sectors at once.
+
+## Do companies in different countries differ in how much debt they carry relative to their equity?
+<div id="chart3"></div>
+
+This dashboard lets you compare debt to equity, the financial health measure we borrow from Chapter 2, across regions of the world. Drag the **shaded box** on the map left or right to choose a region, use the **Sector** dropdown to narrow it further, and switch the **Dot size shows** buttons to scale map points by employee headcount or debt to equity. The **blue bars** show debt to equity for companies in that region, the **grey bars** show every company (in the chosen sector), and clicking any bar in the bottom ranking highlights that firm in **red** on the map.
+
+Having seen how employee scale and headquarters concentration relate to baseline exposure, the story now opens up so you can explore the third dimension of corporate risk for yourself. Looking at the grey market baseline, **borrowing is heavily right-skewed: most companies cluster below a debt-to-equity ratio of 100, while a thinner tail of more leveraged firms stretches past 150 toward 300** (the histogram shows the 873 companies with a value up to 300; 70 above that are left out). As you drag the shaded selection window across the headquarters map, filter by sector, or scale the dots by company traits, watch how the foreground blue bars shift against that grey backdrop and inspect the **10 most leveraged companies** (among those up to 300) listed directly below. Clicking any company in that top-10 ranking pinpoints its location in red on the map, letting you connect outlier debt levels back to specific industries and regions. The answer to the question above is that country groups do differ somewhat, with the biggest gaps in the smallest groups: median debt to equity among companies with a value is about 91 in the United Kingdom (n = 27), 78 in the United States (n = 728), 66 in the Other group (n = 130), 53 in Canada (n = 39) and 24 in China (n = 19), a sample small enough to treat as a hint. While moderate borrowing often supports expansion during strong economic periods, higher debt levels can coincide with greater financial strain if sales soften or loans become more expensive to refinance (this dataset has no outcomes, so it cannot show which of these companies actually struggled), giving you practical context before we examine analyst expectations and market sensitivity in the chapters ahead.
+
+## Takeaway
+Taken together, the horizontal spreads in workforce scale, the dominant blue segments in headquarters concentration, and the right-skewed tails in debt-to-equity show that **an industry label or familiar ticker reveals only the surface of corporate risk**. Even within the same sector, companies differ dramatically in operational size, geographic exposure, and reliance on borrowed funds, reminding beginner investors that structural context matters before committing capital. Yet knowing where a company operates and how much debt it carries raises a deeper question: **how well can that business actually sustain itself when unexpected economic shocks hit, and does a higher market price tag signal stronger financial footing?** Chapter 2 extends this picture. We move beyond structural traits to examine corporate financial health directly, comparing six core solvency and liquidity metrics across seven levels of forward price-to-earnings to test whether higher-valued stocks truly offer greater financial resilience.
+
+```{ojs}
+//| echo: false
+//| output: false
+martiniEmbed = require("vega-embed@6.24.0")
+martini1 = FileAttachment("charts/martini/chapter1_chart1.json").json()
+martini2 = FileAttachment("charts/martini/chapter1_chart2.json").json()
+martini3 = FileAttachment("charts/martini/chapter1_dashboard.json").json()
+martiniRidge = martiniEmbed(document.querySelector("#chart1"), martini1, {renderer: "svg", actions: false})
+martiniMosaic = martiniEmbed(document.querySelector("#chart2"), martini2, {renderer: "svg", actions: false})
+martiniDash = martiniEmbed(document.querySelector("#chart3"), martini3, {renderer: "svg", actions: false})
+```
+
+[Continue to Chapter 2 (Financial Health)](finding-02-scrolly.qmd)

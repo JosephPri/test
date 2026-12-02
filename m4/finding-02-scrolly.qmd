@@ -1,0 +1,262 @@
+---
+title: "The highest PE level does not have the best financial health with lower forward PE levels having on average stocks with better financial health."
+format:
+  closeread-html:
+    theme: [cosmo]
+    css: scrolly-layout.css
+    toc: false
+    cr-style:
+      section-background-color: "#FFFFFF"
+      narrative-background-color-sidebar: "#FFFFFF"
+      narrative-text-color-sidebar: "#000000"
+      narrative-background-color-overlay: "#FFFFFF"
+      narrative-text-color-overlay: "#000000"
+      narrative-font-size: 26px
+---
+
+```{ojs}
+
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 1. DATA FILE ATTACHMENTS
+// Point each specN at the Altair-exported JSON for that chart.
+// Add/remove lines here to match however many interactive charts you have.
+// ============================================================================
+spec1 = FileAttachment("charts/scrollytelling/chapter2_chart1.json").json()
+spec2 = FileAttachment("charts/scrollytelling/chapter2_chart2.json").json()
+spec3 = FileAttachment("charts/scrollytelling/chapter2_chart3.json").json()
+spec4 = FileAttachment("charts/scrollytelling/chapter2_dashboard.json").json()
+
+vegaEmbed = require("vega-embed@6.24.0")
+
+// ============================================================================
+// 2. CHART RENDERERS
+// These blocks wait for Closeread to generate the target DOM nodes before
+// binding a Vega view to them. Copy/paste this block per chart, renaming
+// #chartN, specN, and the returned variable to match.
+// ============================================================================
+chart1 = {
+  let el;
+  while (!(el = document.querySelector("#chart1"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec1, { renderer: "svg", actions: false });
+  return result.view;
+}
+
+
+chart2 = {
+  let el;
+  while (!(el = document.querySelector("#chart2"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec2, { renderer: "svg", actions: false });
+  return result.view;
+}
+
+chart3 = {
+  let el;
+  while (!(el = document.querySelector("#chart3"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec3, { renderer: "svg", actions: false });
+  return result.view;
+}
+
+chart4 = {
+  let el;
+  while (!(el = document.querySelector("#chart4"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec4, { renderer: "svg", actions: false });
+  return result.view;
+}
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 3. SCROLLYTELLING INTERACTION LOGIC (REACTIVE SIGNALS)
+// Maps narrative step indices (crTriggerIndex) to your Vega parameters.
+// crTriggerIndex is 0-based across the document, so log it with
+// console.log(crTriggerIndex) while scrolling to confirm the numbers below
+// actually correspond to the steps you think they do.
+//
+// Pattern for a MULTI-SELECT array param (e.g. highlighting categories):
+//   await chartN.signal("paramName", ["Alpha", "Beta"]).runAsync();
+//   -> Altair condition must use indexof(paramName, datum.Field) !== -1
+//
+// Pattern for a SCALAR param (e.g. a numeric threshold):
+//   await chartN.signal("paramName", 6.0).runAsync();
+//   -> Altair condition can use datum.Field >= paramName directly
+// ============================================================================
+updateChartSignals = {
+  const step = crTriggerIndex;
+  if (step === null) return;
+
+  // --- Ridgeline (chart1), steps 0-7 ---
+  const metrics = ['profitMargins', 'profitMargins', 'revenueGrowth', 'debtToEbitda',
+                   'returnOnAssets', 'fcfMargin', 'netCashToRevenue',
+                   'profitMargins'];
+  if (chart1 && typeof chart1.signal === 'function') {
+    const i = Math.max(0, Math.min(metrics.length - 1, step));
+    await chart1.signal("metric_param", metrics[i]).runAsync();
+  }
+
+  // --- Heatmap (chart2), steps 8-11 ---
+  if (chart2 && typeof chart2.signal === 'function') {
+    let cats = [];                                            // default: no highlight
+    if (step === 10)  cats = ['High (25–35)', 'Mid-High (20–25)'];  // "high is most well rounded, mid-high close behind"
+    if (step === 11) cats = ['Very High (35+)'];                   // "highest PE performs poorly"
+    await chart2.signal("highlight_cat", cats).runAsync();
+  }
+  if (chart3 && typeof chart3.signal === 'function') {
+    let line = false;
+    let pe = [];
+    if (step === 14) line = true;                                   // "The dashed line represents..."
+    if (step === 15) pe = ['Mid-High (20–25)', 'High (25–35)'];     // "Only the mid-high and high..."
+    await chart3.signal("highlight_line", line).runAsync();
+    await chart3.signal("highlight_pe", pe).runAsync();
+  }
+}
+```
+
+
+In chapter 2 we will look at stocks through financial health. Financial health is important as investing in a stock from a company that can financially manage themselves through unexpected disasters will minimize the chances of the company failing and causing their stock to plummit. For beginning investors trying to minimize risk, it would be wise to stick to financially healthy stocks. To better undertsand risk through financial health we will be answering the analytical question **Does a higher forward PE ratio indicate a more financially healthy stock?** 
+
+A forward PE measures the current share price over the projected price per earnings for usually the next 12 months. So, a higher forward PE indicates that investors are willing to pay a premium because they expect big things from the stock, but can also be a sign of an overevaluation. The opposite is true for a stock of a lower forward PE. We will use forward PE to evaluate where financially healthy stocks fall as it would be logical to think that paying a premium for a stock would give you a more financially healthy stock. 
+
+In this analysis we divide forward PE into 7 levels to easily categorize which range of forward PE gives us financially healthier stocks. The levels are:\
+
+**'Expected Loss':** A forward PE of less than 0 (Company is predicted to have negative earnings).\
+**'Very Low':** A forward PE of 0 to 10\
+**'Low':** A forward PE of 10 to 15\
+**'Mid':** A foward PE of 15 to 20\
+**'Mid-High':** A forward PE of 20 to 25\
+**'High':** A forward PE of 25 to 35\
+**'Very High':** A forward PE of more than 35\
+
+These ranges are based off of general ranges given to forward PE by analysts. Here we are expecting the very high level to have the biggest share of financially healthy stocks. 
+
+Then to define a financial health we will use 6 financial health metrics:\ 
+
+**Profit margins:** A measure of the companies profability.\
+**Revenue growth:** Measures the companies growth.\
+**Debt to EBITDA:** Measures how many years it would take for a company to pay off its debt using its EBITDA.\
+**Return on assets:** Measures how well a company uses its assets to generate income.\
+**Free Cash Flow Margin:** Measures the share of sales that become spare cash after capital expenditures.\
+**Net cash to revenue:** Measures how much spare cash a company has relative to its revenue.\
+
+These financial metrics give us good cover across financial health covering profitability, growth, debt, assets and spare cash retention. Using these 6 financial metrics we define a financially healthy company excelling in these metrics. Since we only have access to analyzing stocks in the dataset, a stock that is excelling is defined as having higher valued financial metric than the average value from the dataset.
+
+Now lets analyze the data!
+
+
+
+
+
+:::{.cr-section}
+
+## The distributions across the financial metrics for a very high PE level is not the strongest compared to the other levels.
+
+Here we change all the values of the given financial metrics into percentiles to easily fit the values into one chart. Using a density distribution per level we examine which levels have a density of stocks at a higher percentile indicating a greater share of stocks with a better value of the given financial metric. [@cr-chart1]
+
+**Profit margin:** As forward PE increases we see the density of stocks at a higher percentile go up. However, this trend is broken at the highest level of forward PE with a higher density of stocks at a lower percentile. [@cr-chart1]
+
+**Revenue Growth:** The trend changes a little as the very low level although relatively flat across the percentiles, actually peaks at bout the 90th percentile beating out the low and mid level for on average obtaining a stock from a company with a better revenue growth. However, now adding to the trend, the highest PE level has the greatest density of stocks in the top quartile of percentiles. As investors are expecting big things from a very high forward PE stocks they will have a higher growth rate. [@cr-chart1]
+
+**Debt to EBITDA:** Here the trend breaks down a little as the mid forward PE level's density peaks at a lower percentile than the low and very low level and the very high PE levels' density come from both ends of the percentiles, however its peak is at about the 10th percentile. This big variation signals caution and further investigation when evaluating debt to EBITDA from this level.   [@cr-chart1]
+
+**Return on assets:** The trend partially resurfaces here as we raise the forward PE we generally see an increase of density at a higher percentile. The differences between levels is quite minimal though as from the very low level to the high level the distributions are relatively even across the percentiles. However, for a very high forward PE the majority of the density is at low percentiles peaking at about the 10th percentile which is not good. [@cr-chart1]
+
+**Free cash flow margin:** The trend is visible here, barring the mid PE level which peaks at about the 10th percentile and slowly goes down as the percentile rises. For the rest of the levels, as we increase the forward PE level, the peaks in the distributions shift up the percentiles. [@cr-chart1]
+
+**Net cash to revenue:** The trend breaks down here and the distributions resemble the distributions from debt to EBITDA. Here the very low level has the best distribution with a peak at about the 75th percentile and a low density at low percentiles.  [@cr-chart1]
+
+**Overall:** Only for revenue growth and free cash flow margin do we observe a strong density distribution from the very high forward PE level. For the other financial metric distributions, it shows peaks at low percentiles indicating a good share of weaker financial metrics from stocks within the very high forward PE level. [@cr-chart1]
+
+**Overall:** Distributions from the high and mid high levels demonstrate more consistent peaks in the mid to high percentile range across all the financial metrics. Even in the lower PE levels such as low and very low we see decently strong distributions with the very low level even having the best distribution for net to cash revenue. [@cr-chart1]
+
+:::{#cr-chart1}
+<div id="chart1"></div>
+:::
+:::
+
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 2
+  Same arc, second chart. Adjust step count/pacing independently — sections
+  don't need the same number of steps as each other.
+  ============================================================================
+-->
+## A high forward P/E excels in every financial metric compared to the other levels.
+
+:::{.cr-section}
+
+Here we summarize the ridgeline plot from above, taking the mean percentile for every metric in each forward PE level, giving us summary statistics to easily compare. [@cr-plot2]
+
+Here we observe the that the high level is the most well rounded level with mean percentiles all in the 50th and 60th percentiles. The mid-high level follows closely behind. [@cr-plot2]
+
+The highest PE level performs well in some financial metrics such as free cash flow margin and revenue growth, however the other financial metric average percentiles outweigh free cash flow margin and revenue growth, especially return on assets with a dissmal 28th percentile mean. This indicates weaker financial health from the very high level. [@cr-plot2]
+
+Averaging all the metrics together we achieve:\
+1. High - 57.3\
+2. Mid-High - 54.3\
+3. Very Low - 51.8\
+4. Low - 49.7\
+5. Very High - 48.2\
+6. Mid - 46.7\
+7. Expected Loss - 30.8\
+This gives us an idea of which level has on average better performing financial metrics. [@cr-plot2]
+
+ 
+
+
+:::{#cr-plot2}
+<div id="chart2"></div>
+:::
+:::
+
+## Only the levels mid-high and high have a higher share than 75% of the top 3 quartile companies
+
+:::{.cr-section}
+
+Here we divided the stocks into the bottom 25% (weak) and top 75% (strong) comparing each others financial metrics averaged out. This gives us a sense of the weaker and stronger stocks in the dataset. [@cr-plot3]
+
+The dashed line represents the 75% mark. If every level was even we would see every pink bar exactly at the dashed line, having an even share of weak stocks. However, this is not the case. [@cr-plot3]
+
+Only the mid-high and high forward PE level have a greater share of strong stocks being above the 75% threshold. This indicates that financially healthier stocks will fall into these levels. [@cr-plot3]
+
+:::{#cr-plot3}
+<div id="chart3"></div>
+:::
+:::
+
+## Takeaway
+
+Across the 3 charts we observe that a higher forward PE does not mean better financial health. The very high forward PE level had a majority of distributions weaker compared to other levels, mean percentiles across the financial metrics were not very high on average and the share of strong stocks was below 75%. So, when looking for financially healthy stocks, avoiding stocks with a forward PE of above 35 would be a good idea. 
+
+The best financial health on average came from the high forward PE level. The level had consistently strong looking distributions, had the highest average of mean percentiles across the financial metrics and had a share greater than 75% of strong stocks. So, when trying to minimize risk picking a stock with a forward PE of between 25-35 is a good place to start. However, financially healthy stocks do live in other forward PE levels, with the mid-high level not being outperformed too much by the high forward PE level. So, don't always default to a forward PE of between 25-35, as some great financially healthy stocks could live in these lower forward PE levels as well. Also, can other factors play into which forward PE level has on average the most financially healthy stocks? We will explore this next adding the attribute of the number of analysts who reviewed the stock.
+
+## Exploring financial health through a new view.
+
+<div id="chart4"></div>
+
+
+**Instructions:** Explore the heatmap and bar chart from earlier by filtering the stocks by the number of analysts who reviewed that stock with the slider in the bottom left. Click the bars in the bar chart to filter by health category and click the legend in the histogram to filter by the forward PE level. 
+
+**Conclusion:** As a forward PE valuation is determined by analysts it is important to have many analysts review the stock to minimize the bias in the forward PE prediction. So, as we increase the number of analysts we can have more confidence that the stock is in the right forward PE level. When we only have stocks with a decent number of analyst reviews, will we still see the same conclusion given in the takeaway? Or do highly reviewed stocks tell a different story? After exploring this question in the dashboard head to chapter 3 to learn about risk in stocks through the analysts lens.
+
+**Notes:** All the charts use 985 companies from the original 1100 in the dataset as we dropped observations with missing values from the financial metrics. This way when averaging out the financial metric for the bottom and top quartile companies, no company had a skewed mean due to having a missing value for a metric.
+
+
+
+[Back to Chapter 1 (Company/Geography)](finding-01-martini.qmd) · [Continue to Chapter 3 (Analyst Expectations)](finding-03-scrolly.qmd)

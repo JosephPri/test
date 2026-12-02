@@ -1,0 +1,449 @@
+---
+title: "Listed beta is a decent first guide to how a stock moves, but only on average"
+format:
+  closeread-html:
+    theme: [cosmo]
+    css: scrolly-layout.css
+    toc: false
+    cr-style:
+      section-background-color: "#FFFFFF"
+      narrative-background-color-sidebar: "#FFFFFF"
+      narrative-text-color-sidebar: "#000000"
+      narrative-background-color-overlay: "#FFFFFF"
+      narrative-text-color-overlay: "#000000"
+      narrative-font-size: 26px
+---
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 1. DATA FILE ATTACHMENTS
+// Exported by m3/chapter4.ipynb and copied here by prepare_chapter4_charts.ipynb
+// (run that script again after re-running the notebook). Chart 1 has one extra
+// parameter, `highlight`, that the script adds so the page can fade groups.
+// ============================================================================
+spec1 = FileAttachment("charts/chapter4_chart1.json").json()
+spec2 = FileAttachment("charts/chapter4_chart2.json").json()
+specDash = FileAttachment("charts/chapter4_dashboard.json").json()
+
+vegaEmbed = require("vega-embed@6.24.0")
+
+// ============================================================================
+// 2. CHART RENDERERS
+// Wait for Closeread to create the target node, embed the chart, then let the
+// SVG scale to its container (and to the screen height) instead of a fixed size.
+// ============================================================================
+fitSvg = (el, maxHeight) => {
+  const svg = el.querySelector("svg");
+  if (!svg) return;
+  const w = svg.getAttribute("width"), h = svg.getAttribute("height");
+  svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+  svg.removeAttribute("width");
+  svg.removeAttribute("height");
+  svg.style.width = "100%";
+  svg.style.height = "auto";
+  svg.style.maxWidth = `${w}px`;   // never blow a chart up past its designed size
+  if (maxHeight) svg.style.maxHeight = maxHeight;
+}
+
+chart1 = {
+  let el;
+  while (!(el = document.querySelector("#chart1"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec1, { renderer: "svg", actions: false });
+  fitSvg(el, "calc(100vh - 150px)");
+  return result.view;
+}
+
+chart2 = {
+  let el;
+  while (!(el = document.querySelector("#chart2"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec2, { renderer: "svg", actions: false });
+  fitSvg(el, "calc(100vh - 150px)");
+  return result.view;
+}
+
+// the story's copy of the dashboard: text 35% bigger, so it reads at a glance while the steps explain it
+specStory = {
+  // (the dashboard is drawn 1,250 px wide, so on a normal screen it is shrunk to about 65%; the story's copy is drawn narrower, so it shrinks far less)
+  const K = 1.35, LONG_X = "Average change if bought on day 1 and sold on the last day (%)";
+  const STORY_LEGEND = { legendX: 252, legendY: -70 }, STORY_TITLE2_OFFSET = -50;      // the legend's place (and its title's offset) with the bigger text
+  const NARROWER = { 900: 620, 430: 350, 360: 400 }, SHORTER = { 170: 140, 340: 300, 280: 300 };      // plot widths (px) in the full dashboard -> in the story copy
+  const s = structuredClone(specDash);
+  // long titles and subtitles are split into lines (a list of strings), so they do not make the whole dashboard wider
+  const wrapWords = (t, max) => { const out = []; let line = ""; for (const w of t.split(" ")) { if (line && (line + " " + w).length > max) { out.push(line); line = w; } else line = line ? line + " " + w : w; } out.push(line); return out; };
+  const fixTitle = (t, maxTitle, maxSub) => {
+    if (Array.isArray(t.subtitle)) t.subtitle = t.subtitle.join(" ");
+    if (typeof t.text === "string" && t.text.length > maxTitle) t.text = wrapWords(t.text, maxTitle);
+    if (typeof t.subtitle === "string" && t.subtitle.length > maxSub) t.subtitle = wrapWords(t.subtitle, maxSub);
+    // the buy-and-sell chart's legend sits up in its title band, to the right of the title: its title is lined up with it by pulling it down by `offset`
+    if (typeof t.offset === "number") t.offset = STORY_TITLE2_OFFSET;
+  };
+  const walk = n => {
+    if (Array.isArray(n)) { n.forEach(walk); return; }
+    if (!n || typeof n !== "object") return;
+    // the number labels (bar ends, dots) grow with everything else; the BUY / SELL header (field "t") keeps its size, or it would be wider than its chart
+    if (n.mark && n.mark.type === "text" && typeof n.mark.fontSize === "number" && n.encoding?.text?.field !== "t") n.mark.fontSize = Math.round(n.mark.fontSize * (n.encoding?.text?.field === "pct" ? 1.2 : K) * 10) / 10;   // (the dot labels, which crowd each other, grow a little less)
+    for (const k of Object.keys(n)) {
+      if ((k === "fontSize" || k === "subtitleFontSize") && typeof n[k] === "number") { if (n.type !== "text") n[k] = Math.round(n[k] * K * 10) / 10; }   // (the BUY / SELL header is a text mark: its size stays, or it would run into the legend)
+      else if (k === "legendX" || k === "legendY") n[k] = STORY_LEGEND[k];
+      else if (k === "tickCount" && n[k] === 7) n[k] = 5;                                                          // fewer, bigger axis labels
+      else if (k === "width" && NARROWER[n[k]]) n[k] = NARROWER[n[k]];
+      else if (k === "height" && SHORTER[n[k]]) n[k] = SHORTER[n[k]];
+      else if (k === "title" && n[k] === LONG_X) n[k] = ["Average change if bought on day 1", "and sold on the last day (%)"];
+      else {
+        walk(n[k]);
+        if (k === "title" && n[k] && typeof n[k] === "object" && !Array.isArray(n[k]) && n !== s) fixTitle(n[k], 48, 46);
+      }
+    }
+  };
+  walk(s);
+  fixTitle(s.title, 64, 78);
+  s.config = { ...(s.config || {}),
+    axis: { labelFontSize: 10 * K, titleFontSize: 11 * K },
+    legend: { labelFontSize: 10 * K, titleFontSize: 11 * K } };
+  return s;
+}
+
+// one renderer for both copies of the dashboard
+renderDash = async (id, maxHeight, spec = specDash) => {
+  let el;
+  while (!(el = document.querySelector("#" + id))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec, { renderer: "svg", actions: false });
+  fitSvg(el, maxHeight);
+  return { el, view: result.view };
+}
+
+// the copy the scrolling steps drive (look only), and the full one to explore at the end
+dashStory = {
+  const d = await renderDash("dash-story", "80vh", specStory);
+  d.el.inert = true;
+  return d.view;
+}
+
+dashboard = {
+  const d = await renderDash("dashboard");
+  return d.view;
+}
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 3. SCROLLYTELLING INTERACTION LOGIC
+// crTriggerIndex counts steps across the whole page, starting at 0:
+//   0-3 = Chart 1 (which beta groups are in focus), 4-7 = Chart 2 (animated, next cell),
+//   8-11 = the dashboard story (see the next cell).
+// ============================================================================
+updateChartSignals = {
+  const step = crTriggerIndex;
+  const G = ["Low (<0.6)", "Medium (0.6–1)", "High (1–1.4)", "Very high (>1.4)"];
+
+  if (chart1 && typeof chart1.signal === 'function') {
+    let picked = G;                                // step 0: every group
+    if (step === 1) picked = G.slice(1);           // the three higher groups
+    else if (step === 2) picked = [G[0]];          // low beta alone
+    else if (step === 3) picked = [G[0], G[3]];    // lowest vs highest, against the grey band
+    await chart1.signal("highlight", picked).runAsync();
+  }
+}
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// Chart 2 animation. Each slide changes a few of the chart's signals and this helper
+// slides them from their current values to the new ones, so the dots move and fade
+// instead of jumping. A newer animation always takes over from an older one.
+animate = async (view, to, ms) => {
+  const from = {};
+  for (const k of Object.keys(to)) from[k] = view.signal(k);
+  const token = (view.__tween = (view.__tween || 0) + 1);
+  const ease = x => (x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2);
+  const t0 = performance.now();
+  while (view.__tween === token) {
+    const now = await new Promise(requestAnimationFrame);
+    const p = Math.min(1, (now - t0) / ms), e = ease(p);
+    for (const k of Object.keys(to)) view.signal(k, from[k] + (to[k] - from[k]) * e);
+    await view.runAsync();
+    if (p >= 1) break;
+  }
+}
+
+// Steps 4-7 = Chart 2:
+//   4  the dots slide from the dashed "unchanged" line to their real second-half beta
+//   5  the steady dots stay in focus, the others fade
+//   6  the dots that became riskier (red) stay in focus, the others fade
+//   7  every dot dims a little and the single 0.3 band comes forward
+updateChart2 = {
+  const step = Number.isInteger(crTriggerIndex) ? crTriggerIndex : 0;
+  const view = chart2;
+  if (!view || typeof view.signal !== "function") return;
+  const D = view.signal("dirs");
+  const B = view.__base ?? (view.__base = view.signal("baseOp"));   // the dots' normal opacity, read once before any slide changes it
+  const states = {
+    4: { show: D, emph: 0, baseOp: B, bandOp: 0.18 },
+    5: { show: [D[0]], emph: 1, baseOp: B, bandOp: 0.3 },
+    6: { show: [D[1]], emph: 1, baseOp: B, bandOp: 0.18 },
+    7: { show: D, emph: 0, baseOp: B * 0.46, bandOp: 0.38 }
+  };
+  view.__step = step;
+  const s = states[step];
+  if (!s) {
+    if (step < 4) {
+      // back in Chart 1: once Chart 2 has faded out, put its dots back on the line so the move replays
+      await new Promise(r => setTimeout(r, 400));
+      if (view.__step === step) {
+        view.__tween = (view.__tween || 0) + 1;
+        view.signal("mv", 0).signal("showA", D).signal("showB", D).signal("fadeMix", 1)
+            .signal("emph", 0).signal("baseOp", B).signal("bandOp", 0.18);
+        await view.runAsync();
+      }
+    }
+    return;
+  }
+  view.signal("showA", view.signal("showB")).signal("showB", s.show).signal("fadeMix", 0);
+  const moving = view.signal("mv") < 0.5;
+  await animate(view, { fadeMix: 1, mv: 1, emph: s.emph, baseOp: s.baseOp, bandOp: s.bandOp }, moving ? 1600 : 700);
+}
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// Steps 8-11 = the dashboard story: one calendar year (January to January) per step.
+updateDashStory = {
+  const step = crTriggerIndex;
+  const YEARS = [2008, 2009, 2021, 2022];
+  const year = YEARS[Math.max(0, Math.min((Number.isInteger(step) ? step : 0) - 8, YEARS.length - 1))];
+  if (dashStory && typeof dashStory.signal === 'function') {
+    await dashStory.signal("start_year", year).signal("span", 1).runAsync();
+  }
+}
+```
+
+```{=html}
+<style>
+/* vega-embed marks the chart's own container as an inline-block that shrinks to
+   its content, which collapsed the scaled-down SVGs. Make the containers fill
+   their column instead. */
+#chart1.vega-embed, #chart2.vega-embed, #dashboard.vega-embed, #dash-story.vega-embed {
+  display: block !important;
+  width: 100% !important;
+}
+/* Closeread centres each sticky chart with margin:auto, which also shrinks it to
+   its content, so give the sticky wrappers the full column width. */
+#cr-plot1, #cr-plot2, #cr-plot3 { width: 100%; }
+#chart1 svg, #chart2 svg, #dashboard svg, #dash-story svg { display: block; margin: 0 auto; }
+/* the dashboard's two sliders go above the charts instead of below them */
+#dashboard.vega-embed, #dash-story.vega-embed { display: flex !important; flex-direction: column; }
+#dashboard .vega-bindings, #dash-story .vega-bindings { order: -1; margin-bottom: 8px; }
+/* the dashboard is wide, so its section gives the chart most of the width and the steps a slimmer, smaller-text column */
+@media (min-width: 1200px) {
+  .cr-section.story-wide { --cr-narrative-sidebar-width: 0.85fr; --cr-narrative-font-size: 20px; }
+}
+/* on narrower windows the steps' column is slim, so the step text gets smaller to keep each card on screen */
+@media (max-width: 1100px) {
+  .cr-section { --cr-narrative-font-size: 16px; }
+}
+/* on short screens (small laptops) the step text gets smaller too, so every card still fits */
+@media (max-height: 820px) and (min-width: 1101px) {
+  .cr-section:not(.story-wide) { --cr-narrative-font-size: 20px; }
+}
+/* the pinned chart fades in quickly when its first step arrives (Closeread's default is a slow 0.5s) */
+.cr-section .sticky-col .sticky-col-stack .sticky { transition: opacity linear 0.12s, color 0.7s linear, transform 1s ease-in-out, transform-origin 1s ease-in-out !important; }
+/* short figure captions sit directly under their chart */
+.fig-cap { font-size: 0.78rem; line-height: 1.35; color: #333; max-width: 700px; margin: 6px auto 0; }
+.fig-cap-wide { max-width: 1000px; }
+/* each step's text sticks at the centre of the screen for a little scroll, so long cards are easy to read */
+.cr-section .narrative-col .trigger:not(:has(.cr-spacer)) { padding-block: 0 45svh; }
+.cr-section .narrative-col .trigger:not(:has(.cr-spacer))::after { content: ""; display: block; height: 35svh; }
+.cr-section .narrative-col .trigger:not(:has(.cr-spacer)) .narrative { position: sticky; top: 50%; transform: translateY(-50%); }
+/* once the reader has stopped and starts scrolling again, the stuck text moves off with the page (see the script below) */
+.cr-section .narrative-col .trigger:not(:has(.cr-spacer)) .narrative.released { position: relative; top: 0; transform: translateY(calc(-50% + var(--d, 0px))); }
+.cr-section .narrative-col .trigger:first-child { margin-top: 45svh; }
+/* the sentences that link this chapter to its neighbours and the sections to each other: large and set apart so they are not skimmed past */
+.transition { font-size: 1.35rem; line-height: 1.5; color: #222; background: #f1f1f1; border-left: 6px solid #8a8a8a; border-radius: 0 8px 8px 0; padding: 18px 24px; margin: 2.8rem 0; }
+.transition p { margin: 0; }
+.transition strong { color: #222; }
+/* the story's dashboard is look-only, so its sliders read as a display */
+#dash-story .vega-bindings { opacity: 0.55; }
+</style>
+```
+
+```{=html}
+<script>
+(() => {
+  // Each step's text sticks at the middle of the screen while you scroll, so long cards are easy to read.
+  // If you stop there to read and then start scrolling down again, the text now moves off with the page
+  // straight away instead of staying stuck for the rest of that stop. Scrolling without stopping,
+  // scrolling up, and every other card behave as before.
+  const IDLE_MS = 600;            // a pause this long counts as "stopped to read"
+  let lastTime = performance.now();
+  let lastY = window.scrollY;
+  const released = new Map();     // text card -> scroll position where it was let go
+
+  window.addEventListener("scroll", () => {
+    const now = performance.now();
+    const y = window.scrollY;
+    const mid = window.innerHeight / 2;
+
+    // Scrolled back up past the point where a card was let go: it sticks at the middle again.
+    for (const [card, at] of released) {
+      if (y < at - 0.5) {
+        card.classList.remove("released");
+        card.style.removeProperty("--d");
+        released.delete(card);
+      }
+    }
+
+    // Started scrolling down again after a pause: let go of the card that is stuck at the middle.
+    if (now - lastTime >= IDLE_MS && y > lastY) {
+      const moved = y - lastY;
+      for (const card of document.querySelectorAll(".cr-section .narrative-col .trigger .narrative")) {
+        if (released.has(card)) continue;
+        const step = card.closest(".trigger").getBoundingClientRect();
+        const box = card.getBoundingClientRect();
+        const stuck = step.top <= mid + 2 && Math.abs(box.top + box.height / 2 - mid) <= 2;
+        if (!stuck || step.top + moved > mid + 2) continue;   // not stuck now, or it only got stuck during this scroll
+        card.style.setProperty("--d", Math.max(0, mid - step.top - moved) + "px");
+        card.classList.add("released");
+        released.set(card, lastY);
+      }
+    }
+    lastTime = now;
+    lastY = y;
+  }, { passive: true });
+})();
+</script>
+```
+
+**The question.** How accurate is beta as a guide to a stock's risk and to how it moves with the market? **Beta** is a number listed for each stock. A beta of 1 means the stock tends to move with the market, a beta of 2 means about twice as much, and a beta below 1 means less than the market. Risk here means how likely you are to lose money and by how much. A beginner might use beta to judge both, so we check two things: whether a listed beta matches what stocks actually did, and whether it stays the same over time. Finally, the dashboard lets you test beta on any period you choose.
+
+::: {.transition}
+The last chapter found that stocks with more analyst coverage (more analysts following them) tend to have wider price-target spreads (analysts' forecasts of the future price sit further apart), and it pointed to company size as the link to investment risk. This chapter takes up risk directly: it asks how well beta, the single number listed for each stock, describes how stocks actually move, and the dashboard at the end splits the results by company size.
+:::
+
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 1 (Chart 1): does the listed beta match what happened?
+  ============================================================================
+-->
+
+:::{.cr-section}
+
+**Beta compares a stock with the market.** Each solid line is the average stock in one beta group, on days the market moved up or down. Each dotted line is what that group's beta predicts, and the colour between the two is the gap. The black dashed line is a beta of 1. [@cr-plot1]
+
+**For the three highest beta groups, actual beta is close.** On days the market fell about 2%, the average medium, high and very high-beta stock fell 1.8%, 2.4% and 3.3%. Their betas predict 1.6%, 2.4% and 3.4%, so each is within 0.2 points and its coloured gap is thin. [@cr-plot1]
+
+**Low-beta stocks move more than beta implies.** On those days the average low-beta stock fell 1.2%, about 60% more than the 0.8% its beta predicts. On days the market rose about 2% it gained 1.3% against 0.8% predicted, so it moves more than its beta suggests in both directions, and its gap is the widest. [@cr-plot1]
+
+**The same beta can still mean very different days.** The orange fan shows where all stocks' moves fall: its dark core holds roughly the middle 50%, and the lighter bands the middle 80% and 95%. On days the market fell about 2%, the middle 80% ran from about −5% to +1%. Beta alone cannot say what one stock will do on one day. [@cr-plot1]
+
+:::{#cr-plot1}
+<div id="chart1"></div>
+
+::: {.fig-cap}
+On days the market fell about 2% (1.75% to 2.25%), the low-beta stocks fell 1.2% (beta predicts 0.8%) and the very high-beta stocks 3.3% (predicts 3.4%). "The market" is the average stock in this data, not an index. n = 1,299,180 daily moves of 1,067 stocks, Oct 11, 2021 to Oct 9, 2026. Left out: 14,528 moves on the 14 days the market moved 3.25% or more, 2 daily moves of 50% or more that looked like data errors, and 33 stocks with no listed beta.
+:::
+:::
+
+:::
+
+::: {.transition}
+The first chart asked whether a listed beta matches what stocks did. But a beta is measured over one stretch of time, so it can change. Next we check whether it stays put, and whether stocks drift towards more risk.
+:::
+
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 2 (Chart 2): does a stock's beta stay the same?
+  ============================================================================
+-->
+
+:::{.cr-section}
+
+**Does a stock's beta hold up?** Each dot is one stock. Its actual beta is measured from its own price moves against the market, once for the first half of the last five years and once for the second half. Watch each dot slide from the dashed line, where its beta would not have changed, to where it ended up. Dots in the grey band changed by 0.3 or less, which we call steady. [@cr-plot2]
+
+**Most betas held, but the highest ones less often.** 68% of stocks were steady: 77% of low-beta stocks but 44% of very high-beta stocks. A typical stock's beta moved by 0.21, up or down. [@cr-plot2]
+
+**Which stocks got riskier?** The red dots above the band: their beta rose by more than 0.3, so they move more with the market. 37% of very high-beta stocks became riskier, against 8% of low-beta stocks. Across all stocks, 16% became riskier and 16% less risky (the blue dots below the band). [@cr-plot2]
+
+**High-beta stocks may look less steady than they are.** The difference between groups (77% steady for low beta, 44% for very high beta) may be partly a side effect of how we measured. Grouping stocks by today's beta tends to make high-beta stocks' earlier betas look low, and one 0.3 band is tighter for a beta of 2 than for a beta of 0.4. Both can make high-beta stocks look less steady than they are. [@cr-plot2]
+
+:::{#cr-plot2}
+<div id="chart2"></div>
+
+::: {.fig-cap}
+68% of stocks kept their beta within 0.3, 16% became riskier and 16% less risky. For a beginner, a steady beta means the beta you look up today would have been about the same a couple of years ago. Groups are set by today's listed beta, which may make high-beta stocks look less steady. n = 1,031 of 1,100 stocks; first half Oct 11, 2021 to Apr 10, 2024, second half to Oct 9, 2026. Left out: 33 stocks with no listed beta, 36 with under 250 trading days in either half, and 8 drawn off the axes.
+:::
+:::
+
+:::
+
+::: {.transition}
+So far we looked at a single five-year stretch. A stock's beta can look different in a crash than in a rebound, so the dashboard next tests beta in different periods, starting with a few calendar years.
+:::
+
+## Does beta hold up in different markets?
+
+:::{.cr-section .story-wide}
+
+**A crash (2008).** We set the dashboard to one calendar year at a time (the grey box on the top chart); afterwards you can choose any period. In the lower-left chart, the yellow bars are each beta group's average change. In 2008 every group lost money, and the higher the beta, the more: the average low-beta stock fell 25% and the average very high-beta stock fell 49% (n = 82 very high-beta and 243 low-beta stocks). [@cr-plot3]
+
+**A rebound (2009).** The order held on the way up too: the average very high-beta stock gained 121%, against 39% for the average low-beta stock (n = 85 very high-beta and 249 low-beta stocks). [@cr-plot3]
+
+**Not every year follows the general trend (2021).** The very high-beta group gained 36% on average, a little less than the high-beta group's 39%. But it still swung more: very high-beta stocks that gained averaged +60% and those that lost averaged −23%, against +46% and −17% for high beta (the green and red bars). Beta describes how much a stock tends to swing, not who finishes ahead in any one year. [@cr-plot3]
+
+**A falling market again (2022).** Very high-beta stocks fell 34% on average while low-beta stocks rose 17%. The lower-right chart groups companies by size, from Micro to Mega Cap by stock-market value, and counts a bad day as a close down more than 2%. Very high-beta Large Cap stocks had a bad day on 29% of days, against 13% for low beta (n = 156 very high-beta and 311 low-beta stocks). Now try any period yourself. [@cr-plot3]
+
+:::{#cr-plot3}
+<div id="dash-story"></div>
+:::
+
+:::
+
+## Now try a period of your own
+
+Did higher-beta stocks gain more, lose more and have more bad days? Set a period with the two sliders below and see, and click a beta group in the legend to follow it across the charts.
+
+::: {.transition}
+The timeline at the top of the dashboard comes from Mohak's Historical Data chapter, so you can see where your chosen period sits in the full price history.
+:::
+
+::: {style="overflow-x: auto;"}
+<div id="dashboard"></div>
+:::
+
+::: {.fig-cap .fig-cap-wide}
+Opens on 2022, a falling market: very high-beta stocks fell 34% on average while low-beta stocks rose 17%, and very high-beta Large Cap stocks had a bad day (a close down more than 2%) on 29% of days against 13% for low beta. Move the sliders to test other periods (a period cannot run past Oct 9, 2026). The titles of the two lower charts hold for most of the 848 periods the sliders can pick: very high-beta stocks gained more than low-beta stocks in 69% of rising periods and lost more in 87% of falling ones (rising or falling = the four beta groups' average change above or below 0), and they had bad days more often in 94% of period-and-size-group pairs. Within a beta group, larger companies had slightly fewer bad days (rank correlation −0.19 on average, negative in 64% of 3,368 lines, one per period and beta group). n = 1,024 stocks in 2022. Left out: 33 stocks with no listed beta, 2 with no size group, 71 daily moves of 50% or more that looked like data errors, and days before May 4, 1973. Only stocks still listed on Oct 9, 2026 are included, so past gains look better than they were for a buyer at the time.
+:::
+
+## Takeaway
+
+Beta is a decent first check of how much a stock will swing, but it is not a guarantee.
+
+It matched the average move of higher-beta stocks closely, but low-beta stocks moved more than their beta implies, and stocks with the same beta still landed far apart on any one day.
+
+Across markets, higher beta meant bigger swings in both directions: in 2008 the average very high-beta stock fell 49% against 25% for low beta, and in 2009 it gained 121% against 39%, although 2021 showed the ranking does not hold every year. Beta also stayed steady for about two in three stocks over five years, but for fewer of the highest-beta ones, though part of that gap may come from how we grouped them.
+
+For a beginner, that means treating beta as a rough guide to how much a stock swings, not as a measure of safety: even the average low-beta stock lost 25% in 2008. Past beta and past gains do not guarantee future results.
+
+::: {.transition}
+Beta gives one number per stock, but the years above show that risk is not fixed: the same beta groups behaved very differently in different periods. Finding 5 picks this up. It uses the historical price data behind the timeline above to ask how investment risk, measured by the gap between a stock's opening and closing price, has changed over time across sectors.
+:::
+
+[Back to Chapter 3 (Analyst Expectations)](finding-03-scrolly.qmd) · [Continue to Chapter 5 (Historical Data)](finding-05-scrolly.qmd)

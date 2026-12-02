@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Introduction – Stock Investment Risk Assessment</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-0dbbca01a3eb91c5544239273a0f147d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar docked fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Introduction</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Stock Investment Risk Assessment</a> 
+    </div>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Findings</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-01-martini.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 1: Company/Geography</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-02-scrolly.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 2: Financial Health</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-03-scrolly.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 3: Analyst Expectations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-04-scrolly.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 4: Financial Performance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./finding-05-scrolly.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 5: Historical Data</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./limitations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Project Limitations</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./reference.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References &amp; Sources</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Introduction</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="store-theme" class="level2">
+<h2 class="anchored" data-anchor-id="store-theme">Store Theme</h2>
+<p>As a beginner investor, getting started with investing can be particularly overwhelming, especially when faced with unfamiliar financial metrics and uncertainty about losses.</p>
+<p>In this website we examine the various attributes used in the yFinance dataset, a commonly used investment dataset, through several analystical lenses to help beginner investor understand the different dimensions of investment risks. By exploring the financial health, analyst expectations, market sensitivity and historical stock performance, readers can develop a more informed understanding of the factors that they wish to consider when evaluating an investment.</p>
+</section>
+<section id="the-dataset" class="level2">
+<h2 class="anchored" data-anchor-id="the-dataset">The Dataset</h2>
+<p>The dataset’s raw structure is based on Yahoo Finance’s database, and was created by using the yfinance API to pull static and historical attributes from the <strong>top 100 stocks</strong> <em>(by market cap)</em> for <strong>each of the 11 sectors</strong> defined by Yahoo Finance. The temporal window it captures ranges from <strong>January 1st 1962, to October 9th 2026</strong>. Two dataframes were initially created, one for the static attributes <em>(indexed by stock)</em>, and another for historical attributes <em>(indexed by date)</em>; the two dataframes were also merged to create a wide historical dataframe which is indexed by date, but assigns static attributes for each row. Note that the stock prices are split-adjusted but not adjusted for inflation.</p>
+<p><strong>Analyst Expectations:</strong> Analysts provide an estimate of a stock’s future price. In our dataset, we derived the relative range of their price targets to characterize the extent of disagreements amongst analyst, while taking into account the difference in the number of analyst opinions that each stock receives</p>
+<p><strong>Forward PE Level:</strong> The current share price over the forecasted price per earnings for the next 12 months or fiscal year. The forecasted amount is predicted by analysts.</p>
+<p><strong>Market Capitalization:</strong> Market capitalization (AKA market cap) is the total price of all the shares currently owned by investors. In our dataset, we grouped stocks by market cap, from Micro Cap to Mega Cap, to explore whether company size is linked to investment risk.</p>
+<p><strong>Beta:</strong> Every stock is continuously assessed a beta value, calculated by comparing it’s recent historical price movement to the entire stock market’s movement. We explore beta’s accuracy and reliability in approximating a stock’s risk.</p>
+<p><strong>Year:</strong> Describes the calendar year for which the a historical risk metric for a sector/industry of stocks was aggregated from. This attribute is critical for the analysis of the dataset from a historical lens, as the lens is characterized change over time.</p>
+</section>
+<section id="dataset-information" class="level2">
+<h2 class="anchored" data-anchor-id="dataset-information">Dataset Information</h2>
+<p><strong>Dataset:</strong> Custom made using <a href="https://github.com/ranaroussi/yfinance">yfinance</a></p>
+<p><strong>Source:</strong> Sourced from <a href="https://help.yahoo.com/kb/finance-for-web/SLN2310.html?locale=en_CA">Yahoo Finance</a> via <a href="https://github.com/ranaroussi/yfinance">yfinance</a></p>
+<p><strong>URL:</strong> <a href="https://github.students.cs.ubc.ca/DSCI320-2026W-T1/c_group27/blob/main/data/stocks_info.csv"><code>stocks_info.csv</code></a> &amp; <a href="https://github.students.cs.ubc.ca/DSCI320-2026W-T1/c_group27/blob/main/data/stocks_history_sample.csv"><code>stocks_history.csv</code></a> (links to sample; use <code>data/README.md</code> for instructions on how to generate full <code>stocks_history.csv</code> file)</p>
+<p><strong>License:</strong> Apache-2.0</p>
+<p><strong>Date Accessed:</strong> October 11th, 2026</p>
+<p><strong>Time Period:</strong> January 2nd, 1962 to October 9th, 2026</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Attribute Name</th>
+<th style="text-align: left;">Attribute Type</th>
+<th style="text-align: left;">Data Semantics</th>
+<th style="text-align: center;">Cardinality</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>symbol</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Identifier (ticker) for a stock.</td>
+<td style="text-align: center;">1,100 stocks</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>shortName</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Name of the company.</td>
+<td style="text-align: center;">1,088 companies</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>sector</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">The sector the company belongs to.</td>
+<td style="text-align: center;">11 sectors</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>industry</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">The industry the company belongs to.</td>
+<td style="text-align: center;">132 industries</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>address1</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Address of the company’s headquarters.</td>
+<td style="text-align: center;">1,046 addresses</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>city</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">City where the headquarters is located.</td>
+<td style="text-align: center;">438 cities</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>state</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Abbreviation of the state/province where the headquarters is located.</td>
+<td style="text-align: center;">66 states/provinces</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>zip</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Zip/postal code of the company’s headquarters.</td>
+<td style="text-align: center;">839 zip codes</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>country</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Country the company originates from.</td>
+<td style="text-align: center;">40 countries</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>fullTimeEmployees</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Count of full-time employees at the company.</td>
+<td style="text-align: center;">[3, 2,100,000], discrete</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>beta</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Measures the stock price’s volatility in comparison to the overall market.</td>
+<td style="text-align: center;">[-1.52, 6.20], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>trailingPE</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Current share price divided by earnings per share over the past year.</td>
+<td style="text-align: center;">[0.68, 4,584], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>forwardPE</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Current share price divided by the estimated earnings per share for the next 12 months.</td>
+<td style="text-align: center;">[-8,768, 4,124], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>marketCap</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Market capitalization: the estimated company value, share price multiplied by the number of outstanding shares.</td>
+<td style="text-align: center;">[129,572,632, 5,536,424,132,608], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>allTimeHigh</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">All-time high of the stock’s share price.</td>
+<td style="text-align: center;">[6.09, 9,964.77], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>allTimeLow</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">All-time low of the stock’s share price.</td>
+<td style="text-align: center;">[0, 161], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>currency</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Currency the stock is traded in.</td>
+<td style="text-align: center;">1 currency (USD)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>profitMargins</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">The share of revenue left as profit after deducting operating costs.</td>
+<td style="text-align: center;">[-2.30, 9.33], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>trailingEps</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Earnings per share over the past 12 months.</td>
+<td style="text-align: center;">[-99.08, 384.93], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>forwardEps</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Estimated earnings per share over the next 12 months.</td>
+<td style="text-align: center;">[-7.19, 391.99], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>pegRatio</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">The PE ratio divided by the company’s expected earnings growth.</td>
+<td style="text-align: center;">[-23.47, 508.87], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>targetHighPrice</strong></td>
+<td style="text-align: left;">Quantitative (interval)</td>
+<td style="text-align: left;">Highest analyst price target.</td>
+<td style="text-align: center;">[1.20, 7,400], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>targetLowPrice</strong></td>
+<td style="text-align: left;">Quantitative (interval)</td>
+<td style="text-align: left;">Lowest analyst price target.</td>
+<td style="text-align: center;">[1, 5,058], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>targetMeanPrice</strong></td>
+<td style="text-align: left;">Quantitative (interval)</td>
+<td style="text-align: left;">Mean analyst price target.</td>
+<td style="text-align: center;">[1.10, 6,395.33], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>targetMedianPrice</strong></td>
+<td style="text-align: left;">Quantitative (interval)</td>
+<td style="text-align: left;">Median analyst price target.</td>
+<td style="text-align: center;">[1.10, 6,562.50], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>recommendationMean</strong></td>
+<td style="text-align: left;">Quantitative (interval)</td>
+<td style="text-align: left;">The average analyst recommendation for a stock (on a 1 to 5 scale).</td>
+<td style="text-align: center;">[1, 4.17], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>recommendationKey</strong></td>
+<td style="text-align: left;">Categorical (Ordinal)</td>
+<td style="text-align: left;">The label that summarizes the analysts’ overall recommendation.</td>
+<td style="text-align: center;">5 categories (strong_buy, buy, hold, underperform, none)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>numberOfAnalystOpinions</strong></td>
+<td style="text-align: left;">Quantitative (interval)</td>
+<td style="text-align: left;">The total number of analysts that contributed to a stock’s evaluation.</td>
+<td style="text-align: center;">[1, 59], discrete</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>totalCash</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Sum of all cash and cash equivalents owned by the company.</td>
+<td style="text-align: center;">[40,492, 285.7 trillion], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>totalCashPerShare</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Total cash divided by total shares.</td>
+<td style="text-align: center;">[0.001, 608,632.44], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>ebitda</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Total earnings before interest, taxes, depreciation, and amortization.</td>
+<td style="text-align: center;">[-36.4 billion, 143.6 trillion], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>totalDebt</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Total debt that the company holds.</td>
+<td style="text-align: center;">[0, 215.2 trillion], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>totalRevenue</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Total revenue the company generated.</td>
+<td style="text-align: center;">[312,000, 189.2 trillion], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>debtToEquity</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">The company’s reliance on debt financing: total liabilities divided by total shareholder equity.</td>
+<td style="text-align: center;">[0.009, 16,668.4], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>revenuePerShare</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Total revenue divided by total outstanding shares.</td>
+<td style="text-align: center;">[0.003, 267,561.62], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>returnOnAssets</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">How effectively a company uses its assets to generate profit: net income divided by total assets.</td>
+<td style="text-align: center;">[-1.02, 0.54], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>grossProfits</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Total profit after deducting production costs.</td>
+<td style="text-align: center;">[-1.47 billion, 144.3 trillion], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>freeCashflow</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">The cash the company has left after operating costs and capital expenditures.</td>
+<td style="text-align: center;">[-3.6 trillion, 57.3 trillion], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>revenueGrowth</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Growth of revenue: current revenue minus prior revenue, divided by prior revenue.</td>
+<td style="text-align: center;">[-0.90, 11.11], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>grossMargins</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">How much money a company keeps after covering production costs, as a share of each sale.</td>
+<td style="text-align: center;">[-1.84, 1.02], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>region</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Country of the market the stock is traded on.</td>
+<td style="text-align: center;">1 country (U.S.)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>market</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">Same as region, but names the U.S. market instead of simply the U.S.</td>
+<td style="text-align: center;">1 market (U.S. market)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>fullExchangeName</strong></td>
+<td style="text-align: left;">Categorical (Nominal)</td>
+<td style="text-align: left;">The stock exchange the stock is traded on.</td>
+<td style="text-align: center;">6 stock exchanges</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>netIncomeToCommon</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">The profit available to common shareholders: net income minus preferred dividends.</td>
+<td style="text-align: center;">[-169.7 billion, 161.97 trillion], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>ceoAge</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">The age of the company’s CEO.</td>
+<td style="text-align: center;">[34, 93], discrete</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>ceoPay</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">The pay of the company’s CEO.</td>
+<td style="text-align: center;">[1, 142.8 million], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>market_cap_group</strong></td>
+<td style="text-align: left;">Categorical (Ordinal)</td>
+<td style="text-align: left;">Size of the company, based on its marketCap.</td>
+<td style="text-align: center;">5 values, smallest to largest: Micro, Small, Mid, Large, Mega</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>latitude</strong></td>
+<td style="text-align: left;">Quantitative (interval)</td>
+<td style="text-align: left;">Latitude of the company’s headquarters.</td>
+<td style="text-align: center;">[-37.82, 60.22], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>longitude</strong></td>
+<td style="text-align: left;">Quantitative (interval)</td>
+<td style="text-align: left;">Longitude of the company’s headquarters.</td>
+<td style="text-align: center;">[-157.86, 151.21], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>earnings_date_1</strong></td>
+<td style="text-align: left;">Temporal</td>
+<td style="text-align: left;">Next or most recent day the company reports its earnings.</td>
+<td style="text-align: center;">[2002-08-08, 2027-03-17], discrete</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>earnings_date_2</strong></td>
+<td style="text-align: left;">Temporal</td>
+<td style="text-align: left;">Recorded day the company reported its earnings before earnings_date_1.</td>
+<td style="text-align: center;">[2002-05-08, 2026-10-09], discrete</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>earnings_date_3</strong></td>
+<td style="text-align: left;">Temporal</td>
+<td style="text-align: left;">Recorded day the company reported its earnings before earnings_date_2.</td>
+<td style="text-align: center;">[2002-02-14, 2026-07-30], discrete</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>earnings_date_4</strong></td>
+<td style="text-align: left;">Temporal</td>
+<td style="text-align: left;">Recorded day the company reported its earnings before earnings_date_3.</td>
+<td style="text-align: center;">[2001-11-07, 2026-05-27], discrete</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>date_accessed</strong></td>
+<td style="text-align: left;">Temporal</td>
+<td style="text-align: left;">The day we accessed the data, so all the metrics are up to date until 2026-10-11.</td>
+<td style="text-align: center;">1 value (2026-10-11)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Date</strong></td>
+<td style="text-align: left;">Temporal</td>
+<td style="text-align: left;">The calendar date the row’s data was pulled for.</td>
+<td style="text-align: center;">[1962-01-02, 2026-10-09], discrete</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Open</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Opening price of the stock in US dollars, recorded at 9:30 a.m. EST.</td>
+<td style="text-align: center;">[0.00, 9,914.17], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>High</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Highest recorded transaction price of the stock in the chosen time interval, in US dollars.</td>
+<td style="text-align: center;">[0.00, 9,964.77], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Low</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Lowest recorded transaction price of the stock in the chosen time interval, in US dollars.</td>
+<td style="text-align: center;">[0.00, 9,794.00], continuous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Close</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Closing transaction price of the stock in US dollars, recorded at 4:00 p.m. EST.</td>
+<td style="text-align: center;">[0.00, 9,924.40], continuous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Volume</strong></td>
+<td style="text-align: left;">Quantitative (ratio)</td>
+<td style="text-align: left;">Total number of shares traded for the stock that day.</td>
+<td style="text-align: center;">[0, 9,230,856,000], continuous</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="impact-and-utility" class="level2">
+<h2 class="anchored" data-anchor-id="impact-and-utility">Impact and Utility</h2>
+<p>Our analysis is intended for beginner investors with little to no background knowledge about stocks.</p>
+<p>Our analysis combines guided visual narratives with interactive dashboard to allow users to understand the unamiliar financial metrics, compare different groups of stocks and investigate patterns relavant to investment uncertainty. Instead of relying on a single indicator of risk, readres are encouraged to consider multiple stock characteristics to evaluate potential investments</p>
+<section id="research-question-1-how-do-a-stocks-sector-and-country-change-what-kind-of-company-a-beginner-is-buying" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-1-how-do-a-stocks-sector-and-country-change-what-kind-of-company-a-beginner-is-buying">Research Question 1: How do a stock’s sector and country change what kind of company a beginner is buying?</h3>
+<p>Explore how a stock’s sector and headquarters country shape the underlying business a beginner investor is buying. Across 11 sectors, full-time employee counts vary dramatically, from tens of thousands in a typical Financial Services firm to just a few hundred in Real Estate, while wide internal spreads show that two companies sharing the same sector label can still differ greatly in scale. Looking at headquarters location further reveals that US companies make up the majority of every industry, meaning buying across multiple sectors still leaves a portfolio heavily tied to one country. Finally, an interactive dashboard lets you compare corporate debt-to-equity ratios across regions and sectors against the broader market baseline.</p>
+</section>
+<section id="research-question-2-do-higher-valued-stocks-have-better-financial-health" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-2-do-higher-valued-stocks-have-better-financial-health">Research Question 2: Do higher-valued stocks have better financial health?</h3>
+<p>In finding 2 we look at the distribution of percentiles for financial metrics across forward PE levels along with the mean percentile of financial metrics for each forward PE level and then the share of weaker and stronger comapnies within each level. This reveals which forward PE level will generally have stronger comapnies with strong numbers across all financial metrics. This way beginning risk adverse investors can target forward PE valuations that correspond with a greater chance of financial stability to limit the chances of investing in a weak company with higher odds of failing.</p>
+</section>
+<section id="research-question-3-how-do-stocks-with-unusually-wide-analyst-price-target-spreads-differ-from-other-similarly-covered-stocks" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-3-how-do-stocks-with-unusually-wide-analyst-price-target-spreads-differ-from-other-similarly-covered-stocks">Research Question 3: How do stocks with unusually wide analyst price-target spreads differ from other similarly covered stocks?</h3>
+<p>We compare the normalized analyst price-target ranges and market capitalization distributions of stocks with similar levels of analyst coverage. This allows beginner investors to investigate whether unusually wide spreads are associated with relatively lower price targets, relatively higher price targets, or both, and whether these stocks differ in company size. Through this comparison, readers can better contextualize disagreement among analysts as one dimension of investment uncertainty.</p>
+</section>
+<section id="research-question-4-how-accurate-is-betas-approximation-of-both-market-risk-and-market-movement" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-4-how-accurate-is-betas-approximation-of-both-market-risk-and-market-movement">Research Question 4: How accurate is beta’s approximation of both market risk and market movement?</h3>
+<p>We compare each stock’s listed beta with how it actually moved against the market, check whether that beta stays steady over five years, and let readers explore beta on any period they choose in the dashboard. You will see that beta is a decent guide on average, but low-beta stocks move more than their beta implies and not every year follows the usual pattern. This helps beginner investors learn to treat beta as a rough guide to how much a stock will swing, not as a guaranteed measure of safety.</p>
+</section>
+<section id="research-question-5-how-have-the-yearly-price-changes-in-stocks-among-different-sectors-changed-over-time" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-5-how-have-the-yearly-price-changes-in-stocks-among-different-sectors-changed-over-time">Research Question 5: How have the yearly price changes in stocks among different sectors changed over time?</h3>
+<p>We take a look at the trends in the differences between the first opening price of a stock and the last closing stock in a year, aggregating different sectors and the industries within those sectors from 1962 all the way to 2026. This enables risk-averse investors to understand the relationships between sectors within the overall market and the intensity of their investment risk for each of those sectors for a chosen interval.</p>
+</section>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
+<p><strong>Temporal Limitations</strong> - Our dataset summarizes analyst price targets using the variables <code>targetLowPrice</code>, <code>targetHighPrice</code>, <code>targetMeanPrice</code> and <code>targetMedianPrice</code>. However, the dataset contain individual analyst forecast or explicit forecast dates for each target. Therefore we cannot verify whether all recorded price targets have a comparable forecast horizon.</p>
+<ul>
+<li>We can not conclude causal effects from this research. While our historical trading dataset records the stock prices and trading volume through the variables <code>Date</code>, <code>Open</code>, <code>High</code>, <code>Low</code>,<code>Close</code> and <code>Volume</code>,these attributes allows us characterize historical price movements across stocks and sectors, but are not able to establish the underlying causes in the movements, therefore it is not a definitive answer in how to make invest without risk.</li>
+</ul>
+<p><strong>Sector Differences in Financial Health</strong> - Our analysis of financial health using <code>forwardPE</code> levels does not account for the differences between sectors, which is identified with the <code>sector</code> attribute. The financial metrics <code>profitMargins</code> and <code>grossMargins</code> may vary systemtically across sectors due to differences in business models and industry standards. Therefore, some companies that may be classified as financially weaker relative to the overall dataset could stil be financially health compared to other companies within their respective sectors. Tehrefore, readers should be cautius when interpreting the proportion of financially stronger/weaker companies across the forward P/E levels, as these differences may partly reflect the sector composition of each group.</p>
+<p><strong>Generalization</strong> - Our dataset contatins 1,100 stocks that are traded exclusivesly on the US markets. Although the dataset includes companies from 40 countries, the companies are not equally represented. AS a result, smaller companies or companies traded exclusively on foreign markets may be underrepresented or excluded. As a result, associations identified in our analysis might not generalize to the broader global stock market</p>
+<p><strong>Ethical Limitations</strong> - Our intended audience consist of beginner investors who may have limited experience interpreting the financial metrics. As such, there is a risk that the readers may interpret the relationships we presented in our visualizations as reccomendations or guarentees of future performance. Each of the attributes analysed only captures a particular characteristic of a stock, and does not provide a comprehensive measure of investment risk.</p>
+<ul>
+<li><p>Futhermore, our analysis reflects the perspective and information recorded by Yahoo Finance, including the expectations of analystsc covering the sampled companies. Stocks that are underrepresented without sufficient analyst coverage may also be underrepresented within our data</p></li>
+<li><p>Therefore, our visualizations are intended to help readers develop a more informed understanding of stock characteristics and investment uncertainty, rather than acting as a guideline for which stocks to invest/avoid.</p></li>
+</ul>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>Investing always comes with risk, our analysis encourages beginner investors to evaluate stocks through multiple analytical lenses, and with this understanding, a better approach can be formulated to deal with this risk.</p>
+</section>
+<section id="credits" class="level2">
+<h2 class="anchored" data-anchor-id="credits">Credits</h2>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>Yahoo Finance Market Data via the yfinance API<br>
+</li>
+<li>StockAnalysis.com<br>
+</li>
+<li>Investopedia<br>
+</li>
+<li>OpenStreetMap via Nominatim<br>
+</li>
+<li>vega-datasets</li>
+</ul>
+<p><strong>Tools:</strong></p>
+<ul>
+<li>Data collection and preparation: Python, yfinance, geopy, pandas, NumPy, scikit-learn, tqdm<br>
+</li>
+<li>Data exploration: Matplotlib, UpSetPlot, Sweetviz<br>
+</li>
+<li>Charts: Altair (Vega-Lite), vega-embed, vl-convert<br>
+</li>
+<li>Website: Quarto and Closeread.</li>
+</ul>
+<p>Licences and access dates for every source and tool are on the <a href="./reference.html">References &amp; Sources</a> page.</p>
+</section>
+<section id="read-the-findings" class="level2">
+<h2 class="anchored" data-anchor-id="read-the-findings">Read the findings</h2>
+<ul>
+<li><a href="./finding-01-martini.html">Chapter 1: Company/Geography</a>: How does a company’s sector change how big a business you are buying?</li>
+<li><a href="./finding-02-scrolly.html">Chapter 2: Financial Health</a>: Do higher-valued stocks have better financial health?</li>
+<li><a href="./finding-03-scrolly.html">Chapter 3: Analyst Expectations</a>: How do stocks with unusually wide analyst price-target spreads differ from other similarly covered stocks?</li>
+<li><a href="./finding-04-scrolly.html">Chapter 4: Financial Performance</a>: How accurate is beta’s approximation of both market risk and market movement?</li>
+<li><a href="./finding-05-scrolly.html">Chapter 5: Historical Data</a>: How have the yearly price changes in stocks among different sectors changed over time?</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

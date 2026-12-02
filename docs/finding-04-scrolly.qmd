@@ -1,0 +1,160 @@
+---
+title: "Finding 4 (Scrollytelling)"
+format:
+  closeread-html:
+    theme: [cosmo]
+    css: scrolly-layout.css
+    toc: false
+    cr-style:
+      section-background-color: "#FFFFFF"
+      narrative-background-color-sidebar: "#FFFFFF"
+      narrative-text-color-sidebar: "#000000"
+      narrative-background-color-overlay: "#FFFFFF"
+      narrative-text-color-overlay: "#000000"
+      narrative-font-size: 26px
+---
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 1. DATA FILE ATTACHMENTS
+// Point each specN at the Altair-exported JSON for that chart.
+// Add/remove lines here to match however many interactive charts you have.
+// ============================================================================
+spec1 = FileAttachment("charts/scrollytelling/placeholder_chart.json").json()
+spec2 = FileAttachment("charts/scrollytelling/scatter_placeholder.json").json()
+
+vegaEmbed = require("vega-embed@6.24.0")
+
+// ============================================================================
+// 2. CHART RENDERERS
+// These blocks wait for Closeread to generate the target DOM nodes before
+// binding a Vega view to them. Copy/paste this block per chart, renaming
+// #chartN, specN, and the returned variable to match.
+// ============================================================================
+chart1 = {
+  let el;
+  while (!(el = document.querySelector("#chart1"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec1, { renderer: "svg", actions: false });
+  return result.view;
+}
+
+chart2 = {
+  let el;
+  while (!(el = document.querySelector("#chart2"))) {
+    await new Promise(r => setTimeout(r, 100));
+  }
+  el.innerHTML = "";
+  const result = await vegaEmbed(el, spec2, { renderer: "svg", actions: false });
+  return result.view;
+}
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+
+// ============================================================================
+// 3. SCROLLYTELLING INTERACTION LOGIC (REACTIVE SIGNALS)
+// Maps narrative step indices (crTriggerIndex) to your Vega parameters.
+// crTriggerIndex is 0-based across the document, so log it with
+// console.log(crTriggerIndex) while scrolling to confirm the numbers below
+// actually correspond to the steps you think they do.
+//
+// Pattern for a MULTI-SELECT array param (e.g. highlighting categories):
+//   await chartN.signal("paramName", ["Alpha", "Beta"]).runAsync();
+//   -> Altair condition must use indexof(paramName, datum.Field) !== -1
+//
+// Pattern for a SCALAR param (e.g. a numeric threshold):
+//   await chartN.signal("paramName", 6.0).runAsync();
+//   -> Altair condition can use datum.Field >= paramName directly
+// ============================================================================
+updateChartSignals = {
+  const step = crTriggerIndex;
+
+  // --- Section 1 interaction logic (chart1) ---
+  // TODO: replace step numbers to match where these moments land in your
+  // finished narrative copy below.
+  if (chart1 && typeof chart1.signal === 'function') {
+    if (step === 0) {
+      // naive / all-categories starting view
+      await chart1.signal("highlight", ["Alpha", "Beta", "Gamma", "Delta", "Epsilon"]).runAsync();
+    } else if (step === 1) {
+      await chart1.signal("highlight", ["Alpha"]).runAsync();
+    } else {
+      await chart1.signal("highlight", []).runAsync();
+    }
+  }
+
+  // --- Section 2 interaction logic (chart2) ---
+  // TODO: replace step numbers to match where these moments land.
+  if (chart2 && typeof chart2.signal === 'function') {
+    if (step === 3) {
+      await chart2.signal("x_threshold", 0).runAsync();
+    } else if (step === 4) {
+      await chart2.signal("x_threshold", 60).runAsync();
+    } else if (step === 5) {
+      await chart2.signal("x_threshold", 75).runAsync();
+    } else {
+      await chart2.signal("x_threshold", 0).runAsync();
+    }
+  }
+}
+```
+
+Scroll through the two original charts below. The bar chart changes its highlighted categories, and the scatter plot changes its X threshold. Scroll upward to revisit earlier states.
+
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 1
+  Narrative arc: naive impression -> real pattern revealed -> zoom into detail
+  Each paragraph below = one scroll step. Keep them short (2-4 sentences).
+  The [@cr-plot1] tag ties a paragraph to the sticky chart; add {scale-by=...
+  pan-to="X%,Y%"} if you want that step to also pan/zoom the chart.
+  ============================================================================
+-->
+
+:::{.cr-section}
+
+**All categories.** Compare the values across Alpha, Beta, Gamma, Delta, and Epsilon. TODO: introduce your finding. [@cr-plot1]
+
+**Focus on Alpha.** Only Alpha is highlighted. TODO: explain the comparison this emphasis reveals. [@cr-plot1]
+
+**Inspect the detail.** All categories are now neutral. TODO: explain what the closer view adds. [@cr-plot1]{scale-by="1.5" pan-to="0%,0%"}
+
+:::{#cr-plot1}
+<div id="chart1"></div>
+:::
+:::
+
+<!--
+  ============================================================================
+  SCROLLYTELLING SECTION 2
+  Same arc, second chart. Adjust step count/pacing independently — sections
+  don't need the same number of steps as each other.
+  ============================================================================
+-->
+
+:::{.cr-section}
+
+**Start with all points (step 3).** The X threshold is 0. TODO: describe the overall pattern. [@cr-plot2]
+
+**Focus on X ≥ 60 (step 4).** Points below the threshold fade. TODO: describe the highlighted subset. [@cr-plot2]
+
+**Focus on X ≥ 75 (step 5).** TODO: explain the detail and the limits of this small subset. [@cr-plot2]{scale-by="1.5" pan-to="0%,0%"}
+
+:::{#cr-plot2}
+<div id="chart2"></div>
+:::
+:::
+
+## Takeaway
+
+TODO: Summarize the second finding and how it complements Finding 1.
+
+[Back to Finding 1 (Martini)](finding-01-martini.qmd) · [Project limitations](limitations.qmd)
