@@ -8,10 +8,10 @@ DSCI 320, 2026W1 · Lab section: L1C
 | Member | GitHub username | Chapter | Analytic question |
 |---|---|---|---|
 | Ezra | eheayie | 1 | How does a company’s sector change how big a business you are buying? |
-| Finley | fbrads01 | 2 | Does a higher forward PE ratio indicate a more financially healthy stock? |
-| Ian | isiow | 3 | How does relative range of analyst price targets vary with the number of analyst opinions? |
-| Joseph | jpriat01 | 4 | How accurate is beta's approximation of both market risk and market movement? |
-| Mohak | mohakb2 | 5 | How have the yearly price changes in stocks among different sectors changed over time? |
+| Finley | FinBradshaw | 2 | Does a higher forward PE ratio indicate a more financially healthy stock? |
+| Ian | ian-siow | 3 | How does relative range of analyst price targets vary with the number of analyst opinions? |
+| Joseph | JosephPri | 4 | How accurate is beta's approximation of both market risk and market movement? |
+| Mohak | MohakB3 | 5 | How have the yearly price changes in stocks among different sectors changed over time? |
 
 
 Add or delete rows so there is one per member. Chapter numbers set the order of your chapters, and your file names use them (for example, `m3/chapter2.ipynb`).
